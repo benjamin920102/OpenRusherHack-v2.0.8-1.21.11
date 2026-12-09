@@ -1,0 +1,753 @@
+package rebuild.com.github.weisj.jsvg.rh.nodes.filter;
+import jdk.internal.org.objectweb.asm.*;
+// Reconstructs com/github/weisj/jsvg/rh/nodes/filter/FeColorMatrix.class
+public final class FeColorMatrixDump implements Opcodes {
+public static byte[] dump() throws Exception {
+ClassWriter classWriter = new ClassWriter(0);
+new Part0(classWriter).emit();
+new Part1(classWriter).emit();
+new Part2(classWriter).emit();
+return classWriter.toByteArray();
+}
+private static final class Part0 implements Opcodes {
+final ClassWriter classWriter;
+Part0(ClassWriter classWriter){this.classWriter=classWriter;}
+void emit() throws Exception {
+FieldVisitor fieldVisitor;
+RecordComponentVisitor recordComponentVisitor;
+MethodVisitor methodVisitor;
+AnnotationVisitor annotationVisitor0;
+classWriter.visit(V1_8, ACC_PUBLIC | ACC_FINAL | ACC_SUPER, "com/github/weisj/jsvg/rh/nodes/filter/FeColorMatrix", null, "com/github/weisj/jsvg/rh/nodes/filter/AbstractFilterPrimitive", null);
+classWriter.visitSource("FeColorMatrix.java", null);
+{
+annotationVisitor0 = classWriter.visitAnnotation("Lcom/github/weisj/jsvg/rh/nodes/prototype/spec/ElementCategories;", true);
+{
+AnnotationVisitor annotationVisitor1 = annotationVisitor0.visitArray("value");
+annotationVisitor1.visitEnum(null, "Lcom/github/weisj/jsvg/rh/nodes/prototype/spec/Category;", "FilterPrimitive");
+annotationVisitor1.visitEnd();
+}
+annotationVisitor0.visitEnd();
+}
+{
+annotationVisitor0 = classWriter.visitAnnotation("Lcom/github/weisj/jsvg/rh/nodes/prototype/spec/PermittedContent;", true);
+{
+AnnotationVisitor annotationVisitor1 = annotationVisitor0.visitArray("anyOf");
+annotationVisitor1.visit(null, Type.getType("Lcom/github/weisj/jsvg/rh/nodes/animation/Animate;"));
+annotationVisitor1.visit(null, Type.getType("Lcom/github/weisj/jsvg/rh/nodes/animation/Set;"));
+annotationVisitor1.visitEnd();
+}
+annotationVisitor0.visitEnd();
+}
+classWriter.visitInnerClass("com/github/weisj/jsvg/rh/nodes/filter/FeColorMatrix$AffineRGBImageFilter", "com/github/weisj/jsvg/rh/nodes/filter/FeColorMatrix", "AffineRGBImageFilter", ACC_PRIVATE | ACC_STATIC | ACC_ABSTRACT);
+classWriter.visitInnerClass("com/github/weisj/jsvg/rh/nodes/filter/FeColorMatrix$MatrixRGBFilter", "com/github/weisj/jsvg/rh/nodes/filter/FeColorMatrix", "MatrixRGBFilter", ACC_PRIVATE | ACC_FINAL | ACC_STATIC);
+classWriter.visitInnerClass("com/github/weisj/jsvg/rh/nodes/filter/FeColorMatrix$1", null, null, ACC_STATIC | ACC_SYNTHETIC);
+classWriter.visitInnerClass("com/github/weisj/jsvg/rh/nodes/filter/FeColorMatrix$NoAlphaMatrixRGBFilter", "com/github/weisj/jsvg/rh/nodes/filter/FeColorMatrix", "NoAlphaMatrixRGBFilter", ACC_PRIVATE | ACC_FINAL | ACC_STATIC);
+classWriter.visitInnerClass("com/github/weisj/jsvg/rh/nodes/filter/FeColorMatrix$LuminanceToAlphaFilter", "com/github/weisj/jsvg/rh/nodes/filter/FeColorMatrix", "LuminanceToAlphaFilter", ACC_PUBLIC | ACC_FINAL | ACC_STATIC);
+classWriter.visitInnerClass("com/github/weisj/jsvg/rh/attributes/filter/LayoutBounds$ComputeFlags", "com/github/weisj/jsvg/rh/attributes/filter/LayoutBounds", "ComputeFlags", ACC_PUBLIC | ACC_STATIC);
+{
+fieldVisitor = classWriter.visitField(ACC_PUBLIC | ACC_FINAL | ACC_STATIC, "TAG", "Ljava/lang/String;", null, "fecolormatrix");
+fieldVisitor.visitEnd();
+}
+{
+fieldVisitor = classWriter.visitField(ACC_PRIVATE | ACC_FINAL | ACC_STATIC, "KEY_VALUES", "Ljava/lang/String;", null, "values");
+fieldVisitor.visitEnd();
+}
+{
+fieldVisitor = classWriter.visitField(ACC_PRIVATE, "filter", "Lcom/github/weisj/jsvg/rh/nodes/filter/FeColorMatrix$AffineRGBImageFilter;", null, null);
+{
+annotationVisitor0 = fieldVisitor.visitAnnotation("Lorg/jetbrains/annotations/Nullable;", false);
+annotationVisitor0.visitEnd();
+}
+{
+annotationVisitor0 = fieldVisitor.visitTypeAnnotation(318767104, null, "Lorg/jetbrains/annotations/Nullable;", false);
+annotationVisitor0.visitEnd();
+}
+fieldVisitor.visitEnd();
+}
+{
+methodVisitor = classWriter.visitMethod(ACC_PUBLIC, "<init>", "()V", null, null);
+methodVisitor.visitCode();
+Label label0 = new Label();
+methodVisitor.visitLabel(label0);
+methodVisitor.visitLineNumber(48, label0);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitMethodInsn(INVOKESPECIAL, "com/github/weisj/jsvg/rh/nodes/filter/AbstractFilterPrimitive", "<init>", "()V", false);
+methodVisitor.visitInsn(RETURN);
+Label label1 = new Label();
+methodVisitor.visitLabel(label1);
+methodVisitor.visitLocalVariable("this", "Lcom/github/weisj/jsvg/rh/nodes/filter/FeColorMatrix;", null, label0, label1, 0);
+methodVisitor.visitMaxs(1, 1);
+methodVisitor.visitEnd();
+}
+{
+methodVisitor = classWriter.visitMethod(ACC_PUBLIC, "tagName", "()Ljava/lang/String;", null, null);
+{
+annotationVisitor0 = methodVisitor.visitAnnotation("Lorg/jetbrains/annotations/NotNull;", false);
+annotationVisitor0.visitEnd();
+}
+{
+annotationVisitor0 = methodVisitor.visitTypeAnnotation(335544320, null, "Lorg/jetbrains/annotations/NotNull;", false);
+annotationVisitor0.visitEnd();
+}
+methodVisitor.visitCode();
+Label label0 = new Label();
+methodVisitor.visitLabel(label0);
+methodVisitor.visitLineNumber(56, label0);
+methodVisitor.visitLdcInsn("fecolormatrix");
+methodVisitor.visitInsn(ARETURN);
+Label label1 = new Label();
+methodVisitor.visitLabel(label1);
+methodVisitor.visitLocalVariable("this", "Lcom/github/weisj/jsvg/rh/nodes/filter/FeColorMatrix;", null, label0, label1, 0);
+methodVisitor.visitMaxs(1, 1);
+methodVisitor.visitEnd();
+}
+}
+}
+private static final class Part1 implements Opcodes {
+final ClassWriter classWriter;
+Part1(ClassWriter classWriter){this.classWriter=classWriter;}
+void emit() throws Exception {
+FieldVisitor fieldVisitor;
+RecordComponentVisitor recordComponentVisitor;
+MethodVisitor methodVisitor;
+AnnotationVisitor annotationVisitor0;
+{
+methodVisitor = classWriter.visitMethod(ACC_PUBLIC, "build", "(Lcom/github/weisj/jsvg/rh/parser/impl/AttributeNode;)V", null, null);
+{
+annotationVisitor0 = methodVisitor.visitTypeAnnotation(369098752, null, "Lorg/jetbrains/annotations/NotNull;", false);
+annotationVisitor0.visitEnd();
+}
+methodVisitor.visitAnnotableParameterCount(1, false);
+{
+annotationVisitor0 = methodVisitor.visitParameterAnnotation(0, "Lorg/jetbrains/annotations/NotNull;", false);
+annotationVisitor0.visitEnd();
+}
+methodVisitor.visitCode();
+Label label0 = new Label();
+methodVisitor.visitLabel(label0);
+methodVisitor.visitLineNumber(61, label0);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitVarInsn(ALOAD, 1);
+methodVisitor.visitMethodInsn(INVOKESPECIAL, "com/github/weisj/jsvg/rh/nodes/filter/AbstractFilterPrimitive", "build", "(Lcom/github/weisj/jsvg/rh/parser/impl/AttributeNode;)V", false);
+Label label1 = new Label();
+methodVisitor.visitLabel(label1);
+methodVisitor.visitLineNumber(62, label1);
+methodVisitor.visitVarInsn(ALOAD, 1);
+methodVisitor.visitLdcInsn("type");
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "com/github/weisj/jsvg/rh/parser/impl/AttributeNode", "getValue", "(Ljava/lang/String;)Ljava/lang/String;", false);
+methodVisitor.visitVarInsn(ASTORE, 2);
+Label label2 = new Label();
+methodVisitor.visitLabel(label2);
+methodVisitor.visitLineNumber(63, label2);
+methodVisitor.visitVarInsn(ALOAD, 2);
+Label label3 = new Label();
+methodVisitor.visitJumpInsn(IFNONNULL, label3);
+methodVisitor.visitLdcInsn("matrix");
+methodVisitor.visitVarInsn(ASTORE, 2);
+methodVisitor.visitLabel(label3);
+methodVisitor.visitLineNumber(64, label3);
+methodVisitor.visitFrame(Opcodes.F_APPEND,1, new Object[] {"java/lang/String"}, 0, null);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitInsn(ACONST_NULL);
+methodVisitor.visitFieldInsn(PUTFIELD, "com/github/weisj/jsvg/rh/nodes/filter/FeColorMatrix", "filter", "Lcom/github/weisj/jsvg/rh/nodes/filter/FeColorMatrix$AffineRGBImageFilter;");
+Label label4 = new Label();
+methodVisitor.visitLabel(label4);
+methodVisitor.visitLineNumber(65, label4);
+methodVisitor.visitVarInsn(ALOAD, 2);
+methodVisitor.visitFieldInsn(GETSTATIC, "java/util/Locale", "ENGLISH", "Ljava/util/Locale;");
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "java/lang/String", "toLowerCase", "(Ljava/util/Locale;)Ljava/lang/String;", false);
+methodVisitor.visitVarInsn(ASTORE, 3);
+methodVisitor.visitInsn(ICONST_M1);
+methodVisitor.visitVarInsn(ISTORE, 4);
+methodVisitor.visitVarInsn(ALOAD, 3);
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "java/lang/String", "hashCode", "()I", false);
+Label label5 = new Label();
+Label label6 = new Label();
+Label label7 = new Label();
+Label label8 = new Label();
+Label label9 = new Label();
+methodVisitor.visitLookupSwitchInsn(label9, new int[] { -2114203985, -1081239615, -132305973, 1567021139 }, new Label[] { label5, label6, label7, label8 });
+methodVisitor.visitLabel(label6);
+methodVisitor.visitFrame(Opcodes.F_APPEND,2, new Object[] {"java/lang/String", Opcodes.INTEGER}, 0, null);
+methodVisitor.visitVarInsn(ALOAD, 3);
+methodVisitor.visitLdcInsn("matrix");
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "java/lang/String", "equals", "(Ljava/lang/Object;)Z", false);
+methodVisitor.visitJumpInsn(IFEQ, label9);
+methodVisitor.visitInsn(ICONST_0);
+methodVisitor.visitVarInsn(ISTORE, 4);
+methodVisitor.visitJumpInsn(GOTO, label9);
+methodVisitor.visitLabel(label5);
+methodVisitor.visitFrame(Opcodes.F_SAME, 0, null, 0, null);
+methodVisitor.visitVarInsn(ALOAD, 3);
+methodVisitor.visitLdcInsn("saturate");
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "java/lang/String", "equals", "(Ljava/lang/Object;)Z", false);
+methodVisitor.visitJumpInsn(IFEQ, label9);
+methodVisitor.visitInsn(ICONST_1);
+methodVisitor.visitVarInsn(ISTORE, 4);
+methodVisitor.visitJumpInsn(GOTO, label9);
+methodVisitor.visitLabel(label8);
+methodVisitor.visitFrame(Opcodes.F_SAME, 0, null, 0, null);
+methodVisitor.visitVarInsn(ALOAD, 3);
+methodVisitor.visitLdcInsn("huerotate");
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "java/lang/String", "equals", "(Ljava/lang/Object;)Z", false);
+methodVisitor.visitJumpInsn(IFEQ, label9);
+methodVisitor.visitInsn(ICONST_2);
+methodVisitor.visitVarInsn(ISTORE, 4);
+methodVisitor.visitJumpInsn(GOTO, label9);
+methodVisitor.visitLabel(label7);
+methodVisitor.visitFrame(Opcodes.F_SAME, 0, null, 0, null);
+methodVisitor.visitVarInsn(ALOAD, 3);
+methodVisitor.visitLdcInsn("luminancetoalpha");
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "java/lang/String", "equals", "(Ljava/lang/Object;)Z", false);
+methodVisitor.visitJumpInsn(IFEQ, label9);
+methodVisitor.visitInsn(ICONST_3);
+methodVisitor.visitVarInsn(ISTORE, 4);
+methodVisitor.visitLabel(label9);
+methodVisitor.visitFrame(Opcodes.F_SAME, 0, null, 0, null);
+methodVisitor.visitVarInsn(ILOAD, 4);
+Label label10 = new Label();
+Label label11 = new Label();
+Label label12 = new Label();
+Label label13 = new Label();
+Label label14 = new Label();
+methodVisitor.visitTableSwitchInsn(0, 3, label14, new Label[] { label10, label11, label12, label13 });
+methodVisitor.visitLabel(label10);
+methodVisitor.visitLineNumber(67, label10);
+methodVisitor.visitFrame(Opcodes.F_SAME, 0, null, 0, null);
+methodVisitor.visitVarInsn(ALOAD, 1);
+methodVisitor.visitLdcInsn("values");
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "com/github/weisj/jsvg/rh/parser/impl/AttributeNode", "getDoubleList", "(Ljava/lang/String;)[D", false);
+methodVisitor.visitVarInsn(ASTORE, 5);
+Label label15 = new Label();
+methodVisitor.visitLabel(label15);
+methodVisitor.visitLineNumber(68, label15);
+methodVisitor.visitVarInsn(ALOAD, 5);
+methodVisitor.visitInsn(ARRAYLENGTH);
+methodVisitor.visitIntInsn(BIPUSH, 20);
+methodVisitor.visitJumpInsn(IF_ICMPNE, label14);
+Label label16 = new Label();
+methodVisitor.visitLabel(label16);
+methodVisitor.visitLineNumber(69, label16);
+methodVisitor.visitVarInsn(ALOAD, 5);
+methodVisitor.visitIntInsn(BIPUSH, 20);
+methodVisitor.visitIntInsn(NEWARRAY, T_DOUBLE);
+methodVisitor.visitInsn(DUP);
+methodVisitor.visitInsn(ICONST_0);
+methodVisitor.visitInsn(DCONST_1);
+methodVisitor.visitInsn(DASTORE);
+methodVisitor.visitInsn(DUP);
+methodVisitor.visitInsn(ICONST_1);
+methodVisitor.visitInsn(DCONST_0);
+methodVisitor.visitInsn(DASTORE);
+methodVisitor.visitInsn(DUP);
+methodVisitor.visitInsn(ICONST_2);
+methodVisitor.visitInsn(DCONST_0);
+methodVisitor.visitInsn(DASTORE);
+methodVisitor.visitInsn(DUP);
+methodVisitor.visitInsn(ICONST_3);
+methodVisitor.visitInsn(DCONST_0);
+methodVisitor.visitInsn(DASTORE);
+methodVisitor.visitInsn(DUP);
+methodVisitor.visitInsn(ICONST_4);
+methodVisitor.visitInsn(DCONST_0);
+methodVisitor.visitInsn(DASTORE);
+methodVisitor.visitInsn(DUP);
+methodVisitor.visitInsn(ICONST_5);
+methodVisitor.visitInsn(DCONST_0);
+methodVisitor.visitInsn(DASTORE);
+methodVisitor.visitInsn(DUP);
+methodVisitor.visitIntInsn(BIPUSH, 6);
+methodVisitor.visitInsn(DCONST_1);
+methodVisitor.visitInsn(DASTORE);
+methodVisitor.visitInsn(DUP);
+methodVisitor.visitIntInsn(BIPUSH, 7);
+methodVisitor.visitInsn(DCONST_0);
+methodVisitor.visitInsn(DASTORE);
+methodVisitor.visitInsn(DUP);
+methodVisitor.visitIntInsn(BIPUSH, 8);
+methodVisitor.visitInsn(DCONST_0);
+methodVisitor.visitInsn(DASTORE);
+methodVisitor.visitInsn(DUP);
+methodVisitor.visitIntInsn(BIPUSH, 9);
+methodVisitor.visitInsn(DCONST_0);
+methodVisitor.visitInsn(DASTORE);
+methodVisitor.visitInsn(DUP);
+methodVisitor.visitIntInsn(BIPUSH, 10);
+methodVisitor.visitInsn(DCONST_0);
+methodVisitor.visitInsn(DASTORE);
+methodVisitor.visitInsn(DUP);
+methodVisitor.visitIntInsn(BIPUSH, 11);
+methodVisitor.visitInsn(DCONST_0);
+methodVisitor.visitInsn(DASTORE);
+methodVisitor.visitInsn(DUP);
+methodVisitor.visitIntInsn(BIPUSH, 12);
+methodVisitor.visitInsn(DCONST_1);
+methodVisitor.visitInsn(DASTORE);
+methodVisitor.visitInsn(DUP);
+methodVisitor.visitIntInsn(BIPUSH, 13);
+methodVisitor.visitInsn(DCONST_0);
+methodVisitor.visitInsn(DASTORE);
+methodVisitor.visitInsn(DUP);
+methodVisitor.visitIntInsn(BIPUSH, 14);
+methodVisitor.visitInsn(DCONST_0);
+methodVisitor.visitInsn(DASTORE);
+methodVisitor.visitInsn(DUP);
+methodVisitor.visitIntInsn(BIPUSH, 15);
+methodVisitor.visitInsn(DCONST_0);
+methodVisitor.visitInsn(DASTORE);
+methodVisitor.visitInsn(DUP);
+methodVisitor.visitIntInsn(BIPUSH, 16);
+methodVisitor.visitInsn(DCONST_0);
+methodVisitor.visitInsn(DASTORE);
+methodVisitor.visitInsn(DUP);
+methodVisitor.visitIntInsn(BIPUSH, 17);
+methodVisitor.visitInsn(DCONST_0);
+methodVisitor.visitInsn(DASTORE);
+methodVisitor.visitInsn(DUP);
+methodVisitor.visitIntInsn(BIPUSH, 18);
+methodVisitor.visitInsn(DCONST_1);
+methodVisitor.visitInsn(DASTORE);
+methodVisitor.visitInsn(DUP);
+methodVisitor.visitIntInsn(BIPUSH, 19);
+methodVisitor.visitInsn(DCONST_0);
+methodVisitor.visitInsn(DASTORE);
+methodVisitor.visitMethodInsn(INVOKESTATIC, "java/util/Arrays", "equals", "([D[D)Z", false);
+methodVisitor.visitVarInsn(ISTORE, 6);
+Label label17 = new Label();
+methodVisitor.visitLabel(label17);
+methodVisitor.visitLineNumber(75, label17);
+methodVisitor.visitVarInsn(ILOAD, 6);
+Label label18 = new Label();
+methodVisitor.visitJumpInsn(IFNE, label18);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitTypeInsn(NEW, "com/github/weisj/jsvg/rh/nodes/filter/FeColorMatrix$MatrixRGBFilter");
+methodVisitor.visitInsn(DUP);
+methodVisitor.visitVarInsn(ALOAD, 5);
+methodVisitor.visitInsn(ACONST_NULL);
+methodVisitor.visitMethodInsn(INVOKESPECIAL, "com/github/weisj/jsvg/rh/nodes/filter/FeColorMatrix$MatrixRGBFilter", "<init>", "([DLcom/github/weisj/jsvg/rh/nodes/filter/FeColorMatrix$1;)V", false);
+methodVisitor.visitFieldInsn(PUTFIELD, "com/github/weisj/jsvg/rh/nodes/filter/FeColorMatrix", "filter", "Lcom/github/weisj/jsvg/rh/nodes/filter/FeColorMatrix$AffineRGBImageFilter;");
+methodVisitor.visitLabel(label18);
+methodVisitor.visitLineNumber(76, label18);
+methodVisitor.visitFrame(Opcodes.F_APPEND,1, new Object[] {"[D"}, 0, null);
+methodVisitor.visitJumpInsn(GOTO, label14);
+methodVisitor.visitLabel(label11);
+methodVisitor.visitLineNumber(79, label11);
+methodVisitor.visitFrame(Opcodes.F_CHOP,1, null, 0, null);
+methodVisitor.visitVarInsn(ALOAD, 1);
+methodVisitor.visitLdcInsn("values");
+methodVisitor.visitInsn(FCONST_1);
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "com/github/weisj/jsvg/rh/parser/impl/AttributeNode", "getFloat", "(Ljava/lang/String;F)F", false);
+methodVisitor.visitVarInsn(FSTORE, 6);
+Label label19 = new Label();
+methodVisitor.visitLabel(label19);
+methodVisitor.visitLineNumber(80, label19);
+methodVisitor.visitVarInsn(FLOAD, 6);
+methodVisitor.visitInsn(FCONST_1);
+methodVisitor.visitInsn(FCMPL);
+methodVisitor.visitJumpInsn(IFEQ, label14);
+Label label20 = new Label();
+methodVisitor.visitLabel(label20);
+methodVisitor.visitLineNumber(81, label20);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitTypeInsn(NEW, "com/github/weisj/jsvg/rh/nodes/filter/FeColorMatrix$NoAlphaMatrixRGBFilter");
+methodVisitor.visitInsn(DUP);
+methodVisitor.visitLdcInsn(new Double("0.213"));
+methodVisitor.visitLdcInsn(new Double("0.787"));
+methodVisitor.visitVarInsn(FLOAD, 6);
+methodVisitor.visitInsn(F2D);
+methodVisitor.visitInsn(DMUL);
+methodVisitor.visitInsn(DADD);
+methodVisitor.visitLdcInsn(new Double("0.715"));
+methodVisitor.visitLdcInsn(new Double("0.715"));
+methodVisitor.visitVarInsn(FLOAD, 6);
+methodVisitor.visitInsn(F2D);
+methodVisitor.visitInsn(DMUL);
+methodVisitor.visitInsn(DSUB);
+methodVisitor.visitLdcInsn(new Double("0.072"));
+methodVisitor.visitLdcInsn(new Double("0.072"));
+methodVisitor.visitVarInsn(FLOAD, 6);
+methodVisitor.visitInsn(F2D);
+methodVisitor.visitInsn(DMUL);
+methodVisitor.visitInsn(DSUB);
+methodVisitor.visitLdcInsn(new Double("0.213"));
+methodVisitor.visitLdcInsn(new Double("0.213"));
+methodVisitor.visitVarInsn(FLOAD, 6);
+methodVisitor.visitInsn(F2D);
+methodVisitor.visitInsn(DMUL);
+methodVisitor.visitInsn(DSUB);
+methodVisitor.visitLdcInsn(new Double("0.715"));
+methodVisitor.visitLdcInsn(new Double("0.285"));
+methodVisitor.visitVarInsn(FLOAD, 6);
+methodVisitor.visitInsn(F2D);
+methodVisitor.visitInsn(DMUL);
+methodVisitor.visitInsn(DADD);
+methodVisitor.visitLdcInsn(new Double("0.072"));
+methodVisitor.visitLdcInsn(new Double("0.072"));
+methodVisitor.visitVarInsn(FLOAD, 6);
+methodVisitor.visitInsn(F2D);
+methodVisitor.visitInsn(DMUL);
+methodVisitor.visitInsn(DSUB);
+methodVisitor.visitLdcInsn(new Double("0.213"));
+methodVisitor.visitLdcInsn(new Double("0.213"));
+methodVisitor.visitVarInsn(FLOAD, 6);
+methodVisitor.visitInsn(F2D);
+methodVisitor.visitInsn(DMUL);
+methodVisitor.visitInsn(DSUB);
+methodVisitor.visitLdcInsn(new Double("0.715"));
+methodVisitor.visitLdcInsn(new Double("0.715"));
+methodVisitor.visitVarInsn(FLOAD, 6);
+methodVisitor.visitInsn(F2D);
+methodVisitor.visitInsn(DMUL);
+methodVisitor.visitInsn(DSUB);
+methodVisitor.visitLdcInsn(new Double("0.072"));
+methodVisitor.visitLdcInsn(new Double("0.928"));
+methodVisitor.visitVarInsn(FLOAD, 6);
+methodVisitor.visitInsn(F2D);
+methodVisitor.visitInsn(DMUL);
+methodVisitor.visitInsn(DADD);
+methodVisitor.visitInsn(ACONST_NULL);
+methodVisitor.visitMethodInsn(INVOKESPECIAL, "com/github/weisj/jsvg/rh/nodes/filter/FeColorMatrix$NoAlphaMatrixRGBFilter", "<init>", "(DDDDDDDDDLcom/github/weisj/jsvg/rh/nodes/filter/FeColorMatrix$1;)V", false);
+methodVisitor.visitFieldInsn(PUTFIELD, "com/github/weisj/jsvg/rh/nodes/filter/FeColorMatrix", "filter", "Lcom/github/weisj/jsvg/rh/nodes/filter/FeColorMatrix$AffineRGBImageFilter;");
+methodVisitor.visitJumpInsn(GOTO, label14);
+methodVisitor.visitLabel(label12);
+methodVisitor.visitLineNumber(88, label12);
+methodVisitor.visitFrame(Opcodes.F_SAME, 0, null, 0, null);
+methodVisitor.visitVarInsn(ALOAD, 1);
+methodVisitor.visitLdcInsn("values");
+methodVisitor.visitInsn(FCONST_0);
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "com/github/weisj/jsvg/rh/parser/impl/AttributeNode", "getFloat", "(Ljava/lang/String;F)F", false);
+methodVisitor.visitVarInsn(FSTORE, 7);
+Label label21 = new Label();
+methodVisitor.visitLabel(label21);
+methodVisitor.visitLineNumber(89, label21);
+methodVisitor.visitVarInsn(FLOAD, 7);
+methodVisitor.visitInsn(FCONST_1);
+methodVisitor.visitInsn(FCMPL);
+methodVisitor.visitJumpInsn(IFEQ, label14);
+Label label22 = new Label();
+methodVisitor.visitLabel(label22);
+methodVisitor.visitLineNumber(90, label22);
+methodVisitor.visitVarInsn(FLOAD, 7);
+methodVisitor.visitInsn(F2D);
+methodVisitor.visitMethodInsn(INVOKESTATIC, "java/lang/Math", "toRadians", "(D)D", false);
+methodVisitor.visitVarInsn(DSTORE, 8);
+Label label23 = new Label();
+methodVisitor.visitLabel(label23);
+methodVisitor.visitLineNumber(91, label23);
+methodVisitor.visitVarInsn(DLOAD, 8);
+methodVisitor.visitMethodInsn(INVOKESTATIC, "java/lang/Math", "sin", "(D)D", false);
+methodVisitor.visitVarInsn(DSTORE, 10);
+Label label24 = new Label();
+methodVisitor.visitLabel(label24);
+methodVisitor.visitLineNumber(92, label24);
+methodVisitor.visitVarInsn(DLOAD, 8);
+methodVisitor.visitMethodInsn(INVOKESTATIC, "java/lang/Math", "cos", "(D)D", false);
+methodVisitor.visitVarInsn(DSTORE, 12);
+Label label25 = new Label();
+methodVisitor.visitLabel(label25);
+methodVisitor.visitLineNumber(94, label25);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitTypeInsn(NEW, "com/github/weisj/jsvg/rh/nodes/filter/FeColorMatrix$NoAlphaMatrixRGBFilter");
+methodVisitor.visitInsn(DUP);
+methodVisitor.visitLdcInsn(new Double("0.213"));
+methodVisitor.visitVarInsn(DLOAD, 12);
+methodVisitor.visitLdcInsn(new Double("0.787"));
+methodVisitor.visitInsn(DMUL);
+methodVisitor.visitInsn(DADD);
+methodVisitor.visitVarInsn(DLOAD, 10);
+methodVisitor.visitLdcInsn(new Double("0.2127"));
+methodVisitor.visitInsn(DMUL);
+methodVisitor.visitInsn(DSUB);
+methodVisitor.visitLdcInsn(new Double("0.715"));
+methodVisitor.visitLdcInsn(new Double("0.715"));
+methodVisitor.visitVarInsn(DLOAD, 12);
+methodVisitor.visitInsn(DMUL);
+methodVisitor.visitInsn(DSUB);
+methodVisitor.visitLdcInsn(new Double("0.715"));
+methodVisitor.visitVarInsn(DLOAD, 10);
+methodVisitor.visitInsn(DMUL);
+methodVisitor.visitInsn(DSUB);
+methodVisitor.visitLdcInsn(new Double("0.072"));
+methodVisitor.visitLdcInsn(new Double("0.072"));
+methodVisitor.visitVarInsn(DLOAD, 12);
+methodVisitor.visitInsn(DMUL);
+methodVisitor.visitInsn(DSUB);
+methodVisitor.visitLdcInsn(new Double("0.982"));
+methodVisitor.visitVarInsn(DLOAD, 10);
+methodVisitor.visitInsn(DMUL);
+methodVisitor.visitInsn(DADD);
+methodVisitor.visitLdcInsn(new Double("0.213"));
+methodVisitor.visitVarInsn(DLOAD, 12);
+methodVisitor.visitLdcInsn(new Double("0.213"));
+methodVisitor.visitInsn(DMUL);
+methodVisitor.visitInsn(DSUB);
+methodVisitor.visitVarInsn(DLOAD, 10);
+methodVisitor.visitLdcInsn(new Double("0.143"));
+methodVisitor.visitInsn(DMUL);
+methodVisitor.visitInsn(DADD);
+methodVisitor.visitLdcInsn(new Double("0.715"));
+methodVisitor.visitLdcInsn(new Double("0.285"));
+methodVisitor.visitVarInsn(DLOAD, 12);
+methodVisitor.visitInsn(DMUL);
+methodVisitor.visitInsn(DADD);
+methodVisitor.visitLdcInsn(new Double("0.14"));
+methodVisitor.visitVarInsn(DLOAD, 10);
+methodVisitor.visitInsn(DMUL);
+methodVisitor.visitInsn(DADD);
+methodVisitor.visitLdcInsn(new Double("0.072"));
+methodVisitor.visitLdcInsn(new Double("0.072"));
+methodVisitor.visitVarInsn(DLOAD, 12);
+methodVisitor.visitInsn(DMUL);
+methodVisitor.visitInsn(DSUB);
+methodVisitor.visitLdcInsn(new Double("0.283"));
+methodVisitor.visitVarInsn(DLOAD, 10);
+methodVisitor.visitInsn(DMUL);
+methodVisitor.visitInsn(DSUB);
+methodVisitor.visitLdcInsn(new Double("0.213"));
+methodVisitor.visitVarInsn(DLOAD, 12);
+methodVisitor.visitLdcInsn(new Double("0.213"));
+methodVisitor.visitInsn(DMUL);
+methodVisitor.visitInsn(DSUB);
+methodVisitor.visitVarInsn(DLOAD, 10);
+methodVisitor.visitLdcInsn(new Double("0.787"));
+methodVisitor.visitInsn(DMUL);
+methodVisitor.visitInsn(DSUB);
+methodVisitor.visitLdcInsn(new Double("0.715"));
+methodVisitor.visitLdcInsn(new Double("0.715"));
+methodVisitor.visitVarInsn(DLOAD, 12);
+methodVisitor.visitInsn(DMUL);
+methodVisitor.visitInsn(DSUB);
+methodVisitor.visitLdcInsn(new Double("0.715"));
+methodVisitor.visitVarInsn(DLOAD, 10);
+methodVisitor.visitInsn(DMUL);
+methodVisitor.visitInsn(DADD);
+methodVisitor.visitLdcInsn(new Double("0.072"));
+methodVisitor.visitLdcInsn(new Double("0.982"));
+methodVisitor.visitVarInsn(DLOAD, 12);
+methodVisitor.visitInsn(DMUL);
+methodVisitor.visitInsn(DADD);
+methodVisitor.visitLdcInsn(new Double("0.072"));
+methodVisitor.visitVarInsn(DLOAD, 10);
+methodVisitor.visitInsn(DMUL);
+methodVisitor.visitInsn(DADD);
+methodVisitor.visitInsn(ACONST_NULL);
+methodVisitor.visitMethodInsn(INVOKESPECIAL, "com/github/weisj/jsvg/rh/nodes/filter/FeColorMatrix$NoAlphaMatrixRGBFilter", "<init>", "(DDDDDDDDDLcom/github/weisj/jsvg/rh/nodes/filter/FeColorMatrix$1;)V", false);
+methodVisitor.visitFieldInsn(PUTFIELD, "com/github/weisj/jsvg/rh/nodes/filter/FeColorMatrix", "filter", "Lcom/github/weisj/jsvg/rh/nodes/filter/FeColorMatrix$AffineRGBImageFilter;");
+Label label26 = new Label();
+methodVisitor.visitLabel(label26);
+methodVisitor.visitLineNumber(99, label26);
+methodVisitor.visitJumpInsn(GOTO, label14);
+methodVisitor.visitLabel(label13);
+methodVisitor.visitLineNumber(102, label13);
+methodVisitor.visitFrame(Opcodes.F_SAME, 0, null, 0, null);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitTypeInsn(NEW, "com/github/weisj/jsvg/rh/nodes/filter/FeColorMatrix$LuminanceToAlphaFilter");
+methodVisitor.visitInsn(DUP);
+methodVisitor.visitMethodInsn(INVOKESPECIAL, "com/github/weisj/jsvg/rh/nodes/filter/FeColorMatrix$LuminanceToAlphaFilter", "<init>", "()V", false);
+methodVisitor.visitFieldInsn(PUTFIELD, "com/github/weisj/jsvg/rh/nodes/filter/FeColorMatrix", "filter", "Lcom/github/weisj/jsvg/rh/nodes/filter/FeColorMatrix$AffineRGBImageFilter;");
+Label label27 = new Label();
+methodVisitor.visitLabel(label27);
+methodVisitor.visitLineNumber(103, label27);
+methodVisitor.visitJumpInsn(GOTO, label14);
+methodVisitor.visitLabel(label14);
+methodVisitor.visitLineNumber(107, label14);
+methodVisitor.visitFrame(Opcodes.F_CHOP,2, null, 0, null);
+methodVisitor.visitInsn(RETURN);
+Label label28 = new Label();
+methodVisitor.visitLabel(label28);
+methodVisitor.visitLocalVariable("isIdentity", "Z", null, label17, label18, 6);
+methodVisitor.visitLocalVariable("colorTransform", "[D", null, label15, label11, 5);
+methodVisitor.visitLocalVariable("s", "F", null, label19, label12, 6);
+methodVisitor.visitLocalVariable("radians", "D", null, label23, label26, 8);
+methodVisitor.visitLocalVariable("sin", "D", null, label24, label26, 10);
+methodVisitor.visitLocalVariable("cos", "D", null, label25, label26, 12);
+methodVisitor.visitLocalVariable("hueRotate", "F", null, label21, label13, 7);
+methodVisitor.visitLocalVariable("this", "Lcom/github/weisj/jsvg/rh/nodes/filter/FeColorMatrix;", null, label0, label28, 0);
+methodVisitor.visitLocalVariable("attributeNode", "Lcom/github/weisj/jsvg/rh/parser/impl/AttributeNode;", null, label0, label28, 1);
+methodVisitor.visitLocalVariable("type", "Ljava/lang/String;", null, label2, label28, 2);
+methodVisitor.visitMaxs(25, 14);
+methodVisitor.visitEnd();
+}
+}
+}
+private static final class Part2 implements Opcodes {
+final ClassWriter classWriter;
+Part2(ClassWriter classWriter){this.classWriter=classWriter;}
+void emit() throws Exception {
+FieldVisitor fieldVisitor;
+RecordComponentVisitor recordComponentVisitor;
+MethodVisitor methodVisitor;
+AnnotationVisitor annotationVisitor0;
+{
+methodVisitor = classWriter.visitMethod(ACC_PUBLIC, "layoutFilter", "(Lcom/github/weisj/jsvg/rh/renderer/RenderContext;Lcom/github/weisj/jsvg/rh/nodes/filter/FilterLayoutContext;)V", null, null);
+{
+annotationVisitor0 = methodVisitor.visitTypeAnnotation(369098752, null, "Lorg/jetbrains/annotations/NotNull;", false);
+annotationVisitor0.visitEnd();
+}
+{
+annotationVisitor0 = methodVisitor.visitTypeAnnotation(369164288, null, "Lorg/jetbrains/annotations/NotNull;", false);
+annotationVisitor0.visitEnd();
+}
+methodVisitor.visitAnnotableParameterCount(2, false);
+{
+annotationVisitor0 = methodVisitor.visitParameterAnnotation(0, "Lorg/jetbrains/annotations/NotNull;", false);
+annotationVisitor0.visitEnd();
+}
+{
+annotationVisitor0 = methodVisitor.visitParameterAnnotation(1, "Lorg/jetbrains/annotations/NotNull;", false);
+annotationVisitor0.visitEnd();
+}
+methodVisitor.visitCode();
+Label label0 = new Label();
+methodVisitor.visitLabel(label0);
+methodVisitor.visitLineNumber(114, label0);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "com/github/weisj/jsvg/rh/nodes/filter/FeColorMatrix", "impl", "()Lcom/github/weisj/jsvg/rh/nodes/filter/FilterPrimitiveBase;", false);
+methodVisitor.visitVarInsn(ALOAD, 2);
+Label label1 = new Label();
+methodVisitor.visitLabel(label1);
+methodVisitor.visitLineNumber(115, label1);
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "com/github/weisj/jsvg/rh/nodes/filter/FilterPrimitiveBase", "layoutInput", "(Lcom/github/weisj/jsvg/rh/nodes/filter/FilterLayoutContext;)Lcom/github/weisj/jsvg/rh/attributes/filter/LayoutBounds;", false);
+Label label2 = new Label();
+methodVisitor.visitLabel(label2);
+methodVisitor.visitTypeInsn(NEW, "com/github/weisj/jsvg/rh/attributes/filter/LayoutBounds$ComputeFlags");
+methodVisitor.visitInsn(DUP);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/filter/FeColorMatrix", "filter", "Lcom/github/weisj/jsvg/rh/nodes/filter/FeColorMatrix$AffineRGBImageFilter;");
+Label label3 = new Label();
+methodVisitor.visitJumpInsn(IFNULL, label3);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/filter/FeColorMatrix", "filter", "Lcom/github/weisj/jsvg/rh/nodes/filter/FeColorMatrix$AffineRGBImageFilter;");
+Label label4 = new Label();
+methodVisitor.visitLabel(label4);
+methodVisitor.visitLineNumber(116, label4);
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "com/github/weisj/jsvg/rh/nodes/filter/FeColorMatrix$AffineRGBImageFilter", "isLinear", "()Z", false);
+methodVisitor.visitJumpInsn(IFNE, label3);
+methodVisitor.visitInsn(ICONST_1);
+Label label5 = new Label();
+methodVisitor.visitJumpInsn(GOTO, label5);
+methodVisitor.visitLabel(label3);
+methodVisitor.visitFrame(Opcodes.F_FULL, 3, new Object[] {"com/github/weisj/jsvg/rh/nodes/filter/FeColorMatrix", "com/github/weisj/jsvg/rh/renderer/RenderContext", "com/github/weisj/jsvg/rh/nodes/filter/FilterLayoutContext"}, 3, new Object[] {"com/github/weisj/jsvg/rh/attributes/filter/LayoutBounds", label2, label2});
+methodVisitor.visitInsn(ICONST_0);
+methodVisitor.visitLabel(label5);
+methodVisitor.visitFrame(Opcodes.F_FULL, 3, new Object[] {"com/github/weisj/jsvg/rh/nodes/filter/FeColorMatrix", "com/github/weisj/jsvg/rh/renderer/RenderContext", "com/github/weisj/jsvg/rh/nodes/filter/FilterLayoutContext"}, 4, new Object[] {"com/github/weisj/jsvg/rh/attributes/filter/LayoutBounds", label2, label2, Opcodes.INTEGER});
+methodVisitor.visitMethodInsn(INVOKESPECIAL, "com/github/weisj/jsvg/rh/attributes/filter/LayoutBounds$ComputeFlags", "<init>", "(Z)V", false);
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "com/github/weisj/jsvg/rh/attributes/filter/LayoutBounds", "withFlags", "(Lcom/github/weisj/jsvg/rh/attributes/filter/LayoutBounds$ComputeFlags;)Lcom/github/weisj/jsvg/rh/attributes/filter/LayoutBounds;", false);
+methodVisitor.visitVarInsn(ASTORE, 3);
+Label label6 = new Label();
+methodVisitor.visitLabel(label6);
+methodVisitor.visitLineNumber(117, label6);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "com/github/weisj/jsvg/rh/nodes/filter/FeColorMatrix", "impl", "()Lcom/github/weisj/jsvg/rh/nodes/filter/FilterPrimitiveBase;", false);
+methodVisitor.visitVarInsn(ALOAD, 3);
+methodVisitor.visitVarInsn(ALOAD, 2);
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "com/github/weisj/jsvg/rh/nodes/filter/FilterPrimitiveBase", "saveLayoutResult", "(Lcom/github/weisj/jsvg/rh/attributes/filter/LayoutBounds;Lcom/github/weisj/jsvg/rh/nodes/filter/FilterLayoutContext;)V", false);
+Label label7 = new Label();
+methodVisitor.visitLabel(label7);
+methodVisitor.visitLineNumber(118, label7);
+methodVisitor.visitInsn(RETURN);
+Label label8 = new Label();
+methodVisitor.visitLabel(label8);
+methodVisitor.visitLocalVariable("this", "Lcom/github/weisj/jsvg/rh/nodes/filter/FeColorMatrix;", null, label0, label8, 0);
+methodVisitor.visitLocalVariable("context", "Lcom/github/weisj/jsvg/rh/renderer/RenderContext;", null, label0, label8, 1);
+methodVisitor.visitLocalVariable("filterLayoutContext", "Lcom/github/weisj/jsvg/rh/nodes/filter/FilterLayoutContext;", null, label0, label8, 2);
+methodVisitor.visitLocalVariable("bounds", "Lcom/github/weisj/jsvg/rh/attributes/filter/LayoutBounds;", null, label6, label8, 3);
+methodVisitor.visitMaxs(4, 4);
+methodVisitor.visitEnd();
+}
+{
+methodVisitor = classWriter.visitMethod(ACC_PUBLIC, "applyFilter", "(Lcom/github/weisj/jsvg/rh/renderer/RenderContext;Lcom/github/weisj/jsvg/rh/nodes/filter/FilterContext;)V", null, null);
+{
+annotationVisitor0 = methodVisitor.visitTypeAnnotation(369098752, null, "Lorg/jetbrains/annotations/NotNull;", false);
+annotationVisitor0.visitEnd();
+}
+{
+annotationVisitor0 = methodVisitor.visitTypeAnnotation(369164288, null, "Lorg/jetbrains/annotations/NotNull;", false);
+annotationVisitor0.visitEnd();
+}
+methodVisitor.visitAnnotableParameterCount(2, false);
+{
+annotationVisitor0 = methodVisitor.visitParameterAnnotation(0, "Lorg/jetbrains/annotations/NotNull;", false);
+annotationVisitor0.visitEnd();
+}
+{
+annotationVisitor0 = methodVisitor.visitParameterAnnotation(1, "Lorg/jetbrains/annotations/NotNull;", false);
+annotationVisitor0.visitEnd();
+}
+methodVisitor.visitCode();
+Label label0 = new Label();
+methodVisitor.visitLabel(label0);
+methodVisitor.visitLineNumber(122, label0);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/filter/FeColorMatrix", "filter", "Lcom/github/weisj/jsvg/rh/nodes/filter/FeColorMatrix$AffineRGBImageFilter;");
+methodVisitor.visitVarInsn(ASTORE, 3);
+Label label1 = new Label();
+methodVisitor.visitLabel(label1);
+methodVisitor.visitLineNumber(123, label1);
+methodVisitor.visitVarInsn(ALOAD, 3);
+Label label2 = new Label();
+methodVisitor.visitJumpInsn(IFNONNULL, label2);
+Label label3 = new Label();
+methodVisitor.visitLabel(label3);
+methodVisitor.visitLineNumber(124, label3);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "com/github/weisj/jsvg/rh/nodes/filter/FeColorMatrix", "impl", "()Lcom/github/weisj/jsvg/rh/nodes/filter/FilterPrimitiveBase;", false);
+methodVisitor.visitVarInsn(ALOAD, 2);
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "com/github/weisj/jsvg/rh/nodes/filter/FilterPrimitiveBase", "noop", "(Lcom/github/weisj/jsvg/rh/nodes/filter/FilterContext;)V", false);
+Label label4 = new Label();
+methodVisitor.visitLabel(label4);
+methodVisitor.visitLineNumber(125, label4);
+methodVisitor.visitInsn(RETURN);
+methodVisitor.visitLabel(label2);
+methodVisitor.visitLineNumber(127, label2);
+methodVisitor.visitFrame(Opcodes.F_APPEND,1, new Object[] {"com/github/weisj/jsvg/rh/nodes/filter/FeColorMatrix$AffineRGBImageFilter"}, 0, null);
+methodVisitor.visitVarInsn(ALOAD, 3);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitVarInsn(ALOAD, 2);
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "com/github/weisj/jsvg/rh/nodes/filter/FeColorMatrix", "colorInterpolation", "(Lcom/github/weisj/jsvg/rh/nodes/filter/FilterContext;)Lcom/github/weisj/jsvg/rh/attributes/ColorInterpolation;", false);
+methodVisitor.visitFieldInsn(GETSTATIC, "com/github/weisj/jsvg/rh/attributes/ColorInterpolation", "LinearRGB", "Lcom/github/weisj/jsvg/rh/attributes/ColorInterpolation;");
+Label label5 = new Label();
+methodVisitor.visitJumpInsn(IF_ACMPNE, label5);
+methodVisitor.visitInsn(ICONST_1);
+Label label6 = new Label();
+methodVisitor.visitJumpInsn(GOTO, label6);
+methodVisitor.visitLabel(label5);
+methodVisitor.visitFrame(Opcodes.F_SAME1, 0, null, 1, new Object[] {"com/github/weisj/jsvg/rh/nodes/filter/FeColorMatrix$AffineRGBImageFilter"});
+methodVisitor.visitInsn(ICONST_0);
+methodVisitor.visitLabel(label6);
+methodVisitor.visitFrame(Opcodes.F_FULL, 4, new Object[] {"com/github/weisj/jsvg/rh/nodes/filter/FeColorMatrix", "com/github/weisj/jsvg/rh/renderer/RenderContext", "com/github/weisj/jsvg/rh/nodes/filter/FilterContext", "com/github/weisj/jsvg/rh/nodes/filter/FeColorMatrix$AffineRGBImageFilter"}, 2, new Object[] {"com/github/weisj/jsvg/rh/nodes/filter/FeColorMatrix$AffineRGBImageFilter", Opcodes.INTEGER});
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "com/github/weisj/jsvg/rh/nodes/filter/FeColorMatrix$AffineRGBImageFilter", "setConvertToLinear", "(Z)V", false);
+Label label7 = new Label();
+methodVisitor.visitLabel(label7);
+methodVisitor.visitLineNumber(128, label7);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "com/github/weisj/jsvg/rh/nodes/filter/FeColorMatrix", "impl", "()Lcom/github/weisj/jsvg/rh/nodes/filter/FilterPrimitiveBase;", false);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "com/github/weisj/jsvg/rh/nodes/filter/FeColorMatrix", "impl", "()Lcom/github/weisj/jsvg/rh/nodes/filter/FilterPrimitiveBase;", false);
+methodVisitor.visitVarInsn(ALOAD, 2);
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "com/github/weisj/jsvg/rh/nodes/filter/FilterPrimitiveBase", "inputChannel", "(Lcom/github/weisj/jsvg/rh/nodes/filter/FilterContext;)Lcom/github/weisj/jsvg/rh/nodes/filter/Channel;", false);
+methodVisitor.visitVarInsn(ALOAD, 3);
+methodVisitor.visitMethodInsn(INVOKEINTERFACE, "com/github/weisj/jsvg/rh/nodes/filter/Channel", "applyFilter", "(Ljava/awt/image/ImageFilter;)Lcom/github/weisj/jsvg/rh/nodes/filter/Channel;", true);
+methodVisitor.visitVarInsn(ALOAD, 2);
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "com/github/weisj/jsvg/rh/nodes/filter/FilterPrimitiveBase", "saveResult", "(Lcom/github/weisj/jsvg/rh/nodes/filter/Channel;Lcom/github/weisj/jsvg/rh/nodes/filter/FilterContext;)V", false);
+Label label8 = new Label();
+methodVisitor.visitLabel(label8);
+methodVisitor.visitLineNumber(129, label8);
+methodVisitor.visitInsn(RETURN);
+Label label9 = new Label();
+methodVisitor.visitLabel(label9);
+methodVisitor.visitLocalVariable("this", "Lcom/github/weisj/jsvg/rh/nodes/filter/FeColorMatrix;", null, label0, label9, 0);
+methodVisitor.visitLocalVariable("context", "Lcom/github/weisj/jsvg/rh/renderer/RenderContext;", null, label0, label9, 1);
+methodVisitor.visitLocalVariable("filterContext", "Lcom/github/weisj/jsvg/rh/nodes/filter/FilterContext;", null, label0, label9, 2);
+methodVisitor.visitLocalVariable("f", "Lcom/github/weisj/jsvg/rh/nodes/filter/FeColorMatrix$AffineRGBImageFilter;", null, label1, label9, 3);
+{
+annotationVisitor0 = methodVisitor.visitLocalVariableAnnotation(1073741824, null, new Label[] { label1 }, new Label[] { label9 }, new int[] { 3 }, "Lorg/jetbrains/annotations/Nullable;", false);
+annotationVisitor0.visitEnd();
+}
+methodVisitor.visitMaxs(3, 4);
+methodVisitor.visitEnd();
+}
+classWriter.visitEnd();
+}
+}
+}

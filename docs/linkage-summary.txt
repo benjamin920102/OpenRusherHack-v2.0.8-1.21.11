@@ -1,0 +1,5 @@
+changed_classes_checked=1079
+linked_both=247
+same_failure=832
+different_result=0
+new_verify_errors=0

@@ -1,0 +1,38 @@
+package rebuild.com.github.weisj.jsvg.rh.parser;
+import jdk.internal.org.objectweb.asm.*;
+// Reconstructs com/github/weisj/jsvg/rh/parser/TextContent$Segment.class
+public final class TextContent$SegmentDump implements Opcodes {
+public static byte[] dump() throws Exception {
+ClassWriter classWriter = new ClassWriter(0);
+FieldVisitor fieldVisitor;
+RecordComponentVisitor recordComponentVisitor;
+MethodVisitor methodVisitor;
+AnnotationVisitor annotationVisitor0;
+
+classWriter.visit(V1_8, ACC_PUBLIC | ACC_ABSTRACT | ACC_INTERFACE, "com/github/weisj/jsvg/rh/parser/TextContent$Segment", null, "java/lang/Object", null);
+
+classWriter.visitSource("TextContent.java", null);
+
+classWriter.visitInnerClass("com/github/weisj/jsvg/rh/parser/TextContent$Segment", "com/github/weisj/jsvg/rh/parser/TextContent", "Segment", ACC_PUBLIC | ACC_STATIC | ACC_ABSTRACT | ACC_INTERFACE);
+
+{
+methodVisitor = classWriter.visitMethod(ACC_PUBLIC | ACC_ABSTRACT, "text", "()Ljava/lang/String;", null, null);
+{
+annotationVisitor0 = methodVisitor.visitAnnotation("Lorg/jetbrains/annotations/NotNull;", false);
+annotationVisitor0.visitEnd();
+}
+{
+annotationVisitor0 = methodVisitor.visitTypeAnnotation(335544320, null, "Lorg/jetbrains/annotations/NotNull;", false);
+annotationVisitor0.visitEnd();
+}
+methodVisitor.visitEnd();
+}
+{
+methodVisitor = classWriter.visitMethod(ACC_PUBLIC | ACC_ABSTRACT, "isConstant", "()Z", null, null);
+methodVisitor.visitEnd();
+}
+classWriter.visitEnd();
+
+return classWriter.toByteArray();
+}
+}

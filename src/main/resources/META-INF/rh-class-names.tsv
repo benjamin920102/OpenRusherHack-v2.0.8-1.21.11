@@ -1,0 +1,864 @@
+org/rusherhack/client/B	org/rusherhack/client/ClientHelper2	low confidence: inferred from structural type only
+org/rusherhack/client/G	org/rusherhack/client/RusherHackImpl	implements IRusherHack
+org/rusherhack/client/impl/A	org/rusherhack/client/impl/HoleESPModule	constructor display name: HoleESP
+org/rusherhack/client/impl/E	org/rusherhack/client/impl/PingHudElement	constructor display name: Ping
+org/rusherhack/client/impl/F	org/rusherhack/client/impl/AutoReplyModule	constructor display name: AutoReply
+org/rusherhack/client/impl/G	org/rusherhack/client/impl/TimeHudElement	constructor display name: Time
+org/rusherhack/client/impl/I	org/rusherhack/client/impl/DeathcoordsCommand	constructor display name: deathcoords
+org/rusherhack/client/impl/J	org/rusherhack/client/impl/InventoryCleanerModule	constructor display name: InventoryCleaner
+org/rusherhack/client/impl/K	org/rusherhack/client/impl/AllOrSimilarOrOffMode	enum constants: ALL,SIMILAR,OFF
+org/rusherhack/client/impl/L	org/rusherhack/client/impl/StaticOrDynamicMode	enum constants: STATIC,DYNAMIC
+org/rusherhack/client/impl/M	org/rusherhack/client/impl/BedrockOrObsidianMode	enum constants: BEDROCK,OBSIDIAN
+org/rusherhack/client/impl/P	org/rusherhack/client/impl/FreecamHelper	referenced/constructed by FreecamModule
+org/rusherhack/client/impl/Q	org/rusherhack/client/impl/DraggableImplPanelItemBaseImpl2ImplImpl4	extends DraggableImplPanelItemBaseImpl2Impl
+org/rusherhack/client/impl/T	org/rusherhack/client/impl/AutoCrystalModule	constructor display name: AutoCrystal
+org/rusherhack/client/impl/V	org/rusherhack/client/impl/StringHelper	low confidence: inferred from structural type only
+org/rusherhack/client/impl/W	org/rusherhack/client/impl/OffOrJumpOrAimMode	enum constants: OFF,JUMP,AIM
+org/rusherhack/client/impl/X	org/rusherhack/client/impl/MainMenuModule	constructor display name: MainMenu
+org/rusherhack/client/impl/Y	org/rusherhack/client/impl/ModuleCommand	extends ModuleCommand
+org/rusherhack/client/impl/Z	org/rusherhack/client/impl/DraggableImplPanelItemBaseImpl2Impl	extends DraggableImplPanelItemBaseImpl2
+org/rusherhack/client/impl/a	org/rusherhack/client/impl/BowAimbotModule	constructor display name: BowAimbot
+org/rusherhack/client/impl/b	org/rusherhack/client/impl/XrayModule	constructor display name: Xray
+org/rusherhack/client/impl/c	org/rusherhack/client/impl/SwitchTable	integer switch mapping arrays
+org/rusherhack/client/impl/d	org/rusherhack/client/impl/CrystalCounterHudElement	constructor display name: CrystalCounter
+org/rusherhack/client/impl/db	org/rusherhack/client/impl/ClientHelper	low confidence: inferred from structural type only
+org/rusherhack/client/impl/events/game/D	org/rusherhack/client/impl/events/game/KeyMappingDownEvent	Mixin call: isKeyMappingDown
+org/rusherhack/client/impl/events/game/render/É	org/rusherhack/client/impl/events/game/render/CameraDistanceEvent	Mixin call: getCameraDistance
+org/rusherhack/client/impl/events/game/render/Í	org/rusherhack/client/impl/events/game/render/RenderHandsEvent	Mixin call: onRenderHands
+org/rusherhack/client/impl/events/game/render/Ő	org/rusherhack/client/impl/events/game/render/ApplyItemTransformsEvent	Mixin call: onApplyItemTransforms
+org/rusherhack/client/impl/events/game/render/Ş	org/rusherhack/client/impl/events/game/render/SpawnItemParticlesEvent	Mixin call: spawnItemParticles
+org/rusherhack/client/impl/events/game/render/ŭ	org/rusherhack/client/impl/events/game/render/ViewTransformEvent	Mixin call: onViewTransform
+org/rusherhack/client/impl/events/game/render/ǉ	org/rusherhack/client/impl/events/game/render/GameEvent	low confidence: inferred from structural type only
+org/rusherhack/client/impl/events/game/render/ɗ	org/rusherhack/client/impl/events/game/render/RenderEffectEvent	Mixin call: onRenderEffect
+org/rusherhack/client/impl/events/game/render/ɶ	org/rusherhack/client/impl/events/game/render/GameEvent2	low confidence: inferred from structural type only
+org/rusherhack/client/impl/events/game/render/ʰ	org/rusherhack/client/impl/events/game/render/RenderHotbarItemEvent	Mixin call: onRenderHotbarItem
+org/rusherhack/client/impl/events/game/render/ʳ	org/rusherhack/client/impl/events/game/render/RenderChatEvent	Mixin call: onRenderChat
+org/rusherhack/client/impl/events/game/render/ͱ	org/rusherhack/client/impl/events/game/render/RenderStringEvent	Mixin call: shouldRenderString
+org/rusherhack/client/impl/events/game/render/ζ	org/rusherhack/client/impl/events/game/render/GameEvent3	low confidence: inferred from structural type only
+org/rusherhack/client/impl/events/game/render/π	org/rusherhack/client/impl/events/game/render/RenderChatInputEvent	Mixin call: onRenderChatInput
+org/rusherhack/client/impl/events/game/render/Ї	org/rusherhack/client/impl/events/game/render/SpectatorEvent	Mixin call: isSpectator
+org/rusherhack/client/impl/events/game/render/Ў	org/rusherhack/client/impl/events/game/render/RenderOverlayEvent	Mixin call: onRenderOverlay
+org/rusherhack/client/impl/events/game/render/Ъ	org/rusherhack/client/impl/events/game/render/RenderTooltipEvent	Mixin call: onRenderTooltip
+org/rusherhack/client/impl/events/game/render/ї	org/rusherhack/client/impl/events/game/render/RenderPanoramaEvent	Mixin call: onRenderPanorama
+org/rusherhack/client/impl/events/game/render/ѳ	org/rusherhack/client/impl/events/game/render/ViewTransformEvent2	Mixin call: onViewTransform
+org/rusherhack/client/impl/events/game/render/Ҡ	org/rusherhack/client/impl/events/game/render/AddParticleEvent	Mixin call: addParticle
+org/rusherhack/client/impl/events/game/render/ԇ	org/rusherhack/client/impl/events/game/render/RenderChatBackgroundEvent	Mixin call: shouldRenderChatBackground
+org/rusherhack/client/impl/events/game/render/Ԑ	org/rusherhack/client/impl/events/game/render/RenderItemSlotEvent	Mixin call: onRenderItemSlot
+org/rusherhack/client/impl/events/game/render/Ա	org/rusherhack/client/impl/events/game/render/AddExplosionEffectEvent	Mixin call: shouldAddExplosionEffect
+org/rusherhack/client/impl/events/game/render/Ճ	org/rusherhack/client/impl/events/game/render/RenderOverlayBossHealthOrPortalOrPotionEffectsInventoryMode	enum constants: BOSS_HEALTH,PORTAL,POTION_EFFECTS_INVENTORY,SCREEN_EFFECT,TEXTURE,CROSSHAIR,SCOREBOARD,TOAST_NOTIFICATION,POTION_EFFECTS; owner: RenderOverlayEvent
+org/rusherhack/client/impl/events/game/render/խ	org/rusherhack/client/impl/events/game/render/CameraSetupEvent	Mixin call: onCameraSetup
+org/rusherhack/client/impl/events/game/ì	org/rusherhack/client/impl/events/game/GameEvent	low confidence: inferred from structural type only
+org/rusherhack/client/impl/events/game/ï	org/rusherhack/client/impl/events/game/EntityStepEvent	Mixin call: onEntityStep
+org/rusherhack/client/impl/events/game/ľ	org/rusherhack/client/impl/events/game/FakePlayerEntityImplEvent	referenced/constructed by FakePlayerEntityImpl
+org/rusherhack/client/impl/events/game/ţ	org/rusherhack/client/impl/events/game/CompleteUsingItemEvent	Mixin call: onCompleteUsingItem
+org/rusherhack/client/impl/events/game/Ŭ	org/rusherhack/client/impl/events/game/HitBlockEvent	Mixin call: onHitBlock
+org/rusherhack/client/impl/events/game/Ɔ	org/rusherhack/client/impl/events/game/WeatherLevelEvent	Mixin call: getWeatherLevel
+org/rusherhack/client/impl/events/game/Ɯ	org/rusherhack/client/impl/events/game/UpdateHitResultEvent	Mixin call: onUpdateHitResult
+org/rusherhack/client/impl/events/game/Ʈ	org/rusherhack/client/impl/events/game/BlockFrictionEvent	Mixin call: getBlockFriction
+org/rusherhack/client/impl/events/game/Ǽ	org/rusherhack/client/impl/events/game/ContainerCloseEvent	Mixin call: onContainerClose
+org/rusherhack/client/impl/events/game/Ȭ	org/rusherhack/client/impl/events/game/EntityPushedEvent	Mixin call: onEntityPushed
+org/rusherhack/client/impl/events/game/Ⱥ	org/rusherhack/client/impl/events/game/DamageBlockEvent	Mixin call: onDamageBlock
+org/rusherhack/client/impl/events/game/Ȼ	org/rusherhack/client/impl/events/game/BlockSpeedFactorEvent	Mixin call: getBlockSpeedFactor
+org/rusherhack/client/impl/events/game/ɇ	org/rusherhack/client/impl/events/game/WeatherLevelRainsnowOrThunderMode	enum constants: RAINSNOW,THUNDER; owner: WeatherLevelEvent
+org/rusherhack/client/impl/events/game/ʊ	org/rusherhack/client/impl/events/game/PlayerSkinEvent	Mixin call: getPlayerSkin
+org/rusherhack/client/impl/events/game/ʕ	org/rusherhack/client/impl/events/game/HotbarScrollEvent	Mixin call: onHotbarScroll
+org/rusherhack/client/impl/events/game/ʛ	org/rusherhack/client/impl/events/game/DestroyBlockEvent	Mixin call: onDestroyBlock
+org/rusherhack/client/impl/events/game/ʳ	org/rusherhack/client/impl/events/game/EntityPushedWaterOrEntityOrBlockMode	enum constants: WATER,ENTITY,BLOCK; owner: EntityPushedEvent
+org/rusherhack/client/impl/events/game/Μ	org/rusherhack/client/impl/events/game/StopFireworkBoostEvent	Mixin call: stopFireworkBoost
+org/rusherhack/client/impl/events/game/μ	org/rusherhack/client/impl/events/game/BlockCollisionShapeEvent	Mixin call: getBlockCollisionShape
+org/rusherhack/client/impl/events/game/ϗ	org/rusherhack/client/impl/events/game/TurnEvent	Mixin call: onTurn
+org/rusherhack/client/impl/events/game/Ϣ	org/rusherhack/client/impl/events/game/ConnectToServerEvent	Mixin call: onConnectToServer
+org/rusherhack/client/impl/events/game/Ѓ	org/rusherhack/client/impl/events/game/ElytraFlyingEvent	Mixin call: isElytraFlying
+org/rusherhack/client/impl/events/game/ш	org/rusherhack/client/impl/events/game/HealthUpdateEvent	Mixin call: onHealthUpdate
+org/rusherhack/client/impl/events/game/ѐ	org/rusherhack/client/impl/events/game/EntityStepHeightEvent	Mixin call: getEntityStepHeight
+org/rusherhack/client/impl/events/game/ѡ	org/rusherhack/client/impl/events/game/ScreenshotEvent	Mixin call: onScreenshot
+org/rusherhack/client/impl/events/game/ѵ	org/rusherhack/client/impl/events/game/ItemTooltipEvent	Mixin call: getItemTooltip
+org/rusherhack/client/impl/events/game/ԟ	org/rusherhack/client/impl/events/game/PlaceBlockEvent	Mixin call: onPlaceBlock
+org/rusherhack/client/impl/events/game/Ր	org/rusherhack/client/impl/events/game/ReleaseUseItemEvent	Mixin call: onReleaseUseItem
+org/rusherhack/client/impl/events/game/մ	org/rusherhack/client/impl/events/game/BlockChangeEvent	Mixin call: onBlockChange
+org/rusherhack/client/impl/events/game/ֆ	org/rusherhack/client/impl/events/game/GameEvent2	low confidence: inferred from structural type only
+org/rusherhack/client/impl/f	org/rusherhack/client/impl/WhitelistOrAllMode	enum constants: WHITELIST,ALL
+org/rusherhack/client/impl/g	org/rusherhack/client/impl/DraggableImplPanelItemBaseImpl2ImplImpl	extends DraggableImplPanelItemBaseImpl2Impl
+org/rusherhack/client/impl/h	org/rusherhack/client/impl/KeystrokesHudElement	constructor display name: Keystrokes
+org/rusherhack/client/impl/j	org/rusherhack/client/impl/VelocityModule	constructor display name: Velocity
+org/rusherhack/client/impl/k	org/rusherhack/client/impl/AuthenticationHelper	referenced/constructed by AuthenticationWindow
+org/rusherhack/client/impl/l	org/rusherhack/client/impl/JsonConfigurationImpl3Record	referenced/constructed by JsonConfigurationImpl3
+org/rusherhack/client/impl/m	org/rusherhack/client/impl/ActiveOrUntilMoveOrMacroMode	enum constants: ACTIVE,UNTIL_MOVE,MACRO
+org/rusherhack/client/impl/n	org/rusherhack/client/impl/ClientHelper2	low confidence: inferred from structural type only
+org/rusherhack/client/impl/o	org/rusherhack/client/impl/BaritoneCommand	constructor display name: baritone
+org/rusherhack/client/impl/q	org/rusherhack/client/impl/StringHelper2	low confidence: inferred from structural type only
+org/rusherhack/client/impl/r	org/rusherhack/client/impl/WindowManagerImplHelper	referenced/constructed by WindowManagerImpl
+org/rusherhack/client/impl/render/Ò	org/rusherhack/client/impl/render/SwitchTable	role from fields and interfaces
+org/rusherhack/client/impl/render/ē	org/rusherhack/client/impl/render/FontFileEntry	role from fields and interfaces
+org/rusherhack/client/impl/render/ę	org/rusherhack/client/impl/render/HitVectorRecord	role from fields and interfaces
+org/rusherhack/client/impl/render/ĩ	org/rusherhack/client/impl/render/VertexConsumerWrapper	role from fields and interfaces
+org/rusherhack/client/impl/render/Į	org/rusherhack/client/impl/render/GpuOutlineRenderer	role from fields and interfaces
+org/rusherhack/client/impl/render/ş	org/rusherhack/client/impl/render/FloatRenderState	role from fields and interfaces
+org/rusherhack/client/impl/render/ű	org/rusherhack/client/impl/render/MinecraftFontRenderer	role from fields and interfaces
+org/rusherhack/client/impl/render/ƙ	org/rusherhack/client/impl/render/IntPair	role from fields and interfaces
+org/rusherhack/client/impl/render/Ƭ	org/rusherhack/client/impl/render/RenderCache	role from fields and interfaces
+org/rusherhack/client/impl/render/Ƿ	org/rusherhack/client/impl/render/SwitchTable2	role from fields and interfaces
+org/rusherhack/client/impl/render/Ǻ	org/rusherhack/client/impl/render/RenderBufferSource	role from fields and interfaces
+org/rusherhack/client/impl/render/ǿ	org/rusherhack/client/impl/render/RoundedShapeGeometry	role from fields and interfaces
+org/rusherhack/client/impl/render/Ț	org/rusherhack/client/impl/render/CustomFontRenderer	role from fields and interfaces
+org/rusherhack/client/impl/render/ȡ	org/rusherhack/client/impl/render/ShapeRenderState	role from fields and interfaces
+org/rusherhack/client/impl/render/Ȼ	org/rusherhack/client/impl/render/PipelineRenderState	role from fields and interfaces
+org/rusherhack/client/impl/render/ȿ	org/rusherhack/client/impl/render/GlyphMetrics	role from fields and interfaces
+org/rusherhack/client/impl/render/ɭ	org/rusherhack/client/impl/render/BlurRenderer	role from fields and interfaces
+org/rusherhack/client/impl/render/ɼ	org/rusherhack/client/impl/render/FaceGeometry	role from fields and interfaces
+org/rusherhack/client/impl/render/ɾ	org/rusherhack/client/impl/render/RenderTexture	role from fields and interfaces
+org/rusherhack/client/impl/render/Γ	org/rusherhack/client/impl/render/ShapePipelineState	role from fields and interfaces
+org/rusherhack/client/impl/render/Ο	org/rusherhack/client/impl/render/ShaderFeature	role from fields and interfaces
+org/rusherhack/client/impl/render/ϋ	org/rusherhack/client/impl/render/Renderer3D	role from fields and interfaces
+org/rusherhack/client/impl/render/Ј	org/rusherhack/client/impl/render/GlyphPosition	role from fields and interfaces
+org/rusherhack/client/impl/render/В	org/rusherhack/client/impl/render/GlyphImage	role from fields and interfaces
+org/rusherhack/client/impl/render/Г	org/rusherhack/client/impl/render/BatchRenderState	role from fields and interfaces
+org/rusherhack/client/impl/render/Ъ	org/rusherhack/client/impl/render/Renderer2D	role from fields and interfaces
+org/rusherhack/client/impl/render/Ѫ	org/rusherhack/client/impl/render/RenderBufferWrapper	role from fields and interfaces
+org/rusherhack/client/impl/render/Ҁ	org/rusherhack/client/impl/render/GlyphAdvance	role from fields and interfaces
+org/rusherhack/client/impl/render/Ҍ	org/rusherhack/client/impl/render/FontGlyphSource	role from fields and interfaces
+org/rusherhack/client/impl/render/Ґ	org/rusherhack/client/impl/render/RenderConsumerWrapper	role from fields and interfaces
+org/rusherhack/client/impl/render/Ғ	org/rusherhack/client/impl/render/ShapeGeometry	role from fields and interfaces
+org/rusherhack/client/impl/render/ҝ	org/rusherhack/client/impl/render/OutlineBufferSource	role from fields and interfaces
+org/rusherhack/client/impl/render/Ӑ	org/rusherhack/client/impl/render/OutlineVertexConsumers	role from fields and interfaces
+org/rusherhack/client/impl/render/Ԓ	org/rusherhack/client/impl/render/FontFamily	role from fields and interfaces
+org/rusherhack/client/impl/render/ԡ	org/rusherhack/client/impl/render/FontRegistry	role from fields and interfaces
+org/rusherhack/client/impl/render/ԣ	org/rusherhack/client/impl/render/RenderTypeCache	role from fields and interfaces
+org/rusherhack/client/impl/s	org/rusherhack/client/impl/AntiPacketModule	constructor display name: AntiPacket
+org/rusherhack/client/impl/t	org/rusherhack/client/impl/DraggableImplHelper	referenced/constructed by DraggableImpl
+org/rusherhack/client/impl/u	org/rusherhack/client/impl/ClientInterface	low confidence: inferred from structural type only
+org/rusherhack/client/impl/v	org/rusherhack/client/impl/BreadCrumbsModule	constructor display name: BreadCrumbs
+org/rusherhack/client/impl/w	org/rusherhack/client/impl/PlayerViewRecord	referenced/constructed by PlayerViewHudElement
+org/rusherhack/client/impl/x	org/rusherhack/client/impl/AntiQuitModule	constructor display name: AntiQuit
+org/rusherhack/client/impl/y	org/rusherhack/client/impl/ParticleOrSoundOrNormalMode	enum constants: PARTICLE,SOUND,NORMAL
+org/rusherhack/client/impl/yd	org/rusherhack/client/impl/ClientHelper3	low confidence: inferred from structural type only
+org/rusherhack/client/impl/z	org/rusherhack/client/impl/ListView	extends ListView
+org/rusherhack/client/impl/ª	org/rusherhack/client/impl/VanillaOrPearlOrDoorMode	enum constants: VANILLA,PEARL,DOOR,SAND
+org/rusherhack/client/impl/µ	org/rusherhack/client/impl/AutoTraderModule	constructor display name: AutoTrader
+org/rusherhack/client/impl/º	org/rusherhack/client/impl/FakePlayerEntityImpl	extends FakePlayerEntity
+org/rusherhack/client/impl/Á	org/rusherhack/client/impl/RusherHackClientHelper	referenced/constructed by RusherHackClient
+org/rusherhack/client/impl/Â	org/rusherhack/client/impl/IgniteModule	constructor display name: Ignite
+org/rusherhack/client/impl/Ã	org/rusherhack/client/impl/ColorSetting	extends ColorSetting
+org/rusherhack/client/impl/Æ	org/rusherhack/client/impl/FastUseModule	constructor display name: FastUse
+org/rusherhack/client/impl/Ç	org/rusherhack/client/impl/DraggableImplPanelItemBaseImpl2ImplImpl4Helper	referenced/constructed by DraggableImplPanelItemBaseImpl2ImplImpl4
+org/rusherhack/client/impl/È	org/rusherhack/client/impl/SafewalkModule	constructor display name: Safewalk
+org/rusherhack/client/impl/É	org/rusherhack/client/impl/JsonConfigurationImpl	extends JsonConfiguration
+org/rusherhack/client/impl/Ê	org/rusherhack/client/impl/BooleanSetting8Impl	extends BooleanSetting8
+org/rusherhack/client/impl/Ì	org/rusherhack/client/impl/AboveOrTopOrBottomMode	enum constants: ABOVE,TOP,BOTTOM
+org/rusherhack/client/impl/Î	org/rusherhack/client/impl/PanelHandlerBaseImpl	extends PanelHandlerBase
+org/rusherhack/client/impl/Ð	org/rusherhack/client/impl/AllOrBlacklistOrWhitelistMode	enum constants: ALL,BLACKLIST,WHITELIST
+org/rusherhack/client/impl/Ñ	org/rusherhack/client/impl/TimerListSettingHelper	low confidence: inferred from structural type only
+org/rusherhack/client/impl/Ó	org/rusherhack/client/impl/SwitchTable2	integer switch mapping arrays
+org/rusherhack/client/impl/Ô	org/rusherhack/client/impl/ExtraTooltipsHelper	referenced/constructed by ExtraTooltipsModule
+org/rusherhack/client/impl/Ù	org/rusherhack/client/impl/BooleanSetting	extends BooleanSetting
+org/rusherhack/client/impl/Ú	org/rusherhack/client/impl/MacroOrActiveMode	enum constants: MACRO,ACTIVE
+org/rusherhack/client/impl/Û	org/rusherhack/client/impl/ShortOrLongMode	enum constants: SHORT,LONG
+org/rusherhack/client/impl/Ü	org/rusherhack/client/impl/TimerOrNormalMode	enum constants: TIMER,NORMAL
+org/rusherhack/client/impl/Ý	org/rusherhack/client/impl/ChamsModule	constructor display name: Chams
+org/rusherhack/client/impl/Þ	org/rusherhack/client/impl/AutoShearModule	constructor display name: AutoShear
+org/rusherhack/client/impl/ß	org/rusherhack/client/impl/Renderable2DImpl3Impl2Impl	extends Renderable2DImpl3Impl2
+org/rusherhack/client/impl/á	org/rusherhack/client/impl/AutoTraderRecord	referenced/constructed by AutoTraderModule
+org/rusherhack/client/impl/ã	org/rusherhack/client/impl/OptionEnum	enum constants: 
+org/rusherhack/client/impl/å	org/rusherhack/client/impl/OffOrBackgroundOrTextMode	enum constants: OFF,BACKGROUND,TEXT
+org/rusherhack/client/impl/è	org/rusherhack/client/impl/BreedCommand	constructor display name: breed
+org/rusherhack/client/impl/é	org/rusherhack/client/impl/ESPHelper	referenced/constructed by ESPModule
+org/rusherhack/client/impl/ê	org/rusherhack/client/impl/ColorSetting2	extends ColorSetting
+org/rusherhack/client/impl/ë	org/rusherhack/client/impl/LagDetectorModule	constructor display name: LagDetector
+org/rusherhack/client/impl/í	org/rusherhack/client/impl/BaritoneOrNormalMode	enum constants: BARITONE,NORMAL
+org/rusherhack/client/impl/ï	org/rusherhack/client/impl/ExtraChestHelper	referenced/constructed by ExtraChestModule
+org/rusherhack/client/impl/ð	org/rusherhack/client/impl/DraggableImpl	implements IDraggable
+org/rusherhack/client/impl/ñ	org/rusherhack/client/impl/ForcePlaceModule	constructor display name: ForcePlace
+org/rusherhack/client/impl/ò	org/rusherhack/client/impl/Renderable2DImplImpl	extends Renderable2DImpl
+org/rusherhack/client/impl/ó	org/rusherhack/client/impl/Renderable2DImpl	implements IRenderable2D
+org/rusherhack/client/impl/ô	org/rusherhack/client/impl/StringHelper3	low confidence: inferred from structural type only
+org/rusherhack/client/impl/õ	org/rusherhack/client/impl/WhitelistOrBlacklistMode	enum constants: WHITELIST,BLACKLIST
+org/rusherhack/client/impl/ö	org/rusherhack/client/impl/AuthenticationHelperHelper2Helper	referenced/constructed by AuthenticationHelperHelper2
+org/rusherhack/client/impl/ø	org/rusherhack/client/impl/ExtraSignModule	constructor display name: ExtraSign
+org/rusherhack/client/impl/ù	org/rusherhack/client/impl/BlockOutlineModule	constructor display name: BlockOutline
+org/rusherhack/client/impl/ú	org/rusherhack/client/impl/CustomFontModule	constructor display name: CustomFont
+org/rusherhack/client/impl/û	org/rusherhack/client/impl/ConfigManagerImpl	implements IConfigManager
+org/rusherhack/client/impl/ÿ	org/rusherhack/client/impl/RenderableNotification	extends RenderableNotification
+org/rusherhack/client/impl/Ā	org/rusherhack/client/impl/BindManagerImpl	implements IBindManager
+org/rusherhack/client/impl/ă	org/rusherhack/client/impl/TrajectoriesModule	constructor display name: Trajectories
+org/rusherhack/client/impl/Ą	org/rusherhack/client/impl/WeirdOrNormalMode	enum constants: WEIRD,NORMAL
+org/rusherhack/client/impl/Ć	org/rusherhack/client/impl/SwitchTable3	integer switch mapping arrays
+org/rusherhack/client/impl/ć	org/rusherhack/client/impl/LogImpl	implements ILog
+org/rusherhack/client/impl/Ĉ	org/rusherhack/client/impl/ListItemContent	extends ListItemContent
+org/rusherhack/client/impl/ĉ	org/rusherhack/client/impl/VanillaOrAlternateOrSequentialMode	enum constants: VANILLA,ALTERNATE,SEQUENTIAL,INSTANT
+org/rusherhack/client/impl/Ċ	org/rusherhack/client/impl/StringSetting	extends StringSetting
+org/rusherhack/client/impl/ċ	org/rusherhack/client/impl/TranslateRecord	referenced/constructed by TranslateModule
+org/rusherhack/client/impl/Č	org/rusherhack/client/impl/NoRenderModule	constructor display name: NoRender
+org/rusherhack/client/impl/Ď	org/rusherhack/client/impl/FeatureListHudElement	constructor display name: FeatureList
+org/rusherhack/client/impl/Đ	org/rusherhack/client/impl/ClosestOrNewestOrOldestMode	enum constants: CLOSEST,NEWEST,OLDEST
+org/rusherhack/client/impl/đ	org/rusherhack/client/impl/AutoNametagModule	constructor display name: AutoNametag
+org/rusherhack/client/impl/Ē	org/rusherhack/client/impl/LagReducerModule	constructor display name: LagReducer
+org/rusherhack/client/impl/ē	org/rusherhack/client/impl/ReferenceableImpl	implements IReferenceable
+org/rusherhack/client/impl/Ĕ	org/rusherhack/client/impl/OnlineTimeHudElement	constructor display name: OnlineTime
+org/rusherhack/client/impl/Ė	org/rusherhack/client/impl/ArgImpl	implements IArg
+org/rusherhack/client/impl/Ę	org/rusherhack/client/impl/ArgImpl2	implements IArg
+org/rusherhack/client/impl/ę	org/rusherhack/client/impl/FileOutput	extends FileOutput
+org/rusherhack/client/impl/Ě	org/rusherhack/client/impl/FeatureCommand	extends FeatureCommand
+org/rusherhack/client/impl/ě	org/rusherhack/client/impl/ClientHelper4	low confidence: inferred from structural type only
+org/rusherhack/client/impl/ĝ	org/rusherhack/client/impl/FullBrightModule	constructor display name: FullBright
+org/rusherhack/client/impl/Ġ	org/rusherhack/client/impl/PlaceOrExplodeMode	enum constants: PLACE,EXPLODE
+org/rusherhack/client/impl/ġ	org/rusherhack/client/impl/GrimOrLegitOrAntiMode	enum constants: GRIM,LEGIT,ANTI,TP,PACKET,NEW_GRIM
+org/rusherhack/client/impl/Ģ	org/rusherhack/client/impl/AutoCrystalNullSettingImpl	extends AutoCrystalNullSetting
+org/rusherhack/client/impl/Ĥ	org/rusherhack/client/impl/MemoryHudElement	constructor display name: Memory
+org/rusherhack/client/impl/Ħ	org/rusherhack/client/impl/BreakESPModule	constructor display name: BreakESP
+org/rusherhack/client/impl/ħ	org/rusherhack/client/impl/ParkourModule	constructor display name: Parkour
+org/rusherhack/client/impl/Ĩ	org/rusherhack/client/impl/ClickableImpl	implements IClickable
+org/rusherhack/client/impl/ĩ	org/rusherhack/client/impl/AutoFarmModule	constructor display name: AutoFarm
+org/rusherhack/client/impl/Ī	org/rusherhack/client/impl/ResizeableHudElement	extends ResizeableHudElement
+org/rusherhack/client/impl/Į	org/rusherhack/client/impl/SwitchTable4	integer switch mapping arrays
+org/rusherhack/client/impl/Ĳ	org/rusherhack/client/impl/BracketsOrOffOrNormalMode	enum constants: BRACKETS,OFF,NORMAL
+org/rusherhack/client/impl/ĳ	org/rusherhack/client/impl/UUIDStringHelper	low confidence: inferred from structural type only
+org/rusherhack/client/impl/ĵ	org/rusherhack/client/impl/AutoReconnectModule	constructor display name: AutoReconnect
+org/rusherhack/client/impl/ķ	org/rusherhack/client/impl/DirectionHudElement	constructor display name: Direction
+org/rusherhack/client/impl/ĸ	org/rusherhack/client/impl/YawCommand	constructor display name: yaw
+org/rusherhack/client/impl/Ĺ	org/rusherhack/client/impl/AutoCrystalNullSettingImpl2	extends AutoCrystalNullSetting
+org/rusherhack/client/impl/ĺ	org/rusherhack/client/impl/RichPresenceHelper	referenced/constructed by RichPresenceModule
+org/rusherhack/client/impl/Ļ	org/rusherhack/client/impl/WindowContentHandlerBase	extends WindowContentHandlerBase
+org/rusherhack/client/impl/ļ	org/rusherhack/client/impl/AutoTraderRecord2	referenced/constructed by AutoTraderModule
+org/rusherhack/client/impl/Ŀ	org/rusherhack/client/impl/RangeCircleModule	constructor display name: RangeCircle
+org/rusherhack/client/impl/ŀ	org/rusherhack/client/impl/SelfBlockModule	constructor display name: SelfBlock
+org/rusherhack/client/impl/Ł	org/rusherhack/client/impl/SwitchTable5	integer switch mapping arrays
+org/rusherhack/client/impl/ł	org/rusherhack/client/impl/NewSWindow	constructor display name: New %s
+org/rusherhack/client/impl/Ń	org/rusherhack/client/impl/SkyOrPlayerOrCustomMode	enum constants: SKY,PLAYER,CUSTOM,VOID
+org/rusherhack/client/impl/ń	org/rusherhack/client/impl/ReferenceableImplImpl	extends ReferenceableImpl
+org/rusherhack/client/impl/Ň	org/rusherhack/client/impl/GreenTextModule	constructor display name: GreenText
+org/rusherhack/client/impl/ň	org/rusherhack/client/impl/ColorSetting3	extends ColorSetting
+org/rusherhack/client/impl/ŉ	org/rusherhack/client/impl/ClickableImplImpl	extends ClickableImpl
+org/rusherhack/client/impl/Ŋ	org/rusherhack/client/impl/StaticOrDynamicMode2	enum constants: STATIC,DYNAMIC
+org/rusherhack/client/impl/Ō	org/rusherhack/client/impl/TwoOrThreeOrOneMode	enum constants: TWO,THREE,ONE
+org/rusherhack/client/impl/ō	org/rusherhack/client/impl/SwitchTable6	integer switch mapping arrays
+org/rusherhack/client/impl/Ŏ	org/rusherhack/client/impl/SwitchTable7	integer switch mapping arrays
+org/rusherhack/client/impl/Ő	org/rusherhack/client/impl/BordersModule	constructor display name: Borders
+org/rusherhack/client/impl/Œ	org/rusherhack/client/impl/WhitelistOrBlacklistOrTargetsMode	enum constants: WHITELIST,BLACKLIST,TARGETS
+org/rusherhack/client/impl/œ	org/rusherhack/client/impl/FancyChatModule	constructor display name: FancyChat
+org/rusherhack/client/impl/Ŕ	org/rusherhack/client/impl/RotationManagerImpl	implements IRotationManager
+org/rusherhack/client/impl/Ŗ	org/rusherhack/client/impl/ModuleCommand2	extends ModuleCommand
+org/rusherhack/client/impl/ŗ	org/rusherhack/client/impl/RichPresenceHelper2	referenced/constructed by RichPresenceModule
+org/rusherhack/client/impl/Ř	org/rusherhack/client/impl/ListItem	extends ListItem
+org/rusherhack/client/impl/ř	org/rusherhack/client/impl/ClientHelper5	low confidence: inferred from structural type only
+org/rusherhack/client/impl/Ś	org/rusherhack/client/impl/AltManagerWindow	constructor display name: Alt Manager
+org/rusherhack/client/impl/Ŝ	org/rusherhack/client/impl/Renderable2DImpl3ImplHelper	referenced/constructed by Renderable2DImpl3Impl
+org/rusherhack/client/impl/ŝ	org/rusherhack/client/impl/DraggableImplPanelItemBase	extends PanelItemBase
+org/rusherhack/client/impl/Ş	org/rusherhack/client/impl/AutoBreedModule	constructor display name: AutoBreed
+org/rusherhack/client/impl/ş	org/rusherhack/client/impl/ChatAppendModule	constructor display name: ChatAppend
+org/rusherhack/client/impl/š	org/rusherhack/client/impl/FastBreakQueueHudElement	constructor display name: FastBreakQueue
+org/rusherhack/client/impl/Ţ	org/rusherhack/client/impl/ClientHelper6	low confidence: inferred from structural type only
+org/rusherhack/client/impl/ť	org/rusherhack/client/impl/DraggableImplPanelItemBaseImpl	extends DraggableImplPanelItemBase
+org/rusherhack/client/impl/Ŧ	org/rusherhack/client/impl/ColorsModule	constructor display name: Colors
+org/rusherhack/client/impl/ŧ	org/rusherhack/client/impl/Md5OrDerpOrMorseCodeMode	enum constants: MD5,DERP,MORSE_CODE,NHACK,REVERSE,CLASSIC,L33T,UWU,BRAILLE
+org/rusherhack/client/impl/Ū	org/rusherhack/client/impl/AutoEXPModule	constructor display name: AutoEXP
+org/rusherhack/client/impl/ū	org/rusherhack/client/impl/BottomOrTopMode	enum constants: BOTTOM,TOP
+org/rusherhack/client/impl/ŭ	org/rusherhack/client/impl/CommandDispatcherImpl	implements ICommandDispatcher
+org/rusherhack/client/impl/Ů	org/rusherhack/client/impl/BackgroundModule	constructor display name: Background
+org/rusherhack/client/impl/ů	org/rusherhack/client/impl/FPSHudElement	constructor display name: FPS
+org/rusherhack/client/impl/Ű	org/rusherhack/client/impl/ElytraFlyModule	constructor display name: ElytraFly
+org/rusherhack/client/impl/ű	org/rusherhack/client/impl/AvoidOrOffOrAggravateMode	enum constants: AVOID,OFF,AGGRAVATE
+org/rusherhack/client/impl/Ų	org/rusherhack/client/impl/ArgImpl3	implements IArg
+org/rusherhack/client/impl/ų	org/rusherhack/client/impl/ExtraChestHelper2	referenced/constructed by ExtraChestModule
+org/rusherhack/client/impl/Ŵ	org/rusherhack/client/impl/TopOrBottomMode	enum constants: TOP,BOTTOM
+org/rusherhack/client/impl/ŵ	org/rusherhack/client/impl/VanillaOrNcpMode	enum constants: VANILLA,NCP
+org/rusherhack/client/impl/Ŷ	org/rusherhack/client/impl/Logger	extends Logger
+org/rusherhack/client/impl/ŷ	org/rusherhack/client/impl/PluginCommand	constructor display name: plugin
+org/rusherhack/client/impl/Ÿ	org/rusherhack/client/impl/RusherHackClientHelper3Helper2	referenced/constructed by RusherHackClientHelper3
+org/rusherhack/client/impl/ź	org/rusherhack/client/impl/RusherHackClientHelper5Helper	referenced/constructed by RusherHackClientHelper5
+org/rusherhack/client/impl/Ż	org/rusherhack/client/impl/AutoSorterPullingOrPuttingOrIdlingMode	enum constants: PULLING,PUTTING,IDLING; owner: AutoSorterModule
+org/rusherhack/client/impl/ż	org/rusherhack/client/impl/ClientHelper7	low confidence: inferred from structural type only
+org/rusherhack/client/impl/Ž	org/rusherhack/client/impl/LiquidInteractModule	constructor display name: LiquidInteract
+org/rusherhack/client/impl/ž	org/rusherhack/client/impl/JsonConfigurationImpl6Record	referenced/constructed by JsonConfigurationImpl6
+org/rusherhack/client/impl/ſ	org/rusherhack/client/impl/SearchBlockListSetting	extends BlockListSetting
+org/rusherhack/client/impl/ƀ	org/rusherhack/client/impl/ClickGUIModule	constructor display name: ClickGUI
+org/rusherhack/client/impl/Ɓ	org/rusherhack/client/impl/LaggerModule	constructor display name: Lagger
+org/rusherhack/client/impl/ƃ	org/rusherhack/client/impl/InfiniteOrNormalMode	enum constants: INFINITE,NORMAL
+org/rusherhack/client/impl/Ƅ	org/rusherhack/client/impl/JsonConfigurationImpl2	extends JsonConfiguration
+org/rusherhack/client/impl/Ɔ	org/rusherhack/client/impl/PlayerCountHudElement	constructor display name: PlayerCount
+org/rusherhack/client/impl/Ƈ	org/rusherhack/client/impl/BindManagerImplHelper	referenced/constructed by BindManagerImpl
+org/rusherhack/client/impl/Ɖ	org/rusherhack/client/impl/TestCommand	constructor display name: test
+org/rusherhack/client/impl/Ɗ	org/rusherhack/client/impl/WhitelistOrAllOrBlacklistMode	enum constants: WHITELIST,ALL,BLACKLIST
+org/rusherhack/client/impl/Ƌ	org/rusherhack/client/impl/FirstPersonOrThirdPersonOrDynamicMode	enum constants: FIRST_PERSON,THIRD_PERSON,DYNAMIC
+org/rusherhack/client/impl/ƌ	org/rusherhack/client/impl/AntiAFKModule	constructor display name: AntiAFK
+org/rusherhack/client/impl/ƍ	org/rusherhack/client/impl/PositionHudElement	constructor display name: Position
+org/rusherhack/client/impl/Ə	org/rusherhack/client/impl/ClientHelper8	low confidence: inferred from structural type only
+org/rusherhack/client/impl/Ɛ	org/rusherhack/client/impl/FastBreakModule	constructor display name: FastBreak
+org/rusherhack/client/impl/Ƒ	org/rusherhack/client/impl/ListItem2	extends ListItem
+org/rusherhack/client/impl/Ɠ	org/rusherhack/client/impl/SwitchTable8	integer switch mapping arrays
+org/rusherhack/client/impl/ƕ	org/rusherhack/client/impl/ArgImpl4	implements IArg
+org/rusherhack/client/impl/Ƙ	org/rusherhack/client/impl/PlayerViewHelper	referenced/constructed by PlayerViewHudElement
+org/rusherhack/client/impl/ƙ	org/rusherhack/client/impl/WhitelistOrAllOrBlacklistMode2	enum constants: WHITELIST,ALL,BLACKLIST
+org/rusherhack/client/impl/Ɯ	org/rusherhack/client/impl/AutoToolModule	constructor display name: AutoTool
+org/rusherhack/client/impl/Ɲ	org/rusherhack/client/impl/AnnouncerModule	constructor display name: Announcer
+org/rusherhack/client/impl/ƞ	org/rusherhack/client/impl/JsonConfigurationImpl8Record	referenced/constructed by JsonConfigurationImpl8
+org/rusherhack/client/impl/Ơ	org/rusherhack/client/impl/NormalOrCreativeMode	enum constants: NORMAL,CREATIVE
+org/rusherhack/client/impl/Ƥ	org/rusherhack/client/impl/ExtraChatModule	constructor display name: ExtraChat
+org/rusherhack/client/impl/ƨ	org/rusherhack/client/impl/FieldRegistryImpl	implements IFieldRegistry
+org/rusherhack/client/impl/Ʃ	org/rusherhack/client/impl/ShulkerCeptionModule	constructor display name: ShulkerCeption
+org/rusherhack/client/impl/ƪ	org/rusherhack/client/impl/ArgImpl5	implements IArg
+org/rusherhack/client/impl/Ƭ	org/rusherhack/client/impl/ModuleCommand3	extends ModuleCommand
+org/rusherhack/client/impl/ƭ	org/rusherhack/client/impl/AutoTotemModule	constructor display name: AutoTotem
+org/rusherhack/client/impl/Ư	org/rusherhack/client/impl/RemoveOrFlyMode	enum constants: REMOVE,FLY
+org/rusherhack/client/impl/ư	org/rusherhack/client/impl/ESPHelper2	referenced/constructed by ESPModule
+org/rusherhack/client/impl/Ʊ	org/rusherhack/client/impl/CoordsCommand	constructor display name: coords
+org/rusherhack/client/impl/Ʋ	org/rusherhack/client/impl/OutOfRangeOrEmptyWhitelistOrNoProfessionMode	enum constants: OUT_OF_RANGE,EMPTY_WHITELIST,NO_PROFESSION,EMPTY_TRADE_LIST,ALREADY_CHECKED,EMPTY_TRADE_MAP
+org/rusherhack/client/impl/Ƴ	org/rusherhack/client/impl/LinesOrFillOrOutlineMode	enum constants: LINES,FILL,OUTLINE
+org/rusherhack/client/impl/ƴ	org/rusherhack/client/impl/JsonConfigurationImpl3	extends JsonConfiguration
+org/rusherhack/client/impl/Ƶ	org/rusherhack/client/impl/SwitchTable9	integer switch mapping arrays
+org/rusherhack/client/impl/ƶ	org/rusherhack/client/impl/AntiSpamModule	constructor display name: AntiSpam
+org/rusherhack/client/impl/Ʒ	org/rusherhack/client/impl/RichPresenceHelper3	referenced/constructed by RichPresenceModule
+org/rusherhack/client/impl/Ƹ	org/rusherhack/client/impl/BaseFinderModule	constructor display name: BaseFinder
+org/rusherhack/client/impl/ƹ	org/rusherhack/client/impl/Renderable2DImpl3ImplHelper2	referenced/constructed by Renderable2DImpl3Impl
+org/rusherhack/client/impl/ƺ	org/rusherhack/client/impl/BooleanSetting2	extends BooleanSetting
+org/rusherhack/client/impl/Ƽ	org/rusherhack/client/impl/RelationManagerImpl	implements IRelationManager
+org/rusherhack/client/impl/ƽ	org/rusherhack/client/impl/ColorSetting4	extends ColorSetting
+org/rusherhack/client/impl/ƾ	org/rusherhack/client/impl/BooleanSetting3	extends BooleanSetting
+org/rusherhack/client/impl/ƿ	org/rusherhack/client/impl/SolidOrBouncyOrDolphinMode	enum constants: SOLID,BOUNCY,DOLPHIN,STRICT
+org/rusherhack/client/impl/Ǆ	org/rusherhack/client/impl/BooleanSetting4	extends BooleanSetting
+org/rusherhack/client/impl/ǆ	org/rusherhack/client/impl/ThemeModule	constructor display name: Theme
+org/rusherhack/client/impl/ǉ	org/rusherhack/client/impl/StringHelper4	low confidence: inferred from structural type only
+org/rusherhack/client/impl/ǌ	org/rusherhack/client/impl/PacketOrNormalMode	enum constants: PACKET,NORMAL
+org/rusherhack/client/impl/ǎ	org/rusherhack/client/impl/GhostHandModule	constructor display name: GhostHand
+org/rusherhack/client/impl/Ǐ	org/rusherhack/client/impl/AutoSorterHelper	referenced/constructed by AutoSorterModule
+org/rusherhack/client/impl/ǐ	org/rusherhack/client/impl/WeatherHudElement	constructor display name: Weather
+org/rusherhack/client/impl/Ǒ	org/rusherhack/client/impl/ESPModule	constructor display name: ESP
+org/rusherhack/client/impl/ǒ	org/rusherhack/client/impl/FortuneOrSilktouchMode	enum constants: FORTUNE,SILKTOUCH
+org/rusherhack/client/impl/Ǔ	org/rusherhack/client/impl/StringHelper5	low confidence: inferred from structural type only
+org/rusherhack/client/impl/ǔ	org/rusherhack/client/impl/BlacklistOrAllOrWhitelistMode	enum constants: BLACKLIST,ALL,WHITELIST
+org/rusherhack/client/impl/Ǖ	org/rusherhack/client/impl/PrefixCommand	constructor display name: prefix
+org/rusherhack/client/impl/ǖ	org/rusherhack/client/impl/FireworkOrBoostOrPacketMode	enum constants: FIREWORK,BOOST,PACKET,CONTROL,PITCH_PILOT,OFF,BOUNCE
+org/rusherhack/client/impl/Ǘ	org/rusherhack/client/impl/ServerBrandHudElement	constructor display name: ServerBrand
+org/rusherhack/client/impl/ǘ	org/rusherhack/client/impl/RusherHackClientHelper2	referenced/constructed by RusherHackClient
+org/rusherhack/client/impl/Ǚ	org/rusherhack/client/impl/AbstractCommand	extends AbstractCommand
+org/rusherhack/client/impl/ǚ	org/rusherhack/client/impl/ClientHelper9	low confidence: inferred from structural type only
+org/rusherhack/client/impl/Ǜ	org/rusherhack/client/impl/DubCounterHudElement	constructor display name: DubCounter
+org/rusherhack/client/impl/ǜ	org/rusherhack/client/impl/OutOrInMode	enum constants: OUT,IN
+org/rusherhack/client/impl/ǝ	org/rusherhack/client/impl/TravelCommand	constructor display name: travel
+org/rusherhack/client/impl/Ǟ	org/rusherhack/client/impl/ExtraCraftHelper	referenced/constructed by ExtraCraftModule
+org/rusherhack/client/impl/ǟ	org/rusherhack/client/impl/DynamicOrStaticMode	enum constants: DYNAMIC,STATIC
+org/rusherhack/client/impl/Ǡ	org/rusherhack/client/impl/ChatColorsModule	constructor display name: ChatColors
+org/rusherhack/client/impl/ǥ	org/rusherhack/client/impl/AutoSorterHelper2	referenced/constructed by AutoSorterModule
+org/rusherhack/client/impl/Ǧ	org/rusherhack/client/impl/ClickableImplImpl2	extends ClickableImpl
+org/rusherhack/client/impl/Ǫ	org/rusherhack/client/impl/AutoOrMacroMode	enum constants: AUTO,MACRO
+org/rusherhack/client/impl/Ǯ	org/rusherhack/client/impl/Renderable2DImpl3Impl	extends Renderable2DImpl3
+org/rusherhack/client/impl/ǯ	org/rusherhack/client/impl/AuthenticationHelperHelper3Helper	referenced/constructed by AuthenticationHelperHelper3
+org/rusherhack/client/impl/ǰ	org/rusherhack/client/impl/AuraModule	constructor display name: Aura
+org/rusherhack/client/impl/Ǳ	org/rusherhack/client/impl/WindowManagerImpl	implements IWindowManager
+org/rusherhack/client/impl/ǳ	org/rusherhack/client/impl/ClientInterface2	low confidence: inferred from structural type only
+org/rusherhack/client/impl/Ǵ	org/rusherhack/client/impl/SwitchTable10	integer switch mapping arrays
+org/rusherhack/client/impl/ǵ	org/rusherhack/client/impl/LogoHudElement	constructor display name: Logo
+org/rusherhack/client/impl/Ƕ	org/rusherhack/client/impl/ShutdownCommand	constructor display name: shutdown
+org/rusherhack/client/impl/Ƿ	org/rusherhack/client/impl/ClientHelper10	low confidence: inferred from structural type only
+org/rusherhack/client/impl/Ǹ	org/rusherhack/client/impl/UpperCaseOrNormalOrLowerCaseMode	enum constants: UPPER_CASE,NORMAL,LOWER_CASE
+org/rusherhack/client/impl/ǹ	org/rusherhack/client/impl/BaritoneOrNormalMode2	enum constants: BARITONE,NORMAL
+org/rusherhack/client/impl/Ǻ	org/rusherhack/client/impl/ManagedTextureImpl	extends ManagedTexture
+org/rusherhack/client/impl/ǻ	org/rusherhack/client/impl/BindableImpl	implements IBindable
+org/rusherhack/client/impl/ǽ	org/rusherhack/client/impl/ExtraChestHelper3	referenced/constructed by ExtraChestModule
+org/rusherhack/client/impl/Ȁ	org/rusherhack/client/impl/BooleanSetting5	extends BooleanSetting
+org/rusherhack/client/impl/ȁ	org/rusherhack/client/impl/DelayOrSpoofMode	enum constants: DELAY,SPOOF
+org/rusherhack/client/impl/Ȃ	org/rusherhack/client/impl/ModuleCommand4	extends ModuleCommand
+org/rusherhack/client/impl/ȃ	org/rusherhack/client/impl/NormalOrHealthMode	enum constants: NORMAL,HEALTH
+org/rusherhack/client/impl/ȇ	org/rusherhack/client/impl/AutoCrystalNullSetting	extends NullSetting
+org/rusherhack/client/impl/Ȉ	org/rusherhack/client/impl/SendCommand	constructor display name: send
+org/rusherhack/client/impl/ȉ	org/rusherhack/client/impl/AuthenticationHelperHelper	referenced/constructed by AuthenticationHelper
+org/rusherhack/client/impl/Ȋ	org/rusherhack/client/impl/BossStackModule	constructor display name: BossStack
+org/rusherhack/client/impl/Ȍ	org/rusherhack/client/impl/HclipCommand	constructor display name: hclip
+org/rusherhack/client/impl/ȍ	org/rusherhack/client/impl/BothOrChatOrHudMode	enum constants: BOTH,CHAT,HUD
+org/rusherhack/client/impl/Ȏ	org/rusherhack/client/impl/PitchCommand	constructor display name: pitch
+org/rusherhack/client/impl/ȕ	org/rusherhack/client/impl/OffOrGrimOrNcpMode	enum constants: OFF,GRIM,NCP
+org/rusherhack/client/impl/Ȗ	org/rusherhack/client/impl/ZoomModule	constructor display name: Zoom
+org/rusherhack/client/impl/ȗ	org/rusherhack/client/impl/FurthestOrHighestOrLowestMode	enum constants: FURTHEST,HIGHEST,LOWEST
+org/rusherhack/client/impl/Ș	org/rusherhack/client/impl/AutoEatModule	constructor display name: AutoEat
+org/rusherhack/client/impl/Ț	org/rusherhack/client/impl/ColorSetting5	extends ColorSetting
+org/rusherhack/client/impl/ț	org/rusherhack/client/impl/BaritoneModule	constructor display name: Baritone
+org/rusherhack/client/impl/Ȝ	org/rusherhack/client/impl/RusherHackRegistryImpl	implements IRusherHackRegistry
+org/rusherhack/client/impl/ȝ	org/rusherhack/client/impl/HelpCommand	constructor display name: help
+org/rusherhack/client/impl/ȟ	org/rusherhack/client/impl/AutoArmorModule	constructor display name: AutoArmor
+org/rusherhack/client/impl/ȡ	org/rusherhack/client/impl/TopOrRightOrBottomMode	enum constants: TOP,RIGHT,BOTTOM,LEFT
+org/rusherhack/client/impl/Ȣ	org/rusherhack/client/impl/DraggableImplPanelItemBaseImpl2	extends DraggableImplPanelItemBase
+org/rusherhack/client/impl/ȣ	org/rusherhack/client/impl/ResizeableWindow	extends ResizeableWindow
+org/rusherhack/client/impl/Ȧ	org/rusherhack/client/impl/WholeOrPercentageOrOffMode	enum constants: WHOLE,PERCENTAGE,OFF
+org/rusherhack/client/impl/ȧ	org/rusherhack/client/impl/ListTestWindow	constructor display name: ListTest
+org/rusherhack/client/impl/ȩ	org/rusherhack/client/impl/SpammerModule	constructor display name: Spammer
+org/rusherhack/client/impl/Ȫ	org/rusherhack/client/impl/EntityOrVanillaOrStrafeMode	enum constants: ENTITY,VANILLA,STRAFE,GROUND_STRAFE,ON_GROUND
+org/rusherhack/client/impl/Ȭ	org/rusherhack/client/impl/ExtraChestFillOrStealOrOffMode	enum constants: FILL,STEAL,OFF,DROP; owner: ExtraChestModule
+org/rusherhack/client/impl/ȭ	org/rusherhack/client/impl/VanillaOrNewGrimOrNcpMode	enum constants: VANILLA,NEW_GRIM,NCP
+org/rusherhack/client/impl/Ȯ	org/rusherhack/client/impl/NormalOrInstantMode	enum constants: NORMAL,INSTANT
+org/rusherhack/client/impl/Ȱ	org/rusherhack/client/impl/LeftOrRightMode	enum constants: LEFT,RIGHT
+org/rusherhack/client/impl/Ȳ	org/rusherhack/client/impl/AutoSurroundModule	constructor display name: AutoSurround
+org/rusherhack/client/impl/ȳ	org/rusherhack/client/impl/ProcesseeImpl	implements Processee
+org/rusherhack/client/impl/ȴ	org/rusherhack/client/impl/CustomOrLongOrLogoMode	enum constants: CUSTOM,LONG,LOGO
+org/rusherhack/client/impl/ȵ	org/rusherhack/client/impl/NumberSetting	extends NumberSetting
+org/rusherhack/client/impl/ȶ	org/rusherhack/client/impl/DownOrStutterOrUpMode	enum constants: DOWN,STUTTER,UP,REVERSE,CUSTOM,OFF
+org/rusherhack/client/impl/ȷ	org/rusherhack/client/impl/BooleanSetting6	extends BooleanSetting
+org/rusherhack/client/impl/ȹ	org/rusherhack/client/impl/AuthenticationHelperHelper2	referenced/constructed by AuthenticationHelper
+org/rusherhack/client/impl/Ȼ	org/rusherhack/client/impl/AutoCrystalRecord	referenced/constructed by AutoCrystalModule
+org/rusherhack/client/impl/ȼ	org/rusherhack/client/impl/ChorusControlModule	constructor display name: ChorusControl
+org/rusherhack/client/impl/Ƚ	org/rusherhack/client/impl/ReloadCommand	constructor display name: reload
+org/rusherhack/client/impl/Ⱦ	org/rusherhack/client/impl/ReferenceableImplImpl2	extends ReferenceableImpl
+org/rusherhack/client/impl/ȿ	org/rusherhack/client/impl/ServerStateImpl	implements IServerState
+org/rusherhack/client/impl/Ɂ	org/rusherhack/client/impl/NormalOrPacketMode	enum constants: NORMAL,PACKET
+org/rusherhack/client/impl/ɂ	org/rusherhack/client/impl/NukerModule	constructor display name: Nuker
+org/rusherhack/client/impl/Ʉ	org/rusherhack/client/impl/MacroCommand	constructor display name: macro
+org/rusherhack/client/impl/Ɇ	org/rusherhack/client/impl/TextComponent	extends TextComponent
+org/rusherhack/client/impl/Ɉ	org/rusherhack/client/impl/AirPlaceModule	constructor display name: AirPlace
+org/rusherhack/client/impl/ɉ	org/rusherhack/client/impl/AutoFishModule	constructor display name: AutoFish
+org/rusherhack/client/impl/Ɋ	org/rusherhack/client/impl/ManagedTextureImpl2	extends ManagedTexture
+org/rusherhack/client/impl/Ɍ	org/rusherhack/client/impl/ListItemImpl2Impl	extends ListItemImpl2
+org/rusherhack/client/impl/ɍ	org/rusherhack/client/impl/RusherHackClientHelperHelper	referenced/constructed by RusherHackClientHelper
+org/rusherhack/client/impl/ɏ	org/rusherhack/client/impl/SwitchTable11	integer switch mapping arrays
+org/rusherhack/client/impl/ɐ	org/rusherhack/client/impl/DebugModule	constructor display name: Debug
+org/rusherhack/client/impl/ɑ	org/rusherhack/client/impl/HoleFillerModule	constructor display name: HoleFiller
+org/rusherhack/client/impl/ɒ	org/rusherhack/client/impl/FindstrongholdCommand	constructor display name: findstronghold
+org/rusherhack/client/impl/ɓ	org/rusherhack/client/impl/AntiAimModule	constructor display name: AntiAim
+org/rusherhack/client/impl/ɔ	org/rusherhack/client/impl/DraggableImplImpl	extends DraggableImpl
+org/rusherhack/client/impl/ɘ	org/rusherhack/client/impl/HungerOrBothOrHealthMode	enum constants: HUNGER,BOTH,HEALTH
+org/rusherhack/client/impl/ə	org/rusherhack/client/impl/RichPresenceHelper4	referenced/constructed by RichPresenceModule
+org/rusherhack/client/impl/ɚ	org/rusherhack/client/impl/EnumSetting	extends EnumSetting
+org/rusherhack/client/impl/ɛ	org/rusherhack/client/impl/DurabilityHudElement	constructor display name: Durability
+org/rusherhack/client/impl/ɜ	org/rusherhack/client/impl/ConfigManagerImplJsonConfiguration	extends JsonConfiguration
+org/rusherhack/client/impl/ɝ	org/rusherhack/client/impl/ModuleCommand5	extends ModuleCommand
+org/rusherhack/client/impl/ɞ	org/rusherhack/client/impl/TabTestWindow	constructor display name: Tab Test
+org/rusherhack/client/impl/ɟ	org/rusherhack/client/impl/OffOrPullOrPutMode	enum constants: OFF,PULL,PUT
+org/rusherhack/client/impl/ɠ	org/rusherhack/client/impl/RusherHackClientHelper3	referenced/constructed by RusherHackClient
+org/rusherhack/client/impl/ɡ	org/rusherhack/client/impl/SearchEntityTypeListSetting	extends EntityTypeListSetting
+org/rusherhack/client/impl/ɣ	org/rusherhack/client/impl/InventoryHudElement	constructor display name: Inventory
+org/rusherhack/client/impl/ɤ	org/rusherhack/client/impl/ClientHelper11	low confidence: inferred from structural type only
+org/rusherhack/client/impl/ɥ	org/rusherhack/client/impl/HitboxIgnoreModule	constructor display name: HitboxIgnore
+org/rusherhack/client/impl/ɨ	org/rusherhack/client/impl/MainMenuRecord	referenced/constructed by MainMenuModule
+org/rusherhack/client/impl/ɫ	org/rusherhack/client/impl/Renderable2DImplImpl3Impl	extends Renderable2DImplImpl3
+org/rusherhack/client/impl/ɭ	org/rusherhack/client/impl/DraggableImplPanelItemBaseImpl2ImplImpl2	extends DraggableImplPanelItemBaseImpl2Impl
+org/rusherhack/client/impl/ɮ	org/rusherhack/client/impl/ArgImpl6	implements IArg
+org/rusherhack/client/impl/ɯ	org/rusherhack/client/impl/AutoTrapModule	constructor display name: AutoTrap
+org/rusherhack/client/impl/ɰ	org/rusherhack/client/impl/SwitchTable12	integer switch mapping arrays
+org/rusherhack/client/impl/ɱ	org/rusherhack/client/impl/ThreeDimensionalOrTwoDimensionalMode	enum constants: THREE_DIMENSIONAL,TWO_DIMENSIONAL
+org/rusherhack/client/impl/ɲ	org/rusherhack/client/impl/TridentTweaksModule	constructor display name: TridentTweaks
+org/rusherhack/client/impl/ɵ	org/rusherhack/client/impl/NameHudElement	constructor display name: Name
+org/rusherhack/client/impl/ɶ	org/rusherhack/client/impl/AutoMineModule	constructor display name: AutoMine
+org/rusherhack/client/impl/ɹ	org/rusherhack/client/impl/AutoDisconnectModule	constructor display name: AutoDisconnect
+org/rusherhack/client/impl/ɺ	org/rusherhack/client/impl/FadeOrSlideOrStaticMode	enum constants: FADE,SLIDE,STATIC
+org/rusherhack/client/impl/ɻ	org/rusherhack/client/impl/FlightModule	constructor display name: Flight
+org/rusherhack/client/impl/ɼ	org/rusherhack/client/impl/AntiHungerModule	constructor display name: AntiHunger
+org/rusherhack/client/impl/ɽ	org/rusherhack/client/impl/AutoReconnectHelper	referenced/constructed by AutoReconnectModule
+org/rusherhack/client/impl/ɾ	org/rusherhack/client/impl/ClientSideTimeModule	constructor display name: ClientSideTime
+org/rusherhack/client/impl/ɿ	org/rusherhack/client/impl/ArgImpl7	implements IArg
+org/rusherhack/client/impl/ʀ	org/rusherhack/client/impl/JsonConfiguration	extends JsonConfiguration
+org/rusherhack/client/impl/ʁ	org/rusherhack/client/impl/FeatureManagerImpl	implements IFeatureManager
+org/rusherhack/client/impl/ʂ	org/rusherhack/client/impl/CopyOrUploadMode	enum constants: COPY,UPLOAD
+org/rusherhack/client/impl/ʃ	org/rusherhack/client/impl/SwitchTable13	integer switch mapping arrays
+org/rusherhack/client/impl/ʅ	org/rusherhack/client/impl/AbstractCommand2	extends AbstractCommand
+org/rusherhack/client/impl/ʆ	org/rusherhack/client/impl/ColorSetting6	extends ColorSetting
+org/rusherhack/client/impl/ʈ	org/rusherhack/client/impl/ColorSetting7	extends ColorSetting
+org/rusherhack/client/impl/ʉ	org/rusherhack/client/impl/HideOrStackMode	enum constants: HIDE,STACK
+org/rusherhack/client/impl/ʊ	org/rusherhack/client/impl/ListItemImpl	extends ListItem
+org/rusherhack/client/impl/ʌ	org/rusherhack/client/impl/AutoSorterHelper3	referenced/constructed by AutoSorterModule
+org/rusherhack/client/impl/ʎ	org/rusherhack/client/impl/Renderable2DImpl3Impl2Impl2	extends Renderable2DImpl3Impl2
+org/rusherhack/client/impl/ʏ	org/rusherhack/client/impl/AutoCrystalNullSettingImpl3	extends AutoCrystalNullSetting
+org/rusherhack/client/impl/ʐ	org/rusherhack/client/impl/CreativeOrSurvivalOrSpectatorMode	enum constants: CREATIVE,SURVIVAL,SPECTATOR,ADVENTURE
+org/rusherhack/client/impl/ʒ	org/rusherhack/client/impl/VanillaOrNcpOrNewGrimMode	enum constants: VANILLA,NCP,NEW_GRIM,GRIM
+org/rusherhack/client/impl/ʓ	org/rusherhack/client/impl/PayloadOrElytraOrTestMode	enum constants: PAYLOAD,ELYTRA,TEST,HAND,BREAK,USE,SWITCH,SWAP,BOAT,ARMOR,SPRINT,SIGN
+org/rusherhack/client/impl/ʕ	org/rusherhack/client/impl/AutoWalkModule	constructor display name: AutoWalk
+org/rusherhack/client/impl/ʖ	org/rusherhack/client/impl/ExpandOrOffOrExplodeMode	enum constants: EXPAND,OFF,EXPLODE
+org/rusherhack/client/impl/ʗ	org/rusherhack/client/impl/ClickableImplImpl3	extends ClickableImpl
+org/rusherhack/client/impl/ʘ	org/rusherhack/client/impl/ActiveOrMacroMode	enum constants: ACTIVE,MACRO
+org/rusherhack/client/impl/ʙ	org/rusherhack/client/impl/NormalOrLengthOrPingMode	enum constants: NORMAL,LENGTH,PING,FRIENDS
+org/rusherhack/client/impl/ʚ	org/rusherhack/client/impl/NotifyCommand	constructor display name: notify
+org/rusherhack/client/impl/ʜ	org/rusherhack/client/impl/FreecamModule	constructor display name: Freecam
+org/rusherhack/client/impl/ʝ	org/rusherhack/client/impl/FreeLookModule	constructor display name: FreeLook
+org/rusherhack/client/impl/ʞ	org/rusherhack/client/impl/AuthenticationWindow	constructor display name: Authentication
+org/rusherhack/client/impl/ʟ	org/rusherhack/client/impl/SpeedModule	constructor display name: Speed
+org/rusherhack/client/impl/ʡ	org/rusherhack/client/impl/CustomOrStaticMode	enum constants: CUSTOM,STATIC
+org/rusherhack/client/impl/ʢ	org/rusherhack/client/impl/TextSerializableImpl	implements TextSerializable
+org/rusherhack/client/impl/ʣ	org/rusherhack/client/impl/IceSpeedModule	constructor display name: IceSpeed
+org/rusherhack/client/impl/ʤ	org/rusherhack/client/impl/ReachModule	constructor display name: Reach
+org/rusherhack/client/impl/ʥ	org/rusherhack/client/impl/SwitchTable14	integer switch mapping arrays
+org/rusherhack/client/impl/ʦ	org/rusherhack/client/impl/MacroListHudElement	constructor display name: MacroList
+org/rusherhack/client/impl/ʧ	org/rusherhack/client/impl/AbstractCommand2ItemListSetting	extends ItemListSetting
+org/rusherhack/client/impl/ʩ	org/rusherhack/client/impl/ModuleCommand6	extends ModuleCommand
+org/rusherhack/client/impl/ʪ	org/rusherhack/client/impl/RainbowEnchantModule	constructor display name: RainbowEnchant
+org/rusherhack/client/impl/ʫ	org/rusherhack/client/impl/NotificationManagerImpl	implements INotificationManager
+org/rusherhack/client/impl/ʬ	org/rusherhack/client/impl/SprintModule	constructor display name: Sprint
+org/rusherhack/client/impl/ʭ	org/rusherhack/client/impl/ExtraTooltipsHelper2	referenced/constructed by ExtraTooltipsModule
+org/rusherhack/client/impl/ʮ	org/rusherhack/client/impl/MainMenuHelper	referenced/constructed by MainMenuModule
+org/rusherhack/client/impl/ʰ	org/rusherhack/client/impl/JitterOrSidewaysOrCustomMode	enum constants: JITTER,SIDEWAYS,CUSTOM,SPIN,OFF,REVERSE
+org/rusherhack/client/impl/ʱ	org/rusherhack/client/impl/ColorSetting8	extends ColorSetting
+org/rusherhack/client/impl/ʳ	org/rusherhack/client/impl/MacroOrActiveOrUntilMoveMode	enum constants: MACRO,ACTIVE,UNTIL_MOVE
+org/rusherhack/client/impl/ʵ	org/rusherhack/client/impl/ListItemContent2	extends ListItemContent
+org/rusherhack/client/impl/ʷ	org/rusherhack/client/impl/MiddleClickModule	constructor display name: MiddleClick
+org/rusherhack/client/impl/ʸ	org/rusherhack/client/impl/ListItemContent3	extends ListItemContent
+org/rusherhack/client/impl/ˀ	org/rusherhack/client/impl/WindowViewHandlerBase	extends WindowViewHandlerBase
+org/rusherhack/client/impl/ˁ	org/rusherhack/client/impl/JumpOrSwingOrBaritoneMode	enum constants: JUMP,SWING,BARITONE,ROTATE,STATS,SNEAK,MOVE
+org/rusherhack/client/impl/ˡ	org/rusherhack/client/impl/NoJumpDelayModule	constructor display name: NoJumpDelay
+org/rusherhack/client/impl/ˣ	org/rusherhack/client/impl/RelationsWindow	constructor display name: Relations
+org/rusherhack/client/impl/ˤ	org/rusherhack/client/impl/VclipCommand	constructor display name: vclip
+org/rusherhack/client/impl/Ͱ	org/rusherhack/client/impl/SearchModule	constructor display name: Search
+org/rusherhack/client/impl/ͱ	org/rusherhack/client/impl/SkinBlinkModule	constructor display name: SkinBlink
+org/rusherhack/client/impl/Ͳ	org/rusherhack/client/impl/IPHudElement	constructor display name: IP
+org/rusherhack/client/impl/ͷ	org/rusherhack/client/impl/OpenfolderCommand	constructor display name: openfolder
+org/rusherhack/client/impl/ͺ	org/rusherhack/client/impl/ReferenceableImplImpl3	extends ReferenceableImpl
+org/rusherhack/client/impl/ͼ	org/rusherhack/client/impl/PredicateHelper	low confidence: inferred from structural type only
+org/rusherhack/client/impl/ͽ	org/rusherhack/client/impl/RichPresenceModule	constructor display name: RichPresence
+org/rusherhack/client/impl/Ά	org/rusherhack/client/impl/DraggableImplPanelItemBaseImpl2ImplImpl3Helper	referenced/constructed by DraggableImplPanelItemBaseImpl2ImplImpl3
+org/rusherhack/client/impl/Έ	org/rusherhack/client/impl/RusherHackClientHelper3Helper	referenced/constructed by RusherHackClientHelper3
+org/rusherhack/client/impl/Ή	org/rusherhack/client/impl/URLConnectionAdapter	low confidence: inferred from structural type only
+org/rusherhack/client/impl/Ί	org/rusherhack/client/impl/AirPlaceHelper	referenced/constructed by AirPlaceModule
+org/rusherhack/client/impl/Ό	org/rusherhack/client/impl/JumpOrNewGrimOrVanillaMode	enum constants: JUMP,NEW_GRIM,VANILLA,GRIM
+org/rusherhack/client/impl/Ύ	org/rusherhack/client/impl/CrystalOrCrappleOrShieldMode	enum constants: CRYSTAL,CRAPPLE,SHIELD,GAPPLE
+org/rusherhack/client/impl/Ώ	org/rusherhack/client/impl/QuiverModule	constructor display name: Quiver
+org/rusherhack/client/impl/ΐ	org/rusherhack/client/impl/SwitchTable15	integer switch mapping arrays
+org/rusherhack/client/impl/Α	org/rusherhack/client/impl/ModuleCommand7	extends ModuleCommand
+org/rusherhack/client/impl/Β	org/rusherhack/client/impl/AutoHoleModule	constructor display name: AutoHole
+org/rusherhack/client/impl/Ε	org/rusherhack/client/impl/BlockTweaksModule	constructor display name: BlockTweaks
+org/rusherhack/client/impl/Ζ	org/rusherhack/client/impl/NoSlowModule	constructor display name: NoSlow
+org/rusherhack/client/impl/Η	org/rusherhack/client/impl/BooleanSetting8ImplHelper	referenced/constructed by BooleanSetting8Impl
+org/rusherhack/client/impl/Θ	org/rusherhack/client/impl/BooleanSetting8Impl2	extends BooleanSetting8
+org/rusherhack/client/impl/Ι	org/rusherhack/client/impl/OffOrHorizontalOrDownMode	enum constants: OFF,HORIZONTAL,DOWN
+org/rusherhack/client/impl/Κ	org/rusherhack/client/impl/AltManagerHelper	referenced/constructed by AltManagerWindow
+org/rusherhack/client/impl/Ξ	org/rusherhack/client/impl/RusherHackClientHelper3Helper2Helper	referenced/constructed by RusherHackClientHelper3Helper2
+org/rusherhack/client/impl/Ο	org/rusherhack/client/impl/TickLengthOrTicksMode	enum constants: TICK_LENGTH,TICKS
+org/rusherhack/client/impl/Π	org/rusherhack/client/impl/ArgImpl8	implements IArg
+org/rusherhack/client/impl/Ρ	org/rusherhack/client/impl/ModuleCommand2Helper	referenced/constructed by ModuleCommand2
+org/rusherhack/client/impl/Τ	org/rusherhack/client/impl/JsonConfigurationImpl4	extends JsonConfiguration
+org/rusherhack/client/impl/Ψ	org/rusherhack/client/impl/AbstractCommand3	extends AbstractCommand
+org/rusherhack/client/impl/Ω	org/rusherhack/client/impl/RusherHackClientHelper4	referenced/constructed by RusherHackClient
+org/rusherhack/client/impl/Ϋ	org/rusherhack/client/impl/ArmorAlertModule	constructor display name: ArmorAlert
+org/rusherhack/client/impl/ά	org/rusherhack/client/impl/HungerHudElement	constructor display name: Hunger
+org/rusherhack/client/impl/ΰ	org/rusherhack/client/impl/SurvivalOrCreativeMode	enum constants: SURVIVAL,CREATIVE
+org/rusherhack/client/impl/α	org/rusherhack/client/impl/AntiLevitationModule	constructor display name: AntiLevitation
+org/rusherhack/client/impl/β	org/rusherhack/client/impl/ResizeableListView	extends ListView
+org/rusherhack/client/impl/γ	org/rusherhack/client/impl/ListItem3	extends ListItem
+org/rusherhack/client/impl/ε	org/rusherhack/client/impl/SequentialOrVanillaMode	enum constants: SEQUENTIAL,VANILLA
+org/rusherhack/client/impl/η	org/rusherhack/client/impl/DraggableImplPanelItemBaseImpl2ImplImpl3Helper2	referenced/constructed by DraggableImplPanelItemBaseImpl2ImplImpl3
+org/rusherhack/client/impl/θ	org/rusherhack/client/impl/NormalOrStrictOrOffMode	enum constants: NORMAL,STRICT,OFF
+org/rusherhack/client/impl/ι	org/rusherhack/client/impl/ArgImpl9	implements IArg
+org/rusherhack/client/impl/λ	org/rusherhack/client/impl/WhitelistOrBlacklistMode2	enum constants: WHITELIST,BLACKLIST
+org/rusherhack/client/impl/μ	org/rusherhack/client/impl/LanguageModule	constructor display name: Language
+org/rusherhack/client/impl/ν	org/rusherhack/client/impl/PhaseModule	constructor display name: Phase
+org/rusherhack/client/impl/ξ	org/rusherhack/client/impl/EditWindow	constructor display name: Edit
+org/rusherhack/client/impl/ο	org/rusherhack/client/impl/JsonConfigurationImpl5	extends JsonConfiguration
+org/rusherhack/client/impl/ρ	org/rusherhack/client/impl/CapesModule	constructor display name: Capes
+org/rusherhack/client/impl/ς	org/rusherhack/client/impl/RichPresenceHelper4Impl	extends RichPresenceHelper4
+org/rusherhack/client/impl/τ	org/rusherhack/client/impl/DrawnCommand	constructor display name: drawn
+org/rusherhack/client/impl/υ	org/rusherhack/client/impl/ClientHelper12	low confidence: inferred from structural type only
+org/rusherhack/client/impl/φ	org/rusherhack/client/impl/WaypointsModule	constructor display name: Waypoints
+org/rusherhack/client/impl/ψ	org/rusherhack/client/impl/CoordLoggerModule	constructor display name: CoordLogger
+org/rusherhack/client/impl/ϊ	org/rusherhack/client/impl/JsonConfigurationImpl7Record	referenced/constructed by JsonConfigurationImpl7
+org/rusherhack/client/impl/ώ	org/rusherhack/client/impl/HorizontalOrVerticalMode	enum constants: HORIZONTAL,VERTICAL
+org/rusherhack/client/impl/Ϗ	org/rusherhack/client/impl/StepModule	constructor display name: Step
+org/rusherhack/client/impl/ϐ	org/rusherhack/client/impl/ClearCommand	constructor display name: clear
+org/rusherhack/client/impl/ϒ	org/rusherhack/client/impl/QueueHudElement	constructor display name: Queue
+org/rusherhack/client/impl/ϓ	org/rusherhack/client/impl/ConsoleWindow	constructor display name: Console
+org/rusherhack/client/impl/ϔ	org/rusherhack/client/impl/ElytraFlyHelper	referenced/constructed by ElytraFlyModule
+org/rusherhack/client/impl/ϕ	org/rusherhack/client/impl/StringHelper6	low confidence: inferred from structural type only
+org/rusherhack/client/impl/Ϙ	org/rusherhack/client/impl/BasicOrAdvancedMode	enum constants: BASIC,ADVANCED
+org/rusherhack/client/impl/Ϛ	org/rusherhack/client/impl/PlayerOrVoidOrSkyMode	enum constants: PLAYER,VOID,SKY
+org/rusherhack/client/impl/ϝ	org/rusherhack/client/impl/ArgImpl10	implements IArg
+org/rusherhack/client/impl/Ϟ	org/rusherhack/client/impl/GreenOrBlueOrAlphaMode	enum constants: GREEN,BLUE,ALPHA,RED
+org/rusherhack/client/impl/ϟ	org/rusherhack/client/impl/ContinuousOrFeetMode	enum constants: CONTINUOUS,FEET
+org/rusherhack/client/impl/Ϡ	org/rusherhack/client/impl/BindCommand	constructor display name: bind
+org/rusherhack/client/impl/ϡ	org/rusherhack/client/impl/SourceRemoverModule	constructor display name: SourceRemover
+org/rusherhack/client/impl/Ϣ	org/rusherhack/client/impl/EntityControlModule	constructor display name: EntityControl
+org/rusherhack/client/impl/ϣ	org/rusherhack/client/impl/RelationsOrStaticOrDynamicMode	enum constants: RELATIONS,STATIC,DYNAMIC
+org/rusherhack/client/impl/Ϥ	org/rusherhack/client/impl/BooleanSetting7	extends BooleanSetting
+org/rusherhack/client/impl/Ϧ	org/rusherhack/client/impl/DebugOrCsgoMode	enum constants: DEBUG,CSGO
+org/rusherhack/client/impl/ϧ	org/rusherhack/client/impl/NoneOrEnabledOrDisabledMode	enum constants: NONE,ENABLED,DISABLED
+org/rusherhack/client/impl/Ϩ	org/rusherhack/client/impl/PingSpoofModule	constructor display name: PingSpoof
+org/rusherhack/client/impl/ϫ	org/rusherhack/client/impl/DraggableImplPanelItemBaseImpl2ImplImpl3Helper3	referenced/constructed by DraggableImplPanelItemBaseImpl2ImplImpl3
+org/rusherhack/client/impl/Ϭ	org/rusherhack/client/impl/AllOrBlacklistOrWhitelistMode2	enum constants: ALL,BLACKLIST,WHITELIST
+org/rusherhack/client/impl/Ϯ	org/rusherhack/client/impl/NoFallModule	constructor display name: NoFall
+org/rusherhack/client/impl/ϯ	org/rusherhack/client/impl/SwitchTable16	integer switch mapping arrays
+org/rusherhack/client/impl/ϱ	org/rusherhack/client/impl/SwingModule	constructor display name: Swing
+org/rusherhack/client/impl/ϳ	org/rusherhack/client/impl/WhitelistOrAllOrSelectiveMode	enum constants: WHITELIST,ALL,SELECTIVE
+org/rusherhack/client/impl/ϵ	org/rusherhack/client/impl/JsonConfigurationImpl6	extends JsonConfiguration
+org/rusherhack/client/impl/ϸ	org/rusherhack/client/impl/NoForceRotateModule	constructor display name: NoForceRotate
+org/rusherhack/client/impl/Ϲ	org/rusherhack/client/impl/BiomeHudElement	constructor display name: Biome
+org/rusherhack/client/impl/Ϻ	org/rusherhack/client/impl/FreecamHelper2	referenced/constructed by FreecamModule
+org/rusherhack/client/impl/ϻ	org/rusherhack/client/impl/PanicCommand	constructor display name: panic
+org/rusherhack/client/impl/ϼ	org/rusherhack/client/impl/ExtraTooltipsHelper3	referenced/constructed by ExtraTooltipsModule
+org/rusherhack/client/impl/Ͽ	org/rusherhack/client/impl/SwitchTable17	integer switch mapping arrays
+org/rusherhack/client/impl/Ѐ	org/rusherhack/client/impl/AutoSorterModule	constructor display name: AutoSorter
+org/rusherhack/client/impl/Ё	org/rusherhack/client/impl/DotsOrLinesOrFlatMode	enum constants: DOTS,LINES,FLAT
+org/rusherhack/client/impl/Є	org/rusherhack/client/impl/PortalGodModeModule	constructor display name: PortalGodMode
+org/rusherhack/client/impl/Ѕ	org/rusherhack/client/impl/ExtraTooltipsHelper4	referenced/constructed by ExtraTooltipsModule
+org/rusherhack/client/impl/І	org/rusherhack/client/impl/RotationLockModule	constructor display name: RotationLock
+org/rusherhack/client/impl/Ї	org/rusherhack/client/impl/OresOrLiquidMotionOrPaletteMode	enum constants: ORES,LIQUID_MOTION,PALETTE
+org/rusherhack/client/impl/Њ	org/rusherhack/client/impl/AuthenticationHelper2	referenced/constructed by AuthenticationWindow
+org/rusherhack/client/impl/Ћ	org/rusherhack/client/impl/BindManagerImplHelper2	referenced/constructed by BindManagerImpl
+org/rusherhack/client/impl/Ќ	org/rusherhack/client/impl/AnchorModule	constructor display name: Anchor
+org/rusherhack/client/impl/Ў	org/rusherhack/client/impl/NoGlitchBlocksModule	constructor display name: NoGlitchBlocks
+org/rusherhack/client/impl/А	org/rusherhack/client/impl/BooleanSetting8Impl3	extends BooleanSetting8
+org/rusherhack/client/impl/Б	org/rusherhack/client/impl/BindSetting	extends BindSetting
+org/rusherhack/client/impl/Г	org/rusherhack/client/impl/SelfOrHolesOrPlayersMode	enum constants: SELF,HOLES,PLAYERS
+org/rusherhack/client/impl/Е	org/rusherhack/client/impl/CriticalsModule	constructor display name: Criticals
+org/rusherhack/client/impl/Ж	org/rusherhack/client/impl/AutoCrystalRecord2	referenced/constructed by AutoCrystalModule
+org/rusherhack/client/impl/Й	org/rusherhack/client/impl/ElytraTweaksModule	constructor display name: ElytraTweaks
+org/rusherhack/client/impl/К	org/rusherhack/client/impl/NullSetting	extends NullSetting
+org/rusherhack/client/impl/Л	org/rusherhack/client/impl/PotionEffectsHudElement	constructor display name: PotionEffects
+org/rusherhack/client/impl/Н	org/rusherhack/client/impl/Renderable2DImpl2	implements IRenderable2D
+org/rusherhack/client/impl/О	org/rusherhack/client/impl/AbstractCommand4	extends AbstractCommand
+org/rusherhack/client/impl/П	org/rusherhack/client/impl/WatermarkHudElement	constructor display name: Watermark
+org/rusherhack/client/impl/С	org/rusherhack/client/impl/NormalOrRepelOrBubbleMode	enum constants: NORMAL,REPEL,BUBBLE,GRAB
+org/rusherhack/client/impl/Т	org/rusherhack/client/impl/ResizeableWindow2	extends ResizeableWindow
+org/rusherhack/client/impl/Ф	org/rusherhack/client/impl/BowSpamModule	constructor display name: BowSpam
+org/rusherhack/client/impl/Х	org/rusherhack/client/impl/PlayerViewHudElement	constructor display name: PlayerView
+org/rusherhack/client/impl/Ц	org/rusherhack/client/impl/HudHandlerBase	extends HudHandlerBase
+org/rusherhack/client/impl/Ч	org/rusherhack/client/impl/EntitiesModule	constructor display name: Entities
+org/rusherhack/client/impl/Ш	org/rusherhack/client/impl/ExtraScreenshotHelper	referenced/constructed by ExtraScreenshotModule
+org/rusherhack/client/impl/Ъ	org/rusherhack/client/impl/AutoWitherModule	constructor display name: AutoWither
+org/rusherhack/client/impl/Ы	org/rusherhack/client/impl/CircleOrDirectionOrOffMode	enum constants: CIRCLE,DIRECTION,OFF
+org/rusherhack/client/impl/Э	org/rusherhack/client/impl/TickOrMultiplierMode	enum constants: TICK,MULTIPLIER
+org/rusherhack/client/impl/Ю	org/rusherhack/client/impl/Renderable2DImplImpl2	extends Renderable2DImpl
+org/rusherhack/client/impl/а	org/rusherhack/client/impl/ExactOrColorOrItemMode	enum constants: EXACT,COLOR,ITEM
+org/rusherhack/client/impl/в	org/rusherhack/client/impl/HashMapHelper	low confidence: inferred from structural type only
+org/rusherhack/client/impl/г	org/rusherhack/client/impl/InstantOrVanillaOrSequentialMode	enum constants: INSTANT,VANILLA,SEQUENTIAL
+org/rusherhack/client/impl/е	org/rusherhack/client/impl/ModuleCommand8	extends ModuleCommand
+org/rusherhack/client/impl/й	org/rusherhack/client/impl/VanillaOrSequentialMode	enum constants: VANILLA,SEQUENTIAL
+org/rusherhack/client/impl/к	org/rusherhack/client/impl/KmhOrBpsOrBothMode	enum constants: KMH,BPS,BOTH
+org/rusherhack/client/impl/м	org/rusherhack/client/impl/PacketOrMotionOrJumpMode	enum constants: PACKET,MOTION,JUMP,DELAY
+org/rusherhack/client/impl/н	org/rusherhack/client/impl/ListItem4	extends ListItem
+org/rusherhack/client/impl/о	org/rusherhack/client/impl/ClickableImplImpl4	extends ClickableImpl
+org/rusherhack/client/impl/п	org/rusherhack/client/impl/AlphabeticalOrDistanceClosestOrLexicographicalMode	enum constants: ALPHABETICAL,DISTANCE_CLOSEST,LEXICOGRAPHICAL,DISTANCE_FURTHEST,NONE
+org/rusherhack/client/impl/р	org/rusherhack/client/impl/DisconnectCommand	constructor display name: disconnect
+org/rusherhack/client/impl/с	org/rusherhack/client/impl/BoatFlyModule	constructor display name: BoatFly
+org/rusherhack/client/impl/т	org/rusherhack/client/impl/SolidOrDynamicMode	enum constants: SOLID,DYNAMIC
+org/rusherhack/client/impl/у	org/rusherhack/client/impl/EntitySpeedModule	constructor display name: EntitySpeed
+org/rusherhack/client/impl/ф	org/rusherhack/client/impl/BooleanSetting8	extends BooleanSetting
+org/rusherhack/client/impl/х	org/rusherhack/client/impl/ConfigsWindow	constructor display name: Configs
+org/rusherhack/client/impl/ц	org/rusherhack/client/impl/MultiTaskModule	constructor display name: MultiTask
+org/rusherhack/client/impl/ш	org/rusherhack/client/impl/NewChunksModule	constructor display name: NewChunks
+org/rusherhack/client/impl/щ	org/rusherhack/client/impl/SlideRightOrSlideUpOrOffMode	enum constants: SLIDE_RIGHT,SLIDE_UP,OFF
+org/rusherhack/client/impl/ъ	org/rusherhack/client/impl/Renderable2DImplImpl3	extends Renderable2DImpl
+org/rusherhack/client/impl/ы	org/rusherhack/client/impl/WhitelistOrBlacklistMode3	enum constants: WHITELIST,BLACKLIST
+org/rusherhack/client/impl/ь	org/rusherhack/client/impl/AutoRespawnModule	constructor display name: AutoRespawn
+org/rusherhack/client/impl/э	org/rusherhack/client/impl/RusherHackClientHelper5	referenced/constructed by RusherHackClient
+org/rusherhack/client/impl/я	org/rusherhack/client/impl/HotbarReplenishModule	constructor display name: HotbarReplenish
+org/rusherhack/client/impl/ѐ	org/rusherhack/client/impl/DownOrBobbleOrGlideMode	enum constants: DOWN,BOBBLE,GLIDE
+org/rusherhack/client/impl/ђ	org/rusherhack/client/impl/ArgImpl11	implements IArg
+org/rusherhack/client/impl/ѓ	org/rusherhack/client/impl/TimestampsModule	constructor display name: Timestamps
+org/rusherhack/client/impl/є	org/rusherhack/client/impl/OffOrHudOrChatMode	enum constants: OFF,HUD,CHAT
+org/rusherhack/client/impl/ѕ	org/rusherhack/client/impl/BodyOrHeadOrFeetMode	enum constants: BODY,HEAD,FEET
+org/rusherhack/client/impl/ј	org/rusherhack/client/impl/WindowsModule	constructor display name: Windows
+org/rusherhack/client/impl/љ	org/rusherhack/client/impl/SwitchTable18	integer switch mapping arrays
+org/rusherhack/client/impl/ћ	org/rusherhack/client/impl/RichPresenceHelper4Impl2	extends RichPresenceHelper4
+org/rusherhack/client/impl/ќ	org/rusherhack/client/impl/LinesOrQuadsMode	enum constants: LINES,QUADS
+org/rusherhack/client/impl/ѝ	org/rusherhack/client/impl/ClientInterface3	low confidence: inferred from structural type only
+org/rusherhack/client/impl/ў	org/rusherhack/client/impl/ClassAdapter	low confidence: inferred from structural type only
+org/rusherhack/client/impl/џ	org/rusherhack/client/impl/AngleOrHealthOrDistanceMode	enum constants: ANGLE,HEALTH,DISTANCE
+org/rusherhack/client/impl/Ѡ	org/rusherhack/client/impl/JsonConfigurationImpl7	extends JsonConfiguration
+org/rusherhack/client/impl/ѡ	org/rusherhack/client/impl/PortalGuiModule	constructor display name: PortalGui
+org/rusherhack/client/impl/Ѣ	org/rusherhack/client/impl/BooleanSetting9	extends BooleanSetting
+org/rusherhack/client/impl/Ѥ	org/rusherhack/client/impl/JsonConfigurationImpl4Record	referenced/constructed by JsonConfigurationImpl4
+org/rusherhack/client/impl/ѥ	org/rusherhack/client/impl/ArgImpl12	implements IArg
+org/rusherhack/client/impl/Ѧ	org/rusherhack/client/impl/DraggableImplImpl2	extends DraggableImpl
+org/rusherhack/client/impl/Ѩ	org/rusherhack/client/impl/Renderable2DImpl3Impl2Impl3	extends Renderable2DImpl3Impl2
+org/rusherhack/client/impl/ѩ	org/rusherhack/client/impl/PeekCommand	constructor display name: peek
+org/rusherhack/client/impl/Ѫ	org/rusherhack/client/impl/ModuleCommand9	extends ModuleCommand
+org/rusherhack/client/impl/ѫ	org/rusherhack/client/impl/NamemcCommand	constructor display name: namemc
+org/rusherhack/client/impl/Ѭ	org/rusherhack/client/impl/JsonConfigurationImplRecord	referenced/constructed by JsonConfigurationImpl
+org/rusherhack/client/impl/ѭ	org/rusherhack/client/impl/AutoTunnelModule	constructor display name: AutoTunnel
+org/rusherhack/client/impl/Ѯ	org/rusherhack/client/impl/RelationsListView	extends ListView
+org/rusherhack/client/impl/ѯ	org/rusherhack/client/impl/DraggableImplPanelItemBaseImpl2ImplImplHelper	referenced/constructed by DraggableImplPanelItemBaseImpl2ImplImpl
+org/rusherhack/client/impl/Ѱ	org/rusherhack/client/impl/BelowOrOnMode	enum constants: BELOW,ON
+org/rusherhack/client/impl/ѱ	org/rusherhack/client/impl/ExtraTabModule	constructor display name: ExtraTab
+org/rusherhack/client/impl/Ѵ	org/rusherhack/client/impl/JsonConfigurationImpl8	extends JsonConfiguration
+org/rusherhack/client/impl/Ѷ	org/rusherhack/client/impl/PanelHandlerBaseImpl2	extends PanelHandlerBase
+org/rusherhack/client/impl/ѷ	org/rusherhack/client/impl/SwitchTable19	integer switch mapping arrays
+org/rusherhack/client/impl/Ѹ	org/rusherhack/client/impl/ClientHelper13	low confidence: inferred from structural type only
+org/rusherhack/client/impl/Ѻ	org/rusherhack/client/impl/HoldOrToggleMode	enum constants: HOLD,TOGGLE
+org/rusherhack/client/impl/ѻ	org/rusherhack/client/impl/ModulesCommand	constructor display name: modules
+org/rusherhack/client/impl/Ѽ	org/rusherhack/client/impl/AuthenticationHelper3	referenced/constructed by AuthenticationWindow
+org/rusherhack/client/impl/Ѿ	org/rusherhack/client/impl/MobOwnerModule	constructor display name: MobOwner
+org/rusherhack/client/impl/Ҁ	org/rusherhack/client/impl/EnvironmentModule	constructor display name: Environment
+org/rusherhack/client/impl/ҁ	org/rusherhack/client/impl/ExtraChestModule	constructor display name: ExtraChest
+org/rusherhack/client/impl/Ҋ	org/rusherhack/client/impl/PanelHandlerBase	extends PanelHandlerBase
+org/rusherhack/client/impl/ҋ	org/rusherhack/client/impl/CreateProfileWindow	constructor display name: Create Profile
+org/rusherhack/client/impl/Ҍ	org/rusherhack/client/impl/ListItemContent4	extends ListItemContent
+org/rusherhack/client/impl/Ғ	org/rusherhack/client/impl/OutOrInOrStaticMode	enum constants: OUT,IN,STATIC,IN_OUT
+org/rusherhack/client/impl/Ҕ	org/rusherhack/client/impl/ToggleCommand	constructor display name: toggle
+org/rusherhack/client/impl/ҕ	org/rusherhack/client/impl/JsonConfigurationImpl9	extends JsonConfiguration
+org/rusherhack/client/impl/Җ	org/rusherhack/client/impl/ListItemContent5	extends ListItemContent
+org/rusherhack/client/impl/җ	org/rusherhack/client/impl/TracersModule	constructor display name: Tracers
+org/rusherhack/client/impl/Ҙ	org/rusherhack/client/impl/LogoutSpotsModule	constructor display name: LogoutSpots
+org/rusherhack/client/impl/ҙ	org/rusherhack/client/impl/ProcesseeImplHelper	referenced/constructed by ProcesseeImpl
+org/rusherhack/client/impl/Ҝ	org/rusherhack/client/impl/AutoWebModule	constructor display name: AutoWeb
+org/rusherhack/client/impl/ҝ	org/rusherhack/client/impl/RichPresenceHelper4Impl3	extends RichPresenceHelper4
+org/rusherhack/client/impl/Ҟ	org/rusherhack/client/impl/ConsoleTextFieldComponent	extends TextFieldComponent
+org/rusherhack/client/impl/ҟ	org/rusherhack/client/impl/TriggerBotModule	constructor display name: TriggerBot
+org/rusherhack/client/impl/Ҡ	org/rusherhack/client/impl/ThemeManagerImpl	implements IThemeManager
+org/rusherhack/client/impl/Ң	org/rusherhack/client/impl/PacketLoggerModule	constructor display name: PacketLogger
+org/rusherhack/client/impl/Ҥ	org/rusherhack/client/impl/ArgImpl13	implements IArg
+org/rusherhack/client/impl/ҥ	org/rusherhack/client/impl/SequentialOrVanillaMode2	enum constants: SEQUENTIAL,VANILLA
+org/rusherhack/client/impl/ҧ	org/rusherhack/client/impl/Grim3OldOrGrim3OrMultiplierMode	enum constants: GRIM3_OLD,GRIM3,MULTIPLIER
+org/rusherhack/client/impl/Ҩ	org/rusherhack/client/impl/HoldOrToggleMode2	enum constants: HOLD,TOGGLE
+org/rusherhack/client/impl/Ү	org/rusherhack/client/impl/LogoutSpotsRecord	referenced/constructed by LogoutSpotsModule
+org/rusherhack/client/impl/Ұ	org/rusherhack/client/impl/SwitchTable20	integer switch mapping arrays
+org/rusherhack/client/impl/ұ	org/rusherhack/client/impl/TPSHudElement	constructor display name: TPS
+org/rusherhack/client/impl/Ҳ	org/rusherhack/client/impl/CustomOrTwelveOrTwentyFourMode	enum constants: CUSTOM,TWELVE,TWENTY_FOUR
+org/rusherhack/client/impl/ҳ	org/rusherhack/client/impl/NormalOrFillMode	enum constants: NORMAL,FILL
+org/rusherhack/client/impl/ҵ	org/rusherhack/client/impl/TickShiftModule	constructor display name: TickShift
+org/rusherhack/client/impl/Ҷ	org/rusherhack/client/impl/RainbowOrGradientMode	enum constants: RAINBOW,GRADIENT
+org/rusherhack/client/impl/ҹ	org/rusherhack/client/impl/SwitchTable21	integer switch mapping arrays
+org/rusherhack/client/impl/Һ	org/rusherhack/client/impl/ProcesseeImpl2	implements Processee
+org/rusherhack/client/impl/ҽ	org/rusherhack/client/impl/ListItemContent6	extends ListItemContent
+org/rusherhack/client/impl/Ҿ	org/rusherhack/client/impl/NoneOrCoordsOrDistanceMode	enum constants: NONE,COORDS,DISTANCE
+org/rusherhack/client/impl/ҿ	org/rusherhack/client/impl/Renderable2DImpl3Impl2	extends Renderable2DImpl3
+org/rusherhack/client/impl/Ӂ	org/rusherhack/client/impl/HitmarkersModule	constructor display name: Hitmarkers
+org/rusherhack/client/impl/Ӄ	org/rusherhack/client/impl/ConnectCommand	constructor display name: connect
+org/rusherhack/client/impl/ӄ	org/rusherhack/client/impl/FullOrCutOrOffMode	enum constants: FULL,CUT,OFF
+org/rusherhack/client/impl/ӆ	org/rusherhack/client/impl/ColorSetting9	extends ColorSetting
+org/rusherhack/client/impl/Ӊ	org/rusherhack/client/impl/ArgImpl14	implements IArg
+org/rusherhack/client/impl/ӌ	org/rusherhack/client/impl/CrosshairPriorityOrEntitiesBlockingOrDamagePriorityMode	enum constants: CROSSHAIR_PRIORITY,ENTITIES_BLOCKING,DAMAGE_PRIORITY,OUT_OF_RANGE,INVALID_BLOCK,SUCCESS,SELF_DAMAGE,DAMAGE_RATIO,ABOVE_NOT_EMPTY,INVALID_FACES,OUT_OF_WALL_RANGE
+org/rusherhack/client/impl/Ӎ	org/rusherhack/client/impl/AuthenticationHelperHelper3	referenced/constructed by AuthenticationHelper
+org/rusherhack/client/impl/Ӑ	org/rusherhack/client/impl/CreditsCommand	constructor display name: credits
+org/rusherhack/client/impl/ӑ	org/rusherhack/client/impl/OffOrHpOrPercentageMode	enum constants: OFF,HP,PERCENTAGE
+org/rusherhack/client/impl/Ӓ	org/rusherhack/client/impl/SwitchTable22	integer switch mapping arrays
+org/rusherhack/client/impl/ӓ	org/rusherhack/client/impl/CommandSourceImpl	implements ICommandSource
+org/rusherhack/client/impl/Ӕ	org/rusherhack/client/impl/ColorSetting10	extends ColorSetting
+org/rusherhack/client/impl/ӕ	org/rusherhack/client/impl/SpeedHudElement	constructor display name: Speed
+org/rusherhack/client/impl/ӗ	org/rusherhack/client/impl/VerticalOrHorizontalMode	enum constants: VERTICAL,HORIZONTAL
+org/rusherhack/client/impl/ә	org/rusherhack/client/impl/InventoryMoveModule	constructor display name: InventoryMove
+org/rusherhack/client/impl/Ӛ	org/rusherhack/client/impl/JsonConfigurationImpl10	extends JsonConfiguration
+org/rusherhack/client/impl/Ӝ	org/rusherhack/client/impl/ProfileHudElement	constructor display name: Profile
+org/rusherhack/client/impl/Ӟ	org/rusherhack/client/impl/EntityListHudElement	constructor display name: EntityList
+org/rusherhack/client/impl/ӟ	org/rusherhack/client/impl/GreeterModule	constructor display name: Greeter
+org/rusherhack/client/impl/ӡ	org/rusherhack/client/impl/ConfigModule	constructor display name: Config
+org/rusherhack/client/impl/ӣ	org/rusherhack/client/impl/ListView2	extends ListView
+org/rusherhack/client/impl/Ӥ	org/rusherhack/client/impl/DraggableImplPanelItemBaseImplHelperHelper	referenced/constructed by DraggableImplPanelItemBaseImplHelper
+org/rusherhack/client/impl/ӥ	org/rusherhack/client/impl/SwitchTable23	integer switch mapping arrays
+org/rusherhack/client/impl/ӧ	org/rusherhack/client/impl/ExposedOrNormalOrMinimalMode	enum constants: EXPOSED,NORMAL,MINIMAL
+org/rusherhack/client/impl/Ө	org/rusherhack/client/impl/ConsoleRichTextView	extends RichTextView
+org/rusherhack/client/impl/Ӫ	org/rusherhack/client/impl/BooleanSetting10	extends BooleanSetting
+org/rusherhack/client/impl/ӫ	org/rusherhack/client/impl/NormalMode	enum constants: NORMAL
+org/rusherhack/client/impl/ӭ	org/rusherhack/client/impl/ExtraTooltipsModule	constructor display name: ExtraTooltips
+org/rusherhack/client/impl/Ӯ	org/rusherhack/client/impl/AutoMountModule	constructor display name: AutoMount
+org/rusherhack/client/impl/ӯ	org/rusherhack/client/impl/VanillaOrSequentialMode2	enum constants: VANILLA,SEQUENTIAL
+org/rusherhack/client/impl/Ӱ	org/rusherhack/client/impl/BindListHudElement	constructor display name: BindList
+org/rusherhack/client/impl/ӱ	org/rusherhack/client/impl/SwitchTable24	integer switch mapping arrays
+org/rusherhack/client/impl/Ӳ	org/rusherhack/client/impl/Renderable2DImpl3	implements IRenderable2D
+org/rusherhack/client/impl/ӳ	org/rusherhack/client/impl/ScaffoldModule	constructor display name: Scaffold
+org/rusherhack/client/impl/Ӵ	org/rusherhack/client/impl/NumberSetting2	extends NumberSetting
+org/rusherhack/client/impl/ӵ	org/rusherhack/client/impl/DraggableImplPanelItemBaseImplHelper	referenced/constructed by DraggableImplPanelItemBaseImpl
+org/rusherhack/client/impl/Ӷ	org/rusherhack/client/impl/ExtraTooltipsHelper5	referenced/constructed by ExtraTooltipsModule
+org/rusherhack/client/impl/Ӹ	org/rusherhack/client/impl/TextSerializableImpl2	implements TextSerializable
+org/rusherhack/client/impl/ӹ	org/rusherhack/client/impl/Renderable2DImpl3ImplHelper3	referenced/constructed by Renderable2DImpl3Impl
+org/rusherhack/client/impl/ӻ	org/rusherhack/client/impl/FakeplayerCommand	constructor display name: fakeplayer
+org/rusherhack/client/impl/ӽ	org/rusherhack/client/impl/ListItemContent7	extends ListItemContent
+org/rusherhack/client/impl/ӿ	org/rusherhack/client/impl/HUDModule	constructor display name: HUD
+org/rusherhack/client/impl/ԁ	org/rusherhack/client/impl/DraggableImplPanelItemBaseImpl2ImplImpl3Impl2	extends DraggableImplPanelItemBaseImpl2ImplImpl3
+org/rusherhack/client/impl/Ԃ	org/rusherhack/client/impl/ViewClipModule	constructor display name: ViewClip
+org/rusherhack/client/impl/ԃ	org/rusherhack/client/impl/CombinedOrDifferentiateOrSeparatedMode	enum constants: COMBINED,DIFFERENTIATE,SEPARATED,OFF
+org/rusherhack/client/impl/Ԅ	org/rusherhack/client/impl/Renderable2DImpl2Helper	referenced/constructed by Renderable2DImpl2
+org/rusherhack/client/impl/ԅ	org/rusherhack/client/impl/ArgImpl15	implements IArg
+org/rusherhack/client/impl/Ԇ	org/rusherhack/client/impl/Renderable2DImplImpl4	extends Renderable2DImpl
+org/rusherhack/client/impl/ԇ	org/rusherhack/client/impl/TextSerializableImpl3	implements TextSerializable
+org/rusherhack/client/impl/Ԋ	org/rusherhack/client/impl/SwitchTable25	integer switch mapping arrays
+org/rusherhack/client/impl/Ԍ	org/rusherhack/client/impl/StringAtomicReferenceRecord	low confidence: inferred from structural type only
+org/rusherhack/client/impl/ԍ	org/rusherhack/client/impl/InGameOrRealLifeMode	enum constants: IN_GAME,REAL_LIFE
+org/rusherhack/client/impl/Ԏ	org/rusherhack/client/impl/ProcesseeImpl3	implements Processee
+org/rusherhack/client/impl/ԏ	org/rusherhack/client/impl/DebugdumpCommand	constructor display name: debugdump
+org/rusherhack/client/impl/ԓ	org/rusherhack/client/impl/WaypointsWindow	constructor display name: Waypoints
+org/rusherhack/client/impl/Ԕ	org/rusherhack/client/impl/AutoCrystalNullSettingImpl4	extends AutoCrystalNullSetting
+org/rusherhack/client/impl/ԕ	org/rusherhack/client/impl/DraggableImplPanelItemBaseImpl2ImplImpl3	extends DraggableImplPanelItemBaseImpl2Impl
+org/rusherhack/client/impl/ԗ	org/rusherhack/client/impl/HighestOrClosestOrFastestMode	enum constants: HIGHEST,CLOSEST,FASTEST
+org/rusherhack/client/impl/Ԙ	org/rusherhack/client/impl/ClickableImplImpl5	extends ClickableImpl
+org/rusherhack/client/impl/Ԛ	org/rusherhack/client/impl/NametagsModule	constructor display name: Nametags
+org/rusherhack/client/impl/ԛ	org/rusherhack/client/impl/ExtraTooltipsHelper6	referenced/constructed by ExtraTooltipsModule
+org/rusherhack/client/impl/Ԝ	org/rusherhack/client/impl/CrystalDistanceOrDamageOrHealthMode	enum constants: CRYSTAL_DISTANCE,DAMAGE,HEALTH,DAMAGE_RATIO,ANGLE,DISTANCE
+org/rusherhack/client/impl/ԝ	org/rusherhack/client/impl/RichPresenceHelper4Impl4	extends RichPresenceHelper4
+org/rusherhack/client/impl/Ԟ	org/rusherhack/client/impl/TranslateModule	constructor display name: Translate
+org/rusherhack/client/impl/ԡ	org/rusherhack/client/impl/ModuleCommand10	extends ModuleCommand
+org/rusherhack/client/impl/Ԣ	org/rusherhack/client/impl/ResetCommand	constructor display name: reset
+org/rusherhack/client/impl/ԣ	org/rusherhack/client/impl/FastPlaceModule	constructor display name: FastPlace
+org/rusherhack/client/impl/Ԥ	org/rusherhack/client/impl/XCarryModule	constructor display name: XCarry
+org/rusherhack/client/impl/ԥ	org/rusherhack/client/impl/AvoidModule	constructor display name: Avoid
+org/rusherhack/client/impl/ԧ	org/rusherhack/client/impl/HudManagerImpl	implements IHudManager
+org/rusherhack/client/impl/Ա	org/rusherhack/client/impl/DraggableImplPanelItemBaseImpl2ImplImpl3Impl	extends DraggableImplPanelItemBaseImpl2ImplImpl3
+org/rusherhack/client/impl/Բ	org/rusherhack/client/impl/NormalOrNumberOrOffMode	enum constants: NORMAL,NUMBER,OFF
+org/rusherhack/client/impl/Գ	org/rusherhack/client/impl/NotifierModule	constructor display name: Notifier
+org/rusherhack/client/impl/Ե	org/rusherhack/client/impl/ExtraCraftModule	constructor display name: ExtraCraft
+org/rusherhack/client/impl/Է	org/rusherhack/client/impl/WaypointManagerImpl	implements IWaypointManager
+org/rusherhack/client/impl/Ը	org/rusherhack/client/impl/GamemodeModule	constructor display name: Gamemode
+org/rusherhack/client/impl/Թ	org/rusherhack/client/impl/RusherCryptModule	constructor display name: RusherCrypt
+org/rusherhack/client/impl/Ի	org/rusherhack/client/impl/FriendCommand	constructor display name: friend
+org/rusherhack/client/impl/Լ	org/rusherhack/client/impl/ExtraScreenshotModule	constructor display name: ExtraScreenshot
+org/rusherhack/client/impl/Խ	org/rusherhack/client/impl/SwitchTable26	integer switch mapping arrays
+org/rusherhack/client/impl/Ծ	org/rusherhack/client/impl/AbstractCommand5	extends AbstractCommand
+org/rusherhack/client/impl/Կ	org/rusherhack/client/impl/FriendsOrAllMode	enum constants: FRIENDS,ALL
+org/rusherhack/client/impl/Ձ	org/rusherhack/client/impl/AllOrRandomMode	enum constants: ALL,RANDOM
+org/rusherhack/client/impl/Մ	org/rusherhack/client/impl/PanelHandlerBaseThemeBase	extends ThemeBase
+org/rusherhack/client/impl/Յ	org/rusherhack/client/impl/ListItemImpl2	extends ListItem
+org/rusherhack/client/impl/Ն	org/rusherhack/client/impl/TextSerializableImpl4	implements TextSerializable
+org/rusherhack/client/impl/Շ	org/rusherhack/client/impl/ThreeOrTwoOrOneMode	enum constants: THREE,TWO,ONE
+org/rusherhack/client/impl/Ո	org/rusherhack/client/impl/WindowContentHandlerBaseWindowHandlerBase	extends WindowHandlerBase
+org/rusherhack/client/impl/Չ	org/rusherhack/client/impl/DraggableImplPanelItemBaseImpl3	extends DraggableImplPanelItemBase
+org/rusherhack/client/impl/Պ	org/rusherhack/client/impl/OfflineLoginWindow	constructor display name: Offline Login
+org/rusherhack/client/impl/Ջ	org/rusherhack/client/impl/PvpInfoModule	constructor display name: PvpInfo
+org/rusherhack/client/impl/Ռ	org/rusherhack/client/impl/BoxOrShaderOrCsgoMode	enum constants: BOX,SHADER,CSGO,IMAGE
+org/rusherhack/client/impl/Վ	org/rusherhack/client/impl/SwitchOrSwapMode	enum constants: SWITCH,SWAP
+org/rusherhack/client/impl/Տ	org/rusherhack/client/impl/NoMineAnimationModule	constructor display name: NoMineAnimation
+org/rusherhack/client/impl/Ք	org/rusherhack/client/impl/RotationsModule	constructor display name: Rotations
+org/rusherhack/client/impl/Ֆ	org/rusherhack/client/impl/AutoDisconnectHelper	referenced/constructed by AutoDisconnectModule
+org/rusherhack/client/impl/բ	org/rusherhack/client/impl/SwitchTable27	integer switch mapping arrays
+org/rusherhack/client/impl/գ	org/rusherhack/client/impl/BlinkModule	constructor display name: Blink
+org/rusherhack/client/impl/դ	org/rusherhack/client/impl/BooleanSetting8ImplHelper2	referenced/constructed by BooleanSetting8Impl
+org/rusherhack/client/impl/է	org/rusherhack/client/impl/NoneOrCoordsOrDistanceMode2	enum constants: NONE,COORDS,DISTANCE
+org/rusherhack/client/impl/թ	org/rusherhack/client/impl/TestHudElement	constructor display name: Test
+org/rusherhack/client/impl/լ	org/rusherhack/client/impl/ViewModelModule	constructor display name: ViewModel
+org/rusherhack/client/impl/ձ	org/rusherhack/client/impl/TimerModule	constructor display name: Timer
+org/rusherhack/client/impl/ճ	org/rusherhack/client/impl/AutoCrystalNullSettingImpl5	extends AutoCrystalNullSetting
+org/rusherhack/client/impl/մ	org/rusherhack/client/impl/ArmorHudElement	constructor display name: Armor
+org/rusherhack/client/impl/ն	org/rusherhack/client/impl/AutoAcceptModule	constructor display name: AutoAccept
+org/rusherhack/client/impl/շ	org/rusherhack/client/impl/RichPresenceHelper4Impl5	extends RichPresenceHelper4
+org/rusherhack/client/impl/ո	org/rusherhack/client/impl/IgnoreOrHideMode	enum constants: IGNORE,HIDE
+org/rusherhack/client/impl/չ	org/rusherhack/client/impl/ListItem5	extends ListItem
+org/rusherhack/client/impl/պ	org/rusherhack/client/impl/CrosshairModule	constructor display name: Crosshair
+org/rusherhack/client/impl/ջ	org/rusherhack/client/impl/BracketsOrArrowOrParenthesesMode	enum constants: BRACKETS,ARROW,PARENTHESES,CURLY_BRACKETS
+org/rusherhack/client/impl/ռ	org/rusherhack/client/impl/BindManagerImplHelper3	referenced/constructed by BindManagerImpl
+org/rusherhack/client/impl/ս	org/rusherhack/client/impl/WaterSpeedModule	constructor display name: WaterSpeed
+org/rusherhack/client/impl/վ	org/rusherhack/client/impl/RichPresenceHelper5	referenced/constructed by RichPresenceModule
+org/rusherhack/client/impl/տ	org/rusherhack/client/impl/CylinderOrDiamondOrBoxMode	enum constants: CYLINDER,DIAMOND,BOX
+org/rusherhack/client/impl/ց	org/rusherhack/client/impl/POPUPWindow	constructor display name: POPUP!
+org/rusherhack/client/impl/ւ	org/rusherhack/client/impl/TextSerializableImpl5	implements TextSerializable
+org/rusherhack/client/impl/փ	org/rusherhack/client/impl/JesusModule	constructor display name: Jesus
+org/rusherhack/client/impl/ք	org/rusherhack/client/impl/RandomOrInOrderMode	enum constants: RANDOM,IN_ORDER
+org/rusherhack/client/impl/օ	org/rusherhack/client/impl/EnemyCommand	constructor display name: enemy
+org/rusherhack/client/Ç	org/rusherhack/client/ClientLogger	role from fields and interfaces
+org/rusherhack/client/Ê	org/rusherhack/client/BlockRegistryHelper	role from fields and interfaces
+org/rusherhack/client/Ù	org/rusherhack/client/ChunkSectionData	role from fields and interfaces
+org/rusherhack/client/ð	org/rusherhack/client/BufferedLogSink	role from fields and interfaces
+org/rusherhack/client/ĕ	org/rusherhack/client/SwitchTable	role from fields and interfaces
+org/rusherhack/client/Ĝ	org/rusherhack/client/CountingDataOutput	role from fields and interfaces
+org/rusherhack/client/Ĩ	org/rusherhack/client/MappingCache	role from fields and interfaces
+org/rusherhack/client/Ĺ	org/rusherhack/client/ChunkProcessor	role from fields and interfaces
+org/rusherhack/client/Ŕ	org/rusherhack/client/ClientExecutors	role from fields and interfaces
+org/rusherhack/client/Ŷ	org/rusherhack/client/RegistryLookup	role from fields and interfaces
+org/rusherhack/client/ž	org/rusherhack/client/ProjectileSample	role from fields and interfaces
+org/rusherhack/client/ǟ	org/rusherhack/client/TinyMappingVisitor	role from fields and interfaces
+org/rusherhack/client/ǥ	org/rusherhack/client/SwitchTable2	role from fields and interfaces
+org/rusherhack/client/Ȓ	org/rusherhack/client/EntityIdTracker	role from fields and interfaces
+org/rusherhack/client/ȗ	org/rusherhack/client/StyledTextCollector	role from fields and interfaces
+org/rusherhack/client/ț	org/rusherhack/client/ManagedTexture	role from fields and interfaces
+org/rusherhack/client/Ɋ	org/rusherhack/client/CryptoCodec	role from fields and interfaces
+org/rusherhack/client/ɗ	org/rusherhack/client/ProjectileType	role from fields and interfaces
+org/rusherhack/client/ʤ	org/rusherhack/client/InteractionManager	role from fields and interfaces
+org/rusherhack/client/ʦ	org/rusherhack/client/FakePlayerEntity	role from fields and interfaces
+org/rusherhack/client/ʧ	org/rusherhack/client/ClientWorldHelper	role from fields and interfaces
+org/rusherhack/client/ˤ	org/rusherhack/client/ClientMetadata	role from fields and interfaces
+org/rusherhack/client/ͻ	org/rusherhack/client/LookupCache	role from fields and interfaces
+org/rusherhack/client/ͽ	org/rusherhack/client/ProfileFileEntry	role from fields and interfaces
+org/rusherhack/client/γ	org/rusherhack/client/ClientHelper	role from fields and interfaces
+org/rusherhack/client/τ	org/rusherhack/client/ClientState	role from fields and interfaces
+org/rusherhack/client/Ͼ	org/rusherhack/client/NamedThreadFactory	role from fields and interfaces
+org/rusherhack/client/Џ	org/rusherhack/client/Slf4jLogSink	role from fields and interfaces
+org/rusherhack/client/Ж	org/rusherhack/client/GameHelper	role from fields and interfaces
+org/rusherhack/client/ц	org/rusherhack/client/EntityIndex	role from fields and interfaces
+org/rusherhack/client/ч	org/rusherhack/client/IndexedText	role from fields and interfaces
+org/rusherhack/client/љ	org/rusherhack/client/ClientIdentity	role from fields and interfaces
+org/rusherhack/client/џ	org/rusherhack/client/RusherHackClient	role from fields and interfaces
+org/rusherhack/client/ѧ	org/rusherhack/client/SwitchTable3	role from fields and interfaces
+org/rusherhack/client/ѷ	org/rusherhack/client/RaycastPath	role from fields and interfaces
+org/rusherhack/client/ԣ	org/rusherhack/client/ClientDirectories	role from fields and interfaces
+org/rusherhack/client/Ծ	org/rusherhack/client/ExplosionDamageHelper	role from fields and interfaces
+org/rusherhack/mixin/util/ȟ	org/rusherhack/mixin/util/ControlGlyphRenderState	role from fields and interfaces
+org/rusherhack/mixin/util/μ	org/rusherhack/mixin/util/SwitchTable	role from fields and interfaces
+org/rusherhack/mixin/Ĵ	org/rusherhack/mixin/MixinSwitchTable	role from fields and interfaces

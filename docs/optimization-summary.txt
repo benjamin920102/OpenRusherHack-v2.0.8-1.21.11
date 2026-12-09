@@ -1,0 +1,16 @@
+classes=2144
+eligible_classes=1367
+protected_or_external_classes=777
+changed_classes=1079
+changed_methods=3205
+rejected_candidates=0
+changed_methods_instructions_before=332714
+changed_methods_instructions_after=325501
+instructions_removed=7213
+dead_local_store=119
+dead_pure_binary=123
+dead_push_pop=452
+goto_next=1079
+integer_identity=18
+local_copy=2161
+redundant_this_cast=880

@@ -1,0 +1,12 @@
+entries_match=true
+classes=2144
+resources_byte_identical=124
+unchanged_classes_byte_identical=1065
+changed_classes=1079
+methods_in_changed_classes=25236
+changed_methods_audited=3205
+changed_methods_effect_sequence_match=true
+changed_methods_frame_shape_match=true
+class_and_member_signatures_match=true
+protected_classes_byte_identical=true
+initializers_unchanged=true

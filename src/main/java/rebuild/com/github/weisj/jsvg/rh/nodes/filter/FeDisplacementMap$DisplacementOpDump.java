@@ -1,0 +1,631 @@
+package rebuild.com.github.weisj.jsvg.rh.nodes.filter;
+import jdk.internal.org.objectweb.asm.*;
+// Reconstructs com/github/weisj/jsvg/rh/nodes/filter/FeDisplacementMap$DisplacementOp.class
+public final class FeDisplacementMap$DisplacementOpDump implements Opcodes {
+public static byte[] dump() throws Exception {
+ClassWriter classWriter = new ClassWriter(0);
+new Part0(classWriter).emit();
+new Part1(classWriter).emit();
+new Part2(classWriter).emit();
+return classWriter.toByteArray();
+}
+private static final class Part0 implements Opcodes {
+final ClassWriter classWriter;
+Part0(ClassWriter classWriter){this.classWriter=classWriter;}
+void emit() throws Exception {
+FieldVisitor fieldVisitor;
+RecordComponentVisitor recordComponentVisitor;
+MethodVisitor methodVisitor;
+AnnotationVisitor annotationVisitor0;
+classWriter.visit(V1_8, ACC_FINAL | ACC_SUPER, "com/github/weisj/jsvg/rh/nodes/filter/FeDisplacementMap$DisplacementOp", null, "java/lang/Object", new String[] { "java/awt/image/BufferedImageOp" });
+classWriter.visitSource("FeDisplacementMap.java", null);
+classWriter.visitInnerClass("com/github/weisj/jsvg/rh/nodes/filter/FeDisplacementMap$DisplacementOp", "com/github/weisj/jsvg/rh/nodes/filter/FeDisplacementMap", "DisplacementOp", ACC_PRIVATE | ACC_FINAL);
+{
+fieldVisitor = classWriter.visitField(ACC_PRIVATE | ACC_FINAL, "displacementChannel", "Lcom/github/weisj/jsvg/rh/nodes/filter/PixelProvider;", null, null);
+{
+annotationVisitor0 = fieldVisitor.visitAnnotation("Lorg/jetbrains/annotations/NotNull;", false);
+annotationVisitor0.visitEnd();
+}
+{
+annotationVisitor0 = fieldVisitor.visitTypeAnnotation(318767104, null, "Lorg/jetbrains/annotations/NotNull;", false);
+annotationVisitor0.visitEnd();
+}
+fieldVisitor.visitEnd();
+}
+{
+fieldVisitor = classWriter.visitField(ACC_PRIVATE | ACC_FINAL, "sourceBounds", "Ljava/awt/geom/Rectangle2D;", null, null);
+{
+annotationVisitor0 = fieldVisitor.visitAnnotation("Lorg/jetbrains/annotations/NotNull;", false);
+annotationVisitor0.visitEnd();
+}
+{
+annotationVisitor0 = fieldVisitor.visitTypeAnnotation(318767104, null, "Lorg/jetbrains/annotations/NotNull;", false);
+annotationVisitor0.visitEnd();
+}
+fieldVisitor.visitEnd();
+}
+{
+fieldVisitor = classWriter.visitField(ACC_PRIVATE | ACC_FINAL, "displacementScaleX", "D", null, null);
+fieldVisitor.visitEnd();
+}
+{
+fieldVisitor = classWriter.visitField(ACC_PRIVATE | ACC_FINAL, "displacementScaleY", "D", null, null);
+fieldVisitor.visitEnd();
+}
+{
+fieldVisitor = classWriter.visitField(ACC_FINAL | ACC_SYNTHETIC, "this$0", "Lcom/github/weisj/jsvg/rh/nodes/filter/FeDisplacementMap;", null, null);
+fieldVisitor.visitEnd();
+}
+{
+methodVisitor = classWriter.visitMethod(ACC_PUBLIC, "<init>", "(Lcom/github/weisj/jsvg/rh/nodes/filter/FeDisplacementMap;Lcom/github/weisj/jsvg/rh/nodes/filter/PixelProvider;Ljava/awt/geom/Rectangle2D;DD)V", null, null);
+methodVisitor.visitParameter(null, 4112);
+methodVisitor.visitParameter(null, 0);
+methodVisitor.visitParameter(null, 0);
+methodVisitor.visitParameter(null, 0);
+methodVisitor.visitParameter(null, 0);
+{
+annotationVisitor0 = methodVisitor.visitTypeAnnotation(369098752, null, "Lorg/jetbrains/annotations/NotNull;", false);
+annotationVisitor0.visitEnd();
+}
+{
+annotationVisitor0 = methodVisitor.visitTypeAnnotation(369164288, null, "Lorg/jetbrains/annotations/NotNull;", false);
+annotationVisitor0.visitEnd();
+}
+methodVisitor.visitAnnotableParameterCount(4, false);
+{
+annotationVisitor0 = methodVisitor.visitParameterAnnotation(0, "Lorg/jetbrains/annotations/NotNull;", false);
+annotationVisitor0.visitEnd();
+}
+{
+annotationVisitor0 = methodVisitor.visitParameterAnnotation(1, "Lorg/jetbrains/annotations/NotNull;", false);
+annotationVisitor0.visitEnd();
+}
+methodVisitor.visitCode();
+Label label0 = new Label();
+methodVisitor.visitLabel(label0);
+methodVisitor.visitLineNumber(116, label0);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitVarInsn(ALOAD, 1);
+methodVisitor.visitFieldInsn(PUTFIELD, "com/github/weisj/jsvg/rh/nodes/filter/FeDisplacementMap$DisplacementOp", "this$0", "Lcom/github/weisj/jsvg/rh/nodes/filter/FeDisplacementMap;");
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitMethodInsn(INVOKESPECIAL, "java/lang/Object", "<init>", "()V", false);
+Label label1 = new Label();
+methodVisitor.visitLabel(label1);
+methodVisitor.visitLineNumber(117, label1);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitVarInsn(ALOAD, 2);
+methodVisitor.visitFieldInsn(PUTFIELD, "com/github/weisj/jsvg/rh/nodes/filter/FeDisplacementMap$DisplacementOp", "displacementChannel", "Lcom/github/weisj/jsvg/rh/nodes/filter/PixelProvider;");
+Label label2 = new Label();
+methodVisitor.visitLabel(label2);
+methodVisitor.visitLineNumber(118, label2);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitVarInsn(ALOAD, 3);
+methodVisitor.visitFieldInsn(PUTFIELD, "com/github/weisj/jsvg/rh/nodes/filter/FeDisplacementMap$DisplacementOp", "sourceBounds", "Ljava/awt/geom/Rectangle2D;");
+Label label3 = new Label();
+methodVisitor.visitLabel(label3);
+methodVisitor.visitLineNumber(119, label3);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitVarInsn(DLOAD, 4);
+methodVisitor.visitFieldInsn(PUTFIELD, "com/github/weisj/jsvg/rh/nodes/filter/FeDisplacementMap$DisplacementOp", "displacementScaleX", "D");
+Label label4 = new Label();
+methodVisitor.visitLabel(label4);
+methodVisitor.visitLineNumber(120, label4);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitVarInsn(DLOAD, 6);
+methodVisitor.visitFieldInsn(PUTFIELD, "com/github/weisj/jsvg/rh/nodes/filter/FeDisplacementMap$DisplacementOp", "displacementScaleY", "D");
+Label label5 = new Label();
+methodVisitor.visitLabel(label5);
+methodVisitor.visitLineNumber(121, label5);
+methodVisitor.visitInsn(RETURN);
+Label label6 = new Label();
+methodVisitor.visitLabel(label6);
+methodVisitor.visitLocalVariable("this", "Lcom/github/weisj/jsvg/rh/nodes/filter/FeDisplacementMap$DisplacementOp;", null, label0, label6, 0);
+methodVisitor.visitLocalVariable("displacementChannel", "Lcom/github/weisj/jsvg/rh/nodes/filter/PixelProvider;", null, label0, label6, 2);
+methodVisitor.visitLocalVariable("sourceBounds", "Ljava/awt/geom/Rectangle2D;", null, label0, label6, 3);
+methodVisitor.visitLocalVariable("displacementScaleX", "D", null, label0, label6, 4);
+methodVisitor.visitLocalVariable("displacementScaleY", "D", null, label0, label6, 6);
+methodVisitor.visitMaxs(3, 8);
+methodVisitor.visitEnd();
+}
+{
+methodVisitor = classWriter.visitMethod(ACC_PUBLIC, "createCompatibleDestImage", "(Ljava/awt/image/BufferedImage;Ljava/awt/image/ColorModel;)Ljava/awt/image/BufferedImage;", null, null);
+methodVisitor.visitCode();
+Label label0 = new Label();
+methodVisitor.visitLabel(label0);
+methodVisitor.visitLineNumber(125, label0);
+methodVisitor.visitVarInsn(ALOAD, 2);
+Label label1 = new Label();
+methodVisitor.visitJumpInsn(IFNONNULL, label1);
+methodVisitor.visitVarInsn(ALOAD, 1);
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "java/awt/image/BufferedImage", "getColorModel", "()Ljava/awt/image/ColorModel;", false);
+methodVisitor.visitVarInsn(ASTORE, 2);
+methodVisitor.visitLabel(label1);
+methodVisitor.visitLineNumber(126, label1);
+methodVisitor.visitFrame(Opcodes.F_SAME, 0, null, 0, null);
+methodVisitor.visitTypeInsn(NEW, "java/awt/image/BufferedImage");
+methodVisitor.visitInsn(DUP);
+methodVisitor.visitVarInsn(ALOAD, 2);
+methodVisitor.visitVarInsn(ALOAD, 2);
+methodVisitor.visitVarInsn(ALOAD, 1);
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "java/awt/image/BufferedImage", "getWidth", "()I", false);
+methodVisitor.visitVarInsn(ALOAD, 1);
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "java/awt/image/BufferedImage", "getHeight", "()I", false);
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "java/awt/image/ColorModel", "createCompatibleWritableRaster", "(II)Ljava/awt/image/WritableRaster;", false);
+methodVisitor.visitVarInsn(ALOAD, 2);
+Label label2 = new Label();
+methodVisitor.visitLabel(label2);
+methodVisitor.visitLineNumber(127, label2);
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "java/awt/image/ColorModel", "isAlphaPremultiplied", "()Z", false);
+methodVisitor.visitInsn(ACONST_NULL);
+methodVisitor.visitMethodInsn(INVOKESPECIAL, "java/awt/image/BufferedImage", "<init>", "(Ljava/awt/image/ColorModel;Ljava/awt/image/WritableRaster;ZLjava/util/Hashtable;)V", false);
+Label label3 = new Label();
+methodVisitor.visitLabel(label3);
+methodVisitor.visitLineNumber(126, label3);
+methodVisitor.visitInsn(ARETURN);
+Label label4 = new Label();
+methodVisitor.visitLabel(label4);
+methodVisitor.visitLocalVariable("this", "Lcom/github/weisj/jsvg/rh/nodes/filter/FeDisplacementMap$DisplacementOp;", null, label0, label4, 0);
+methodVisitor.visitLocalVariable("src", "Ljava/awt/image/BufferedImage;", null, label0, label4, 1);
+methodVisitor.visitLocalVariable("dstCM", "Ljava/awt/image/ColorModel;", null, label0, label4, 2);
+methodVisitor.visitMaxs(6, 3);
+methodVisitor.visitEnd();
+}
+{
+methodVisitor = classWriter.visitMethod(ACC_PUBLIC, "getBounds2D", "(Ljava/awt/image/BufferedImage;)Ljava/awt/geom/Rectangle2D;", null, null);
+{
+annotationVisitor0 = methodVisitor.visitTypeAnnotation(369098752, null, "Lorg/jetbrains/annotations/NotNull;", false);
+annotationVisitor0.visitEnd();
+}
+methodVisitor.visitAnnotableParameterCount(1, false);
+{
+annotationVisitor0 = methodVisitor.visitParameterAnnotation(0, "Lorg/jetbrains/annotations/NotNull;", false);
+annotationVisitor0.visitEnd();
+}
+methodVisitor.visitCode();
+Label label0 = new Label();
+methodVisitor.visitLabel(label0);
+methodVisitor.visitLineNumber(132, label0);
+methodVisitor.visitTypeInsn(NEW, "java/awt/Rectangle");
+methodVisitor.visitInsn(DUP);
+methodVisitor.visitInsn(ICONST_0);
+methodVisitor.visitInsn(ICONST_0);
+methodVisitor.visitVarInsn(ALOAD, 1);
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "java/awt/image/BufferedImage", "getWidth", "()I", false);
+methodVisitor.visitVarInsn(ALOAD, 1);
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "java/awt/image/BufferedImage", "getHeight", "()I", false);
+methodVisitor.visitMethodInsn(INVOKESPECIAL, "java/awt/Rectangle", "<init>", "(IIII)V", false);
+methodVisitor.visitInsn(ARETURN);
+Label label1 = new Label();
+methodVisitor.visitLabel(label1);
+methodVisitor.visitLocalVariable("this", "Lcom/github/weisj/jsvg/rh/nodes/filter/FeDisplacementMap$DisplacementOp;", null, label0, label1, 0);
+methodVisitor.visitLocalVariable("src", "Ljava/awt/image/BufferedImage;", null, label0, label1, 1);
+methodVisitor.visitMaxs(6, 2);
+methodVisitor.visitEnd();
+}
+{
+methodVisitor = classWriter.visitMethod(ACC_PUBLIC, "getPoint2D", "(Ljava/awt/geom/Point2D;Ljava/awt/geom/Point2D;)Ljava/awt/geom/Point2D;", null, null);
+methodVisitor.visitCode();
+Label label0 = new Label();
+methodVisitor.visitLabel(label0);
+methodVisitor.visitLineNumber(137, label0);
+methodVisitor.visitVarInsn(ALOAD, 1);
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "java/awt/geom/Point2D", "clone", "()Ljava/lang/Object;", false);
+methodVisitor.visitTypeInsn(CHECKCAST, "java/awt/geom/Point2D");
+methodVisitor.visitInsn(ARETURN);
+Label label1 = new Label();
+methodVisitor.visitLabel(label1);
+methodVisitor.visitLocalVariable("this", "Lcom/github/weisj/jsvg/rh/nodes/filter/FeDisplacementMap$DisplacementOp;", null, label0, label1, 0);
+methodVisitor.visitLocalVariable("srcPt", "Ljava/awt/geom/Point2D;", null, label0, label1, 1);
+methodVisitor.visitLocalVariable("dstPt", "Ljava/awt/geom/Point2D;", null, label0, label1, 2);
+methodVisitor.visitMaxs(1, 3);
+methodVisitor.visitEnd();
+}
+}
+}
+private static final class Part1 implements Opcodes {
+final ClassWriter classWriter;
+Part1(ClassWriter classWriter){this.classWriter=classWriter;}
+void emit() throws Exception {
+FieldVisitor fieldVisitor;
+RecordComponentVisitor recordComponentVisitor;
+MethodVisitor methodVisitor;
+AnnotationVisitor annotationVisitor0;
+{
+methodVisitor = classWriter.visitMethod(ACC_PUBLIC, "filter", "(Ljava/awt/image/BufferedImage;Ljava/awt/image/BufferedImage;)Ljava/awt/image/BufferedImage;", null, null);
+methodVisitor.visitCode();
+Label label0 = new Label();
+methodVisitor.visitLabel(label0);
+methodVisitor.visitLineNumber(142, label0);
+methodVisitor.visitVarInsn(ALOAD, 1);
+Label label1 = new Label();
+methodVisitor.visitJumpInsn(IFNONNULL, label1);
+Label label2 = new Label();
+methodVisitor.visitLabel(label2);
+methodVisitor.visitLineNumber(143, label2);
+methodVisitor.visitTypeInsn(NEW, "java/lang/NullPointerException");
+methodVisitor.visitInsn(DUP);
+methodVisitor.visitLdcInsn("src image is null");
+methodVisitor.visitMethodInsn(INVOKESPECIAL, "java/lang/NullPointerException", "<init>", "(Ljava/lang/String;)V", false);
+methodVisitor.visitInsn(ATHROW);
+methodVisitor.visitLabel(label1);
+methodVisitor.visitLineNumber(145, label1);
+methodVisitor.visitFrame(Opcodes.F_SAME, 0, null, 0, null);
+methodVisitor.visitVarInsn(ALOAD, 1);
+methodVisitor.visitVarInsn(ALOAD, 2);
+Label label3 = new Label();
+methodVisitor.visitJumpInsn(IF_ACMPNE, label3);
+Label label4 = new Label();
+methodVisitor.visitLabel(label4);
+methodVisitor.visitLineNumber(146, label4);
+methodVisitor.visitTypeInsn(NEW, "java/lang/IllegalArgumentException");
+methodVisitor.visitInsn(DUP);
+methodVisitor.visitLdcInsn("src image cannot be the same as the dst image");
+methodVisitor.visitMethodInsn(INVOKESPECIAL, "java/lang/IllegalArgumentException", "<init>", "(Ljava/lang/String;)V", false);
+methodVisitor.visitInsn(ATHROW);
+methodVisitor.visitLabel(label3);
+methodVisitor.visitLineNumber(150, label3);
+methodVisitor.visitFrame(Opcodes.F_SAME, 0, null, 0, null);
+methodVisitor.visitVarInsn(ALOAD, 2);
+methodVisitor.visitVarInsn(ASTORE, 3);
+Label label5 = new Label();
+methodVisitor.visitLabel(label5);
+methodVisitor.visitLineNumber(152, label5);
+methodVisitor.visitVarInsn(ALOAD, 3);
+Label label6 = new Label();
+methodVisitor.visitJumpInsn(IFNONNULL, label6);
+Label label7 = new Label();
+methodVisitor.visitLabel(label7);
+methodVisitor.visitLineNumber(153, label7);
+methodVisitor.visitIntInsn(SIPUSH, 1000);
+methodVisitor.visitMethodInsn(INVOKESTATIC, "java/awt/color/ColorSpace", "getInstance", "(I)Ljava/awt/color/ColorSpace;", false);
+methodVisitor.visitVarInsn(ASTORE, 4);
+Label label8 = new Label();
+methodVisitor.visitLabel(label8);
+methodVisitor.visitLineNumber(154, label8);
+methodVisitor.visitTypeInsn(NEW, "java/awt/image/DirectColorModel");
+methodVisitor.visitInsn(DUP);
+methodVisitor.visitVarInsn(ALOAD, 4);
+methodVisitor.visitIntInsn(BIPUSH, 32);
+methodVisitor.visitLdcInsn(new Integer(16711680));
+methodVisitor.visitLdcInsn(new Integer(65280));
+methodVisitor.visitIntInsn(SIPUSH, 255);
+methodVisitor.visitLdcInsn(new Integer(-16777216));
+methodVisitor.visitInsn(ICONST_0);
+methodVisitor.visitInsn(ICONST_3);
+methodVisitor.visitMethodInsn(INVOKESPECIAL, "java/awt/image/DirectColorModel", "<init>", "(Ljava/awt/color/ColorSpace;IIIIIZI)V", false);
+methodVisitor.visitVarInsn(ASTORE, 5);
+Label label9 = new Label();
+methodVisitor.visitLabel(label9);
+methodVisitor.visitLineNumber(156, label9);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitVarInsn(ALOAD, 1);
+methodVisitor.visitVarInsn(ALOAD, 5);
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "com/github/weisj/jsvg/rh/nodes/filter/FeDisplacementMap$DisplacementOp", "createCompatibleDestImage", "(Ljava/awt/image/BufferedImage;Ljava/awt/image/ColorModel;)Ljava/awt/image/BufferedImage;", false);
+methodVisitor.visitVarInsn(ASTORE, 3);
+methodVisitor.visitLabel(label6);
+methodVisitor.visitLineNumber(159, label6);
+methodVisitor.visitFrame(Opcodes.F_APPEND,1, new Object[] {"java/awt/image/BufferedImage"}, 0, null);
+methodVisitor.visitVarInsn(ALOAD, 3);
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "java/awt/image/BufferedImage", "getRaster", "()Ljava/awt/image/WritableRaster;", false);
+methodVisitor.visitVarInsn(ASTORE, 4);
+Label label10 = new Label();
+methodVisitor.visitLabel(label10);
+methodVisitor.visitLineNumber(161, label10);
+methodVisitor.visitVarInsn(ALOAD, 4);
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "java/awt/image/WritableRaster", "getWidth", "()I", false);
+methodVisitor.visitVarInsn(ISTORE, 5);
+Label label11 = new Label();
+methodVisitor.visitLabel(label11);
+methodVisitor.visitLineNumber(162, label11);
+methodVisitor.visitVarInsn(ALOAD, 4);
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "java/awt/image/WritableRaster", "getHeight", "()I", false);
+methodVisitor.visitVarInsn(ISTORE, 6);
+Label label12 = new Label();
+methodVisitor.visitLabel(label12);
+methodVisitor.visitLineNumber(164, label12);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/filter/FeDisplacementMap$DisplacementOp", "sourceBounds", "Ljava/awt/geom/Rectangle2D;");
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "java/awt/geom/Rectangle2D", "getWidth", "()D", false);
+methodVisitor.visitVarInsn(ILOAD, 5);
+methodVisitor.visitInsn(I2D);
+methodVisitor.visitInsn(DDIV);
+methodVisitor.visitVarInsn(DSTORE, 7);
+Label label13 = new Label();
+methodVisitor.visitLabel(label13);
+methodVisitor.visitLineNumber(165, label13);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/filter/FeDisplacementMap$DisplacementOp", "sourceBounds", "Ljava/awt/geom/Rectangle2D;");
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "java/awt/geom/Rectangle2D", "getHeight", "()D", false);
+methodVisitor.visitVarInsn(ILOAD, 6);
+methodVisitor.visitInsn(I2D);
+methodVisitor.visitInsn(DDIV);
+methodVisitor.visitVarInsn(DSTORE, 9);
+Label label14 = new Label();
+methodVisitor.visitLabel(label14);
+methodVisitor.visitLineNumber(167, label14);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/filter/FeDisplacementMap$DisplacementOp", "sourceBounds", "Ljava/awt/geom/Rectangle2D;");
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "java/awt/geom/Rectangle2D", "getX", "()D", false);
+methodVisitor.visitVarInsn(DSTORE, 11);
+Label label15 = new Label();
+methodVisitor.visitLabel(label15);
+methodVisitor.visitLineNumber(168, label15);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/filter/FeDisplacementMap$DisplacementOp", "sourceBounds", "Ljava/awt/geom/Rectangle2D;");
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "java/awt/geom/Rectangle2D", "getY", "()D", false);
+methodVisitor.visitVarInsn(DSTORE, 13);
+Label label16 = new Label();
+methodVisitor.visitLabel(label16);
+methodVisitor.visitLineNumber(170, label16);
+methodVisitor.visitVarInsn(ALOAD, 1);
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "java/awt/image/BufferedImage", "getRaster", "()Ljava/awt/image/WritableRaster;", false);
+methodVisitor.visitVarInsn(ASTORE, 15);
+Label label17 = new Label();
+methodVisitor.visitLabel(label17);
+methodVisitor.visitLineNumber(171, label17);
+methodVisitor.visitVarInsn(ALOAD, 15);
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "java/awt/image/Raster", "getBounds", "()Ljava/awt/Rectangle;", false);
+methodVisitor.visitVarInsn(ASTORE, 16);
+Label label18 = new Label();
+methodVisitor.visitLabel(label18);
+methodVisitor.visitLineNumber(173, label18);
+methodVisitor.visitVarInsn(ALOAD, 4);
+methodVisitor.visitMethodInsn(INVOKESTATIC, "com/github/weisj/jsvg/rh/util/ImageUtil", "getINT_RGBA_DataBank", "(Ljava/awt/image/Raster;)[I", false);
+methodVisitor.visitVarInsn(ASTORE, 17);
+Label label19 = new Label();
+methodVisitor.visitLabel(label19);
+methodVisitor.visitLineNumber(174, label19);
+methodVisitor.visitVarInsn(ALOAD, 4);
+methodVisitor.visitMethodInsn(INVOKESTATIC, "com/github/weisj/jsvg/rh/util/ImageUtil", "getINT_RGBA_DataAdjust", "(Ljava/awt/image/Raster;)I", false);
+methodVisitor.visitVarInsn(ISTORE, 18);
+Label label20 = new Label();
+methodVisitor.visitLabel(label20);
+methodVisitor.visitLineNumber(175, label20);
+methodVisitor.visitVarInsn(ALOAD, 4);
+methodVisitor.visitMethodInsn(INVOKESTATIC, "com/github/weisj/jsvg/rh/util/ImageUtil", "getINT_RGBA_DataOffset", "(Ljava/awt/image/Raster;)I", false);
+methodVisitor.visitVarInsn(ISTORE, 19);
+Label label21 = new Label();
+methodVisitor.visitLabel(label21);
+methodVisitor.visitLineNumber(178, label21);
+methodVisitor.visitVarInsn(DLOAD, 13);
+methodVisitor.visitVarInsn(DSTORE, 22);
+Label label22 = new Label();
+methodVisitor.visitLabel(label22);
+methodVisitor.visitLineNumber(180, label22);
+methodVisitor.visitInsn(ICONST_0);
+methodVisitor.visitVarInsn(ISTORE, 25);
+Label label23 = new Label();
+methodVisitor.visitLabel(label23);
+methodVisitor.visitLineNumber(181, label23);
+methodVisitor.visitInsn(ICONST_0);
+methodVisitor.visitVarInsn(ISTORE, 26);
+Label label24 = new Label();
+methodVisitor.visitLabel(label24);
+methodVisitor.visitFrame(Opcodes.F_FULL, 22, new Object[] {"com/github/weisj/jsvg/rh/nodes/filter/FeDisplacementMap$DisplacementOp", "java/awt/image/BufferedImage", "java/awt/image/BufferedImage", "java/awt/image/BufferedImage", "java/awt/image/WritableRaster", Opcodes.INTEGER, Opcodes.INTEGER, Opcodes.DOUBLE, Opcodes.DOUBLE, Opcodes.DOUBLE, Opcodes.DOUBLE, "java/awt/image/Raster", "java/awt/Rectangle", "[I", Opcodes.INTEGER, Opcodes.INTEGER, Opcodes.TOP, Opcodes.TOP, Opcodes.DOUBLE, Opcodes.TOP, Opcodes.INTEGER, Opcodes.INTEGER}, 0, new Object[] {});
+methodVisitor.visitVarInsn(ILOAD, 26);
+methodVisitor.visitVarInsn(ILOAD, 6);
+Label label25 = new Label();
+methodVisitor.visitJumpInsn(IF_ICMPGE, label25);
+Label label26 = new Label();
+methodVisitor.visitLabel(label26);
+methodVisitor.visitLineNumber(182, label26);
+methodVisitor.visitInsn(ICONST_0);
+methodVisitor.visitVarInsn(ISTORE, 24);
+Label label27 = new Label();
+methodVisitor.visitLabel(label27);
+methodVisitor.visitLineNumber(183, label27);
+methodVisitor.visitVarInsn(DLOAD, 11);
+methodVisitor.visitVarInsn(DSTORE, 20);
+Label label28 = new Label();
+methodVisitor.visitLabel(label28);
+methodVisitor.visitLineNumber(184, label28);
+methodVisitor.visitVarInsn(ILOAD, 19);
+methodVisitor.visitVarInsn(ILOAD, 5);
+methodVisitor.visitInsn(IADD);
+methodVisitor.visitVarInsn(ISTORE, 27);
+Label label29 = new Label();
+methodVisitor.visitLabel(label29);
+methodVisitor.visitFrame(Opcodes.F_FULL, 22, new Object[] {"com/github/weisj/jsvg/rh/nodes/filter/FeDisplacementMap$DisplacementOp", "java/awt/image/BufferedImage", "java/awt/image/BufferedImage", "java/awt/image/BufferedImage", "java/awt/image/WritableRaster", Opcodes.INTEGER, Opcodes.INTEGER, Opcodes.DOUBLE, Opcodes.DOUBLE, Opcodes.DOUBLE, Opcodes.DOUBLE, "java/awt/image/Raster", "java/awt/Rectangle", "[I", Opcodes.INTEGER, Opcodes.INTEGER, Opcodes.DOUBLE, Opcodes.DOUBLE, Opcodes.INTEGER, Opcodes.INTEGER, Opcodes.INTEGER, Opcodes.INTEGER}, 0, new Object[] {});
+methodVisitor.visitVarInsn(ILOAD, 19);
+methodVisitor.visitVarInsn(ILOAD, 27);
+Label label30 = new Label();
+methodVisitor.visitJumpInsn(IF_ICMPGE, label30);
+Label label31 = new Label();
+methodVisitor.visitLabel(label31);
+methodVisitor.visitLineNumber(185, label31);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/filter/FeDisplacementMap$DisplacementOp", "displacementChannel", "Lcom/github/weisj/jsvg/rh/nodes/filter/PixelProvider;");
+methodVisitor.visitVarInsn(DLOAD, 20);
+methodVisitor.visitVarInsn(DLOAD, 22);
+methodVisitor.visitMethodInsn(INVOKEINTERFACE, "com/github/weisj/jsvg/rh/nodes/filter/PixelProvider", "pixelAt", "(DD)I", true);
+methodVisitor.visitVarInsn(ISTORE, 28);
+Label label32 = new Label();
+methodVisitor.visitLabel(label32);
+methodVisitor.visitLineNumber(186, label32);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/filter/FeDisplacementMap$DisplacementOp", "this$0", "Lcom/github/weisj/jsvg/rh/nodes/filter/FeDisplacementMap;");
+methodVisitor.visitMethodInsn(INVOKESTATIC, "com/github/weisj/jsvg/rh/nodes/filter/FeDisplacementMap", "access$000", "(Lcom/github/weisj/jsvg/rh/nodes/filter/FeDisplacementMap;)Lcom/github/weisj/jsvg/rh/attributes/filter/ColorChannel;", false);
+methodVisitor.visitVarInsn(ILOAD, 28);
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "com/github/weisj/jsvg/rh/attributes/filter/ColorChannel", "value", "(I)I", false);
+methodVisitor.visitInsn(I2D);
+methodVisitor.visitLdcInsn(new Double("255.0"));
+methodVisitor.visitInsn(DDIV);
+methodVisitor.visitLdcInsn(new Double("0.5"));
+methodVisitor.visitInsn(DSUB);
+methodVisitor.visitVarInsn(DSTORE, 29);
+Label label33 = new Label();
+methodVisitor.visitLabel(label33);
+methodVisitor.visitLineNumber(187, label33);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/filter/FeDisplacementMap$DisplacementOp", "this$0", "Lcom/github/weisj/jsvg/rh/nodes/filter/FeDisplacementMap;");
+methodVisitor.visitMethodInsn(INVOKESTATIC, "com/github/weisj/jsvg/rh/nodes/filter/FeDisplacementMap", "access$100", "(Lcom/github/weisj/jsvg/rh/nodes/filter/FeDisplacementMap;)Lcom/github/weisj/jsvg/rh/attributes/filter/ColorChannel;", false);
+methodVisitor.visitVarInsn(ILOAD, 28);
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "com/github/weisj/jsvg/rh/attributes/filter/ColorChannel", "value", "(I)I", false);
+methodVisitor.visitInsn(I2D);
+methodVisitor.visitLdcInsn(new Double("255.0"));
+methodVisitor.visitInsn(DDIV);
+methodVisitor.visitLdcInsn(new Double("0.5"));
+methodVisitor.visitInsn(DSUB);
+methodVisitor.visitVarInsn(DSTORE, 31);
+Label label34 = new Label();
+methodVisitor.visitLabel(label34);
+methodVisitor.visitLineNumber(188, label34);
+methodVisitor.visitVarInsn(ILOAD, 24);
+methodVisitor.visitInsn(I2D);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/filter/FeDisplacementMap$DisplacementOp", "displacementScaleX", "D");
+methodVisitor.visitVarInsn(DLOAD, 29);
+methodVisitor.visitInsn(DMUL);
+methodVisitor.visitVarInsn(DLOAD, 7);
+methodVisitor.visitInsn(DDIV);
+methodVisitor.visitInsn(DADD);
+methodVisitor.visitInsn(D2I);
+methodVisitor.visitVarInsn(ISTORE, 33);
+Label label35 = new Label();
+methodVisitor.visitLabel(label35);
+methodVisitor.visitLineNumber(189, label35);
+methodVisitor.visitVarInsn(ILOAD, 25);
+methodVisitor.visitInsn(I2D);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/filter/FeDisplacementMap$DisplacementOp", "displacementScaleY", "D");
+methodVisitor.visitVarInsn(DLOAD, 31);
+methodVisitor.visitInsn(DMUL);
+methodVisitor.visitVarInsn(DLOAD, 9);
+methodVisitor.visitInsn(DDIV);
+methodVisitor.visitInsn(DADD);
+methodVisitor.visitInsn(D2I);
+methodVisitor.visitVarInsn(ISTORE, 34);
+Label label36 = new Label();
+methodVisitor.visitLabel(label36);
+methodVisitor.visitLineNumber(190, label36);
+methodVisitor.visitVarInsn(ALOAD, 16);
+methodVisitor.visitVarInsn(ILOAD, 33);
+methodVisitor.visitVarInsn(ILOAD, 34);
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "java/awt/Rectangle", "contains", "(II)Z", false);
+Label label37 = new Label();
+methodVisitor.visitJumpInsn(IFEQ, label37);
+Label label38 = new Label();
+methodVisitor.visitLabel(label38);
+methodVisitor.visitLineNumber(191, label38);
+methodVisitor.visitVarInsn(ALOAD, 17);
+methodVisitor.visitVarInsn(ILOAD, 19);
+methodVisitor.visitVarInsn(ALOAD, 1);
+methodVisitor.visitVarInsn(ILOAD, 33);
+methodVisitor.visitVarInsn(ILOAD, 34);
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "java/awt/image/BufferedImage", "getRGB", "(II)I", false);
+methodVisitor.visitInsn(IASTORE);
+Label label39 = new Label();
+methodVisitor.visitJumpInsn(GOTO, label39);
+methodVisitor.visitLabel(label37);
+methodVisitor.visitLineNumber(193, label37);
+methodVisitor.visitFrame(Opcodes.F_FULL, 27, new Object[] {"com/github/weisj/jsvg/rh/nodes/filter/FeDisplacementMap$DisplacementOp", "java/awt/image/BufferedImage", "java/awt/image/BufferedImage", "java/awt/image/BufferedImage", "java/awt/image/WritableRaster", Opcodes.INTEGER, Opcodes.INTEGER, Opcodes.DOUBLE, Opcodes.DOUBLE, Opcodes.DOUBLE, Opcodes.DOUBLE, "java/awt/image/Raster", "java/awt/Rectangle", "[I", Opcodes.INTEGER, Opcodes.INTEGER, Opcodes.DOUBLE, Opcodes.DOUBLE, Opcodes.INTEGER, Opcodes.INTEGER, Opcodes.INTEGER, Opcodes.INTEGER, Opcodes.INTEGER, Opcodes.DOUBLE, Opcodes.DOUBLE, Opcodes.INTEGER, Opcodes.INTEGER}, 0, new Object[] {});
+methodVisitor.visitVarInsn(ALOAD, 17);
+methodVisitor.visitVarInsn(ILOAD, 19);
+methodVisitor.visitInsn(ICONST_0);
+methodVisitor.visitInsn(IASTORE);
+methodVisitor.visitLabel(label39);
+methodVisitor.visitLineNumber(195, label39);
+methodVisitor.visitFrame(Opcodes.F_SAME, 0, null, 0, null);
+methodVisitor.visitVarInsn(DLOAD, 20);
+methodVisitor.visitVarInsn(DLOAD, 7);
+methodVisitor.visitInsn(DADD);
+methodVisitor.visitVarInsn(DSTORE, 20);
+Label label40 = new Label();
+methodVisitor.visitLabel(label40);
+methodVisitor.visitLineNumber(196, label40);
+methodVisitor.visitIincInsn(24, 1);
+Label label41 = new Label();
+methodVisitor.visitLabel(label41);
+methodVisitor.visitLineNumber(184, label41);
+methodVisitor.visitIincInsn(19, 1);
+methodVisitor.visitJumpInsn(GOTO, label29);
+methodVisitor.visitLabel(label30);
+methodVisitor.visitLineNumber(198, label30);
+methodVisitor.visitFrame(Opcodes.F_FULL, 21, new Object[] {"com/github/weisj/jsvg/rh/nodes/filter/FeDisplacementMap$DisplacementOp", "java/awt/image/BufferedImage", "java/awt/image/BufferedImage", "java/awt/image/BufferedImage", "java/awt/image/WritableRaster", Opcodes.INTEGER, Opcodes.INTEGER, Opcodes.DOUBLE, Opcodes.DOUBLE, Opcodes.DOUBLE, Opcodes.DOUBLE, "java/awt/image/Raster", "java/awt/Rectangle", "[I", Opcodes.INTEGER, Opcodes.INTEGER, Opcodes.DOUBLE, Opcodes.DOUBLE, Opcodes.INTEGER, Opcodes.INTEGER, Opcodes.INTEGER}, 0, new Object[] {});
+methodVisitor.visitVarInsn(DLOAD, 22);
+methodVisitor.visitVarInsn(DLOAD, 9);
+methodVisitor.visitInsn(DADD);
+methodVisitor.visitVarInsn(DSTORE, 22);
+Label label42 = new Label();
+methodVisitor.visitLabel(label42);
+methodVisitor.visitLineNumber(199, label42);
+methodVisitor.visitVarInsn(ILOAD, 19);
+methodVisitor.visitVarInsn(ILOAD, 18);
+methodVisitor.visitInsn(IADD);
+methodVisitor.visitVarInsn(ISTORE, 19);
+Label label43 = new Label();
+methodVisitor.visitLabel(label43);
+methodVisitor.visitLineNumber(200, label43);
+methodVisitor.visitIincInsn(25, 1);
+Label label44 = new Label();
+methodVisitor.visitLabel(label44);
+methodVisitor.visitLineNumber(181, label44);
+methodVisitor.visitIincInsn(26, 1);
+methodVisitor.visitJumpInsn(GOTO, label24);
+methodVisitor.visitLabel(label25);
+methodVisitor.visitLineNumber(203, label25);
+methodVisitor.visitFrame(Opcodes.F_FULL, 21, new Object[] {"com/github/weisj/jsvg/rh/nodes/filter/FeDisplacementMap$DisplacementOp", "java/awt/image/BufferedImage", "java/awt/image/BufferedImage", "java/awt/image/BufferedImage", "java/awt/image/WritableRaster", Opcodes.INTEGER, Opcodes.INTEGER, Opcodes.DOUBLE, Opcodes.DOUBLE, Opcodes.DOUBLE, Opcodes.DOUBLE, "java/awt/image/Raster", "java/awt/Rectangle", "[I", Opcodes.INTEGER, Opcodes.INTEGER, Opcodes.TOP, Opcodes.TOP, Opcodes.DOUBLE, Opcodes.TOP, Opcodes.INTEGER}, 0, new Object[] {});
+methodVisitor.visitVarInsn(ALOAD, 3);
+methodVisitor.visitInsn(ARETURN);
+Label label45 = new Label();
+methodVisitor.visitLabel(label45);
+methodVisitor.visitLocalVariable("cs", "Ljava/awt/color/ColorSpace;", null, label8, label6, 4);
+methodVisitor.visitLocalVariable("cm", "Ljava/awt/image/ColorModel;", null, label9, label6, 5);
+methodVisitor.visitLocalVariable("displacementRGB", "I", null, label32, label41, 28);
+methodVisitor.visitLocalVariable("xDisplacement", "D", null, label33, label41, 29);
+methodVisitor.visitLocalVariable("yDisplacement", "D", null, label34, label41, 31);
+methodVisitor.visitLocalVariable("xDest", "I", null, label35, label41, 33);
+methodVisitor.visitLocalVariable("yDest", "I", null, label36, label41, 34);
+methodVisitor.visitLocalVariable("end", "I", null, label29, label30, 27);
+methodVisitor.visitLocalVariable("point0", "D", null, label28, label25, 20);
+methodVisitor.visitLocalVariable("x", "I", null, label27, label25, 24);
+methodVisitor.visitLocalVariable("i", "I", null, label24, label25, 26);
+methodVisitor.visitLocalVariable("this", "Lcom/github/weisj/jsvg/rh/nodes/filter/FeDisplacementMap$DisplacementOp;", null, label0, label45, 0);
+methodVisitor.visitLocalVariable("src", "Ljava/awt/image/BufferedImage;", null, label0, label45, 1);
+methodVisitor.visitLocalVariable("dest", "Ljava/awt/image/BufferedImage;", null, label0, label45, 2);
+methodVisitor.visitLocalVariable("result", "Ljava/awt/image/BufferedImage;", null, label5, label45, 3);
+methodVisitor.visitLocalVariable("raster", "Ljava/awt/image/WritableRaster;", null, label10, label45, 4);
+methodVisitor.visitLocalVariable("w", "I", null, label11, label45, 5);
+methodVisitor.visitLocalVariable("h", "I", null, label12, label45, 6);
+methodVisitor.visitLocalVariable("scaleX", "D", null, label13, label45, 7);
+methodVisitor.visitLocalVariable("scaleY", "D", null, label14, label45, 9);
+methodVisitor.visitLocalVariable("startX", "D", null, label15, label45, 11);
+methodVisitor.visitLocalVariable("startY", "D", null, label16, label45, 13);
+methodVisitor.visitLocalVariable("sourceRaster", "Ljava/awt/image/Raster;", null, label17, label45, 15);
+methodVisitor.visitLocalVariable("sourceRasterBounds", "Ljava/awt/Rectangle;", null, label18, label45, 16);
+methodVisitor.visitLocalVariable("destPixels", "[I", null, label19, label45, 17);
+methodVisitor.visitLocalVariable("dstAdjust", "I", null, label20, label45, 18);
+methodVisitor.visitLocalVariable("dp", "I", null, label21, label45, 19);
+methodVisitor.visitLocalVariable("point1", "D", null, label22, label45, 22);
+methodVisitor.visitLocalVariable("y", "I", null, label23, label45, 25);
+methodVisitor.visitMaxs(10, 35);
+methodVisitor.visitEnd();
+}
+}
+}
+private static final class Part2 implements Opcodes {
+final ClassWriter classWriter;
+Part2(ClassWriter classWriter){this.classWriter=classWriter;}
+void emit() throws Exception {
+FieldVisitor fieldVisitor;
+RecordComponentVisitor recordComponentVisitor;
+MethodVisitor methodVisitor;
+AnnotationVisitor annotationVisitor0;
+{
+methodVisitor = classWriter.visitMethod(ACC_PUBLIC, "getRenderingHints", "()Ljava/awt/RenderingHints;", null, null);
+methodVisitor.visitCode();
+Label label0 = new Label();
+methodVisitor.visitLabel(label0);
+methodVisitor.visitLineNumber(208, label0);
+methodVisitor.visitInsn(ACONST_NULL);
+methodVisitor.visitInsn(ARETURN);
+Label label1 = new Label();
+methodVisitor.visitLabel(label1);
+methodVisitor.visitLocalVariable("this", "Lcom/github/weisj/jsvg/rh/nodes/filter/FeDisplacementMap$DisplacementOp;", null, label0, label1, 0);
+methodVisitor.visitMaxs(1, 1);
+methodVisitor.visitEnd();
+}
+classWriter.visitEnd();
+}
+}
+}

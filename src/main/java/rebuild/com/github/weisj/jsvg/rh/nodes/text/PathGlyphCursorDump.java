@@ -1,0 +1,1303 @@
+package rebuild.com.github.weisj.jsvg.rh.nodes.text;
+import jdk.internal.org.objectweb.asm.*;
+// Reconstructs com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor.class
+public final class PathGlyphCursorDump implements Opcodes {
+public static byte[] dump() throws Exception {
+ClassWriter classWriter = new ClassWriter(0);
+new Part0(classWriter).emit();
+new Part1(classWriter).emit();
+new Part2(classWriter).emit();
+new Part3(classWriter).emit();
+return classWriter.toByteArray();
+}
+private static final class Part0 implements Opcodes {
+final ClassWriter classWriter;
+Part0(ClassWriter classWriter){this.classWriter=classWriter;}
+void emit() throws Exception {
+FieldVisitor fieldVisitor;
+RecordComponentVisitor recordComponentVisitor;
+MethodVisitor methodVisitor;
+AnnotationVisitor annotationVisitor0;
+classWriter.visit(V1_8, ACC_FINAL | ACC_SUPER, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", null, "com/github/weisj/jsvg/rh/nodes/text/GlyphCursor", null);
+classWriter.visitSource("PathGlyphCursor.java", null);
+classWriter.visitInnerClass("com/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind$Segment", "com/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind", "Segment", ACC_PUBLIC | ACC_FINAL | ACC_STATIC);
+classWriter.visitInnerClass("java/awt/geom/Point2D$Float", "java/awt/geom/Point2D", "Float", ACC_PUBLIC | ACC_STATIC);
+{
+fieldVisitor = classWriter.visitField(ACC_PRIVATE, "remainingSegmentLength", "F", null, null);
+fieldVisitor.visitEnd();
+}
+{
+fieldVisitor = classWriter.visitField(ACC_PRIVATE, "segmentLength", "F", null, null);
+fieldVisitor.visitEnd();
+}
+{
+fieldVisitor = classWriter.visitField(ACC_PRIVATE, "retainedLengthAtStart", "F", null, null);
+fieldVisitor.visitEnd();
+}
+{
+fieldVisitor = classWriter.visitField(ACC_PRIVATE, "shouldRenderCurrentGlyph", "Z", null, null);
+fieldVisitor.visitEnd();
+}
+{
+fieldVisitor = classWriter.visitField(ACC_PRIVATE, "currentSegment", "Lcom/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind$Segment;", null, null);
+fieldVisitor.visitEnd();
+}
+{
+fieldVisitor = classWriter.visitField(ACC_PRIVATE | ACC_FINAL, "segmentIterator", "Lcom/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind;", null, null);
+{
+annotationVisitor0 = fieldVisitor.visitAnnotation("Lorg/jetbrains/annotations/NotNull;", false);
+annotationVisitor0.visitEnd();
+}
+{
+annotationVisitor0 = fieldVisitor.visitTypeAnnotation(318767104, null, "Lorg/jetbrains/annotations/NotNull;", false);
+annotationVisitor0.visitEnd();
+}
+fieldVisitor.visitEnd();
+}
+{
+fieldVisitor = classWriter.visitField(ACC_FINAL | ACC_STATIC | ACC_SYNTHETIC, "$assertionsDisabled", "Z", null, null);
+fieldVisitor.visitEnd();
+}
+{
+methodVisitor = classWriter.visitMethod(0, "<init>", "(Ljava/awt/geom/PathIterator;F)V", null, null);
+{
+annotationVisitor0 = methodVisitor.visitTypeAnnotation(369098752, null, "Lorg/jetbrains/annotations/NotNull;", false);
+annotationVisitor0.visitEnd();
+}
+methodVisitor.visitAnnotableParameterCount(2, false);
+{
+annotationVisitor0 = methodVisitor.visitParameterAnnotation(0, "Lorg/jetbrains/annotations/NotNull;", false);
+annotationVisitor0.visitEnd();
+}
+methodVisitor.visitCode();
+Label label0 = new Label();
+methodVisitor.visitLabel(label0);
+methodVisitor.visitLineNumber(46, label0);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitInsn(FCONST_0);
+methodVisitor.visitInsn(FCONST_0);
+methodVisitor.visitTypeInsn(NEW, "java/awt/geom/AffineTransform");
+methodVisitor.visitInsn(DUP);
+methodVisitor.visitMethodInsn(INVOKESPECIAL, "java/awt/geom/AffineTransform", "<init>", "()V", false);
+methodVisitor.visitMethodInsn(INVOKESPECIAL, "com/github/weisj/jsvg/rh/nodes/text/GlyphCursor", "<init>", "(FFLjava/awt/geom/AffineTransform;)V", false);
+Label label1 = new Label();
+methodVisitor.visitLabel(label1);
+methodVisitor.visitLineNumber(47, label1);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitTypeInsn(NEW, "com/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind");
+methodVisitor.visitInsn(DUP);
+methodVisitor.visitVarInsn(ALOAD, 1);
+methodVisitor.visitInsn(FCONST_0);
+methodVisitor.visitMethodInsn(INVOKESPECIAL, "com/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind", "<init>", "(Ljava/awt/geom/PathIterator;F)V", false);
+methodVisitor.visitFieldInsn(PUTFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "segmentIterator", "Lcom/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind;");
+Label label2 = new Label();
+methodVisitor.visitLabel(label2);
+methodVisitor.visitLineNumber(48, label2);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitMethodInsn(INVOKESPECIAL, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "setupInitialData", "()V", false);
+Label label3 = new Label();
+methodVisitor.visitLabel(label3);
+methodVisitor.visitLineNumber(49, label3);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitVarInsn(FLOAD, 2);
+methodVisitor.visitMethodInsn(INVOKESPECIAL, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "advance", "(F)V", false);
+Label label4 = new Label();
+methodVisitor.visitLabel(label4);
+methodVisitor.visitLineNumber(50, label4);
+methodVisitor.visitInsn(RETURN);
+Label label5 = new Label();
+methodVisitor.visitLabel(label5);
+methodVisitor.visitLocalVariable("this", "Lcom/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor;", null, label0, label5, 0);
+methodVisitor.visitLocalVariable("pathIterator", "Ljava/awt/geom/PathIterator;", null, label0, label5, 1);
+methodVisitor.visitLocalVariable("startOffset", "F", null, label0, label5, 2);
+methodVisitor.visitMaxs(5, 3);
+methodVisitor.visitEnd();
+}
+{
+methodVisitor = classWriter.visitMethod(0, "<init>", "(Lcom/github/weisj/jsvg/rh/nodes/text/GlyphCursor;Ljava/awt/geom/PathIterator;F)V", null, null);
+{
+annotationVisitor0 = methodVisitor.visitTypeAnnotation(369098752, null, "Lorg/jetbrains/annotations/NotNull;", false);
+annotationVisitor0.visitEnd();
+}
+{
+annotationVisitor0 = methodVisitor.visitTypeAnnotation(369164288, null, "Lorg/jetbrains/annotations/NotNull;", false);
+annotationVisitor0.visitEnd();
+}
+methodVisitor.visitAnnotableParameterCount(3, false);
+{
+annotationVisitor0 = methodVisitor.visitParameterAnnotation(0, "Lorg/jetbrains/annotations/NotNull;", false);
+annotationVisitor0.visitEnd();
+}
+{
+annotationVisitor0 = methodVisitor.visitParameterAnnotation(1, "Lorg/jetbrains/annotations/NotNull;", false);
+annotationVisitor0.visitEnd();
+}
+methodVisitor.visitCode();
+Label label0 = new Label();
+methodVisitor.visitLabel(label0);
+methodVisitor.visitLineNumber(53, label0);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitVarInsn(ALOAD, 1);
+methodVisitor.visitMethodInsn(INVOKESPECIAL, "com/github/weisj/jsvg/rh/nodes/text/GlyphCursor", "<init>", "(Lcom/github/weisj/jsvg/rh/nodes/text/GlyphCursor;)V", false);
+Label label1 = new Label();
+methodVisitor.visitLabel(label1);
+methodVisitor.visitLineNumber(54, label1);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitTypeInsn(NEW, "com/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind");
+methodVisitor.visitInsn(DUP);
+methodVisitor.visitVarInsn(ALOAD, 2);
+methodVisitor.visitInsn(FCONST_0);
+methodVisitor.visitMethodInsn(INVOKESPECIAL, "com/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind", "<init>", "(Ljava/awt/geom/PathIterator;F)V", false);
+methodVisitor.visitFieldInsn(PUTFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "segmentIterator", "Lcom/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind;");
+Label label2 = new Label();
+methodVisitor.visitLabel(label2);
+methodVisitor.visitLineNumber(55, label2);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitMethodInsn(INVOKESPECIAL, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "setupInitialData", "()V", false);
+Label label3 = new Label();
+methodVisitor.visitLabel(label3);
+methodVisitor.visitLineNumber(56, label3);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitVarInsn(FLOAD, 3);
+methodVisitor.visitMethodInsn(INVOKESPECIAL, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "advance", "(F)V", false);
+Label label4 = new Label();
+methodVisitor.visitLabel(label4);
+methodVisitor.visitLineNumber(57, label4);
+methodVisitor.visitInsn(RETURN);
+Label label5 = new Label();
+methodVisitor.visitLabel(label5);
+methodVisitor.visitLocalVariable("this", "Lcom/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor;", null, label0, label5, 0);
+methodVisitor.visitLocalVariable("cursor", "Lcom/github/weisj/jsvg/rh/nodes/text/GlyphCursor;", null, label0, label5, 1);
+methodVisitor.visitLocalVariable("pathIterator", "Ljava/awt/geom/PathIterator;", null, label0, label5, 2);
+methodVisitor.visitLocalVariable("startOffset", "F", null, label0, label5, 3);
+methodVisitor.visitMaxs(5, 4);
+methodVisitor.visitEnd();
+}
+{
+methodVisitor = classWriter.visitMethod(0, "pathIterator", "()Ljava/awt/geom/PathIterator;", null, null);
+{
+annotationVisitor0 = methodVisitor.visitAnnotation("Lorg/jetbrains/annotations/NotNull;", false);
+annotationVisitor0.visitEnd();
+}
+{
+annotationVisitor0 = methodVisitor.visitTypeAnnotation(335544320, null, "Lorg/jetbrains/annotations/NotNull;", false);
+annotationVisitor0.visitEnd();
+}
+methodVisitor.visitCode();
+Label label0 = new Label();
+methodVisitor.visitLabel(label0);
+methodVisitor.visitLineNumber(62, label0);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "segmentIterator", "Lcom/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind;");
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "com/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind", "pathIterator", "()Ljava/awt/geom/PathIterator;", false);
+methodVisitor.visitInsn(ARETURN);
+Label label1 = new Label();
+methodVisitor.visitLabel(label1);
+methodVisitor.visitLocalVariable("this", "Lcom/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor;", null, label0, label1, 0);
+methodVisitor.visitMaxs(1, 1);
+methodVisitor.visitEnd();
+}
+{
+methodVisitor = classWriter.visitMethod(ACC_PRIVATE, "setupInitialData", "()V", null, null);
+methodVisitor.visitCode();
+Label label0 = new Label();
+methodVisitor.visitLabel(label0);
+methodVisitor.visitLineNumber(66, label0);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "segmentIterator", "Lcom/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind;");
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "com/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind", "currentSegment", "()Lcom/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind$Segment;", false);
+methodVisitor.visitFieldInsn(PUTFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "currentSegment", "Lcom/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind$Segment;");
+Label label1 = new Label();
+methodVisitor.visitLabel(label1);
+methodVisitor.visitLineNumber(67, label1);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "currentSegment", "Lcom/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind$Segment;");
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "com/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind$Segment", "length", "()D", false);
+methodVisitor.visitInsn(D2F);
+methodVisitor.visitInsn(DUP_X1);
+methodVisitor.visitFieldInsn(PUTFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "remainingSegmentLength", "F");
+methodVisitor.visitFieldInsn(PUTFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "segmentLength", "F");
+Label label2 = new Label();
+methodVisitor.visitLabel(label2);
+methodVisitor.visitLineNumber(68, label2);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "currentSegment", "Lcom/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind$Segment;");
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind$Segment", "xStart", "F");
+methodVisitor.visitFieldInsn(PUTFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "x", "F");
+Label label3 = new Label();
+methodVisitor.visitLabel(label3);
+methodVisitor.visitLineNumber(69, label3);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "currentSegment", "Lcom/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind$Segment;");
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind$Segment", "yStart", "F");
+methodVisitor.visitFieldInsn(PUTFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "y", "F");
+Label label4 = new Label();
+methodVisitor.visitLabel(label4);
+methodVisitor.visitLineNumber(70, label4);
+methodVisitor.visitInsn(RETURN);
+Label label5 = new Label();
+methodVisitor.visitLabel(label5);
+methodVisitor.visitLocalVariable("this", "Lcom/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor;", null, label0, label5, 0);
+methodVisitor.visitMaxs(4, 1);
+methodVisitor.visitEnd();
+}
+{
+methodVisitor = classWriter.visitMethod(ACC_PRIVATE, "<init>", "(Lcom/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor;)V", null, null);
+{
+annotationVisitor0 = methodVisitor.visitTypeAnnotation(369098752, null, "Lorg/jetbrains/annotations/NotNull;", false);
+annotationVisitor0.visitEnd();
+}
+methodVisitor.visitAnnotableParameterCount(1, false);
+{
+annotationVisitor0 = methodVisitor.visitParameterAnnotation(0, "Lorg/jetbrains/annotations/NotNull;", false);
+annotationVisitor0.visitEnd();
+}
+methodVisitor.visitCode();
+Label label0 = new Label();
+methodVisitor.visitLabel(label0);
+methodVisitor.visitLineNumber(73, label0);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitVarInsn(ALOAD, 1);
+methodVisitor.visitMethodInsn(INVOKESPECIAL, "com/github/weisj/jsvg/rh/nodes/text/GlyphCursor", "<init>", "(Lcom/github/weisj/jsvg/rh/nodes/text/GlyphCursor;)V", false);
+Label label1 = new Label();
+methodVisitor.visitLabel(label1);
+methodVisitor.visitLineNumber(76, label1);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitVarInsn(ALOAD, 1);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "segmentIterator", "Lcom/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind;");
+methodVisitor.visitFieldInsn(PUTFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "segmentIterator", "Lcom/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind;");
+Label label2 = new Label();
+methodVisitor.visitLabel(label2);
+methodVisitor.visitLineNumber(77, label2);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitVarInsn(ALOAD, 1);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "remainingSegmentLength", "F");
+methodVisitor.visitFieldInsn(PUTFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "remainingSegmentLength", "F");
+Label label3 = new Label();
+methodVisitor.visitLabel(label3);
+methodVisitor.visitLineNumber(78, label3);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitVarInsn(ALOAD, 1);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "segmentLength", "F");
+methodVisitor.visitFieldInsn(PUTFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "segmentLength", "F");
+Label label4 = new Label();
+methodVisitor.visitLabel(label4);
+methodVisitor.visitLineNumber(79, label4);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitVarInsn(ALOAD, 1);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "currentSegment", "Lcom/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind$Segment;");
+methodVisitor.visitFieldInsn(PUTFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "currentSegment", "Lcom/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind$Segment;");
+Label label5 = new Label();
+methodVisitor.visitLabel(label5);
+methodVisitor.visitLineNumber(80, label5);
+methodVisitor.visitInsn(RETURN);
+Label label6 = new Label();
+methodVisitor.visitLabel(label6);
+methodVisitor.visitLocalVariable("this", "Lcom/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor;", null, label0, label6, 0);
+methodVisitor.visitLocalVariable("pathCursor", "Lcom/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor;", null, label0, label6, 1);
+methodVisitor.visitMaxs(2, 2);
+methodVisitor.visitEnd();
+}
+{
+methodVisitor = classWriter.visitMethod(0, "derive", "()Lcom/github/weisj/jsvg/rh/nodes/text/GlyphCursor;", null, null);
+methodVisitor.visitCode();
+Label label0 = new Label();
+methodVisitor.visitLabel(label0);
+methodVisitor.visitLineNumber(84, label0);
+methodVisitor.visitTypeInsn(NEW, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor");
+methodVisitor.visitInsn(DUP);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitMethodInsn(INVOKESPECIAL, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "<init>", "(Lcom/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor;)V", false);
+methodVisitor.visitInsn(ARETURN);
+Label label1 = new Label();
+methodVisitor.visitLabel(label1);
+methodVisitor.visitLocalVariable("this", "Lcom/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor;", null, label0, label1, 0);
+methodVisitor.visitMaxs(3, 1);
+methodVisitor.visitEnd();
+}
+{
+methodVisitor = classWriter.visitMethod(0, "updateFrom", "(Lcom/github/weisj/jsvg/rh/nodes/text/GlyphCursor;)V", null, null);
+methodVisitor.visitCode();
+Label label0 = new Label();
+methodVisitor.visitLabel(label0);
+methodVisitor.visitLineNumber(89, label0);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitVarInsn(ALOAD, 1);
+methodVisitor.visitMethodInsn(INVOKESPECIAL, "com/github/weisj/jsvg/rh/nodes/text/GlyphCursor", "updateFrom", "(Lcom/github/weisj/jsvg/rh/nodes/text/GlyphCursor;)V", false);
+Label label1 = new Label();
+methodVisitor.visitLabel(label1);
+methodVisitor.visitLineNumber(90, label1);
+methodVisitor.visitFieldInsn(GETSTATIC, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "$assertionsDisabled", "Z");
+Label label2 = new Label();
+methodVisitor.visitJumpInsn(IFNE, label2);
+methodVisitor.visitVarInsn(ALOAD, 1);
+methodVisitor.visitTypeInsn(INSTANCEOF, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor");
+methodVisitor.visitJumpInsn(IFNE, label2);
+methodVisitor.visitTypeInsn(NEW, "java/lang/AssertionError");
+methodVisitor.visitInsn(DUP);
+methodVisitor.visitMethodInsn(INVOKESPECIAL, "java/lang/AssertionError", "<init>", "()V", false);
+methodVisitor.visitInsn(ATHROW);
+methodVisitor.visitLabel(label2);
+methodVisitor.visitLineNumber(91, label2);
+methodVisitor.visitFrame(Opcodes.F_SAME, 0, null, 0, null);
+methodVisitor.visitVarInsn(ALOAD, 1);
+methodVisitor.visitTypeInsn(CHECKCAST, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor");
+methodVisitor.visitVarInsn(ASTORE, 2);
+Label label3 = new Label();
+methodVisitor.visitLabel(label3);
+methodVisitor.visitLineNumber(92, label3);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitVarInsn(ALOAD, 2);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "remainingSegmentLength", "F");
+methodVisitor.visitFieldInsn(PUTFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "remainingSegmentLength", "F");
+Label label4 = new Label();
+methodVisitor.visitLabel(label4);
+methodVisitor.visitLineNumber(93, label4);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitVarInsn(ALOAD, 2);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "segmentLength", "F");
+methodVisitor.visitFieldInsn(PUTFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "segmentLength", "F");
+Label label5 = new Label();
+methodVisitor.visitLabel(label5);
+methodVisitor.visitLineNumber(94, label5);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitVarInsn(ALOAD, 2);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "currentSegment", "Lcom/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind$Segment;");
+methodVisitor.visitFieldInsn(PUTFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "currentSegment", "Lcom/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind$Segment;");
+Label label6 = new Label();
+methodVisitor.visitLabel(label6);
+methodVisitor.visitLineNumber(95, label6);
+methodVisitor.visitInsn(RETURN);
+Label label7 = new Label();
+methodVisitor.visitLabel(label7);
+methodVisitor.visitLocalVariable("this", "Lcom/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor;", null, label0, label7, 0);
+methodVisitor.visitLocalVariable("local", "Lcom/github/weisj/jsvg/rh/nodes/text/GlyphCursor;", null, label0, label7, 1);
+methodVisitor.visitLocalVariable("glyphCursor", "Lcom/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor;", null, label3, label7, 2);
+methodVisitor.visitMaxs(2, 3);
+methodVisitor.visitEnd();
+}
+}
+}
+private static final class Part1 implements Opcodes {
+final ClassWriter classWriter;
+Part1(ClassWriter classWriter){this.classWriter=classWriter;}
+void emit() throws Exception {
+FieldVisitor fieldVisitor;
+RecordComponentVisitor recordComponentVisitor;
+MethodVisitor methodVisitor;
+AnnotationVisitor annotationVisitor0;
+{
+methodVisitor = classWriter.visitMethod(ACC_PUBLIC, "setAdvancement", "(Lcom/github/weisj/jsvg/rh/nodes/text/GlyphAdvancement;)V", null, null);
+{
+annotationVisitor0 = methodVisitor.visitTypeAnnotation(369098752, null, "Lorg/jetbrains/annotations/NotNull;", false);
+annotationVisitor0.visitEnd();
+}
+methodVisitor.visitAnnotableParameterCount(1, false);
+{
+annotationVisitor0 = methodVisitor.visitParameterAnnotation(0, "Lorg/jetbrains/annotations/NotNull;", false);
+annotationVisitor0.visitEnd();
+}
+methodVisitor.visitCode();
+Label label0 = new Label();
+methodVisitor.visitLabel(label0);
+methodVisitor.visitLineNumber(99, label0);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitVarInsn(ALOAD, 1);
+methodVisitor.visitMethodInsn(INVOKESPECIAL, "com/github/weisj/jsvg/rh/nodes/text/GlyphCursor", "setAdvancement", "(Lcom/github/weisj/jsvg/rh/nodes/text/GlyphAdvancement;)V", false);
+Label label1 = new Label();
+methodVisitor.visitLabel(label1);
+methodVisitor.visitLineNumber(102, label1);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "segmentIterator", "Lcom/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind;");
+methodVisitor.visitVarInsn(ALOAD, 1);
+Label label2 = new Label();
+methodVisitor.visitLabel(label2);
+methodVisitor.visitLineNumber(103, label2);
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "com/github/weisj/jsvg/rh/nodes/text/GlyphAdvancement", "maxLookBehind", "()F", false);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "segmentIterator", "Lcom/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind;");
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "com/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind", "maxLookBehindLength", "()F", false);
+methodVisitor.visitMethodInsn(INVOKESTATIC, "java/lang/Math", "max", "(FF)F", false);
+Label label3 = new Label();
+methodVisitor.visitLabel(label3);
+methodVisitor.visitLineNumber(102, label3);
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "com/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind", "setMaxLookBehindLength", "(F)V", false);
+Label label4 = new Label();
+methodVisitor.visitLabel(label4);
+methodVisitor.visitLineNumber(104, label4);
+methodVisitor.visitInsn(RETURN);
+Label label5 = new Label();
+methodVisitor.visitLabel(label5);
+methodVisitor.visitLocalVariable("this", "Lcom/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor;", null, label0, label5, 0);
+methodVisitor.visitLocalVariable("advancement", "Lcom/github/weisj/jsvg/rh/nodes/text/GlyphAdvancement;", null, label0, label5, 1);
+methodVisitor.visitMaxs(3, 2);
+methodVisitor.visitEnd();
+}
+{
+methodVisitor = classWriter.visitMethod(0, "currentLocation", "(Lcom/github/weisj/jsvg/rh/renderer/MeasureContext;)Ljava/awt/geom/Point2D$Float;", null, null);
+{
+annotationVisitor0 = methodVisitor.visitAnnotation("Lorg/jetbrains/annotations/NotNull;", false);
+annotationVisitor0.visitEnd();
+}
+{
+annotationVisitor0 = methodVisitor.visitTypeAnnotation(335544320, null, "Lorg/jetbrains/annotations/NotNull;", false);
+annotationVisitor0.visitEnd();
+}
+{
+annotationVisitor0 = methodVisitor.visitTypeAnnotation(369098752, null, "Lorg/jetbrains/annotations/NotNull;", false);
+annotationVisitor0.visitEnd();
+}
+methodVisitor.visitAnnotableParameterCount(1, false);
+{
+annotationVisitor0 = methodVisitor.visitParameterAnnotation(0, "Lorg/jetbrains/annotations/NotNull;", false);
+annotationVisitor0.visitEnd();
+}
+methodVisitor.visitCode();
+Label label0 = new Label();
+methodVisitor.visitLabel(label0);
+methodVisitor.visitLineNumber(110, label0);
+methodVisitor.visitTypeInsn(NEW, "java/awt/geom/Point2D$Float");
+methodVisitor.visitInsn(DUP);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "x", "F");
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "y", "F");
+methodVisitor.visitMethodInsn(INVOKESPECIAL, "java/awt/geom/Point2D$Float", "<init>", "(FF)V", false);
+methodVisitor.visitInsn(ARETURN);
+Label label1 = new Label();
+methodVisitor.visitLabel(label1);
+methodVisitor.visitLocalVariable("this", "Lcom/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor;", null, label0, label1, 0);
+methodVisitor.visitLocalVariable("measure", "Lcom/github/weisj/jsvg/rh/renderer/MeasureContext;", null, label0, label1, 1);
+methodVisitor.visitMaxs(4, 2);
+methodVisitor.visitEnd();
+}
+{
+methodVisitor = classWriter.visitMethod(0, "advance", "(Lcom/github/weisj/jsvg/rh/renderer/MeasureContext;Lcom/github/weisj/jsvg/rh/nodes/text/Glyph;)Ljava/awt/geom/AffineTransform;", null, null);
+{
+annotationVisitor0 = methodVisitor.visitAnnotation("Lorg/jetbrains/annotations/Nullable;", false);
+annotationVisitor0.visitEnd();
+}
+{
+annotationVisitor0 = methodVisitor.visitTypeAnnotation(335544320, null, "Lorg/jetbrains/annotations/Nullable;", false);
+annotationVisitor0.visitEnd();
+}
+{
+annotationVisitor0 = methodVisitor.visitTypeAnnotation(369098752, null, "Lorg/jetbrains/annotations/NotNull;", false);
+annotationVisitor0.visitEnd();
+}
+{
+annotationVisitor0 = methodVisitor.visitTypeAnnotation(369164288, null, "Lorg/jetbrains/annotations/NotNull;", false);
+annotationVisitor0.visitEnd();
+}
+methodVisitor.visitAnnotableParameterCount(2, false);
+{
+annotationVisitor0 = methodVisitor.visitParameterAnnotation(0, "Lorg/jetbrains/annotations/NotNull;", false);
+annotationVisitor0.visitEnd();
+}
+{
+annotationVisitor0 = methodVisitor.visitParameterAnnotation(1, "Lorg/jetbrains/annotations/NotNull;", false);
+annotationVisitor0.visitEnd();
+}
+methodVisitor.visitCode();
+Label label0 = new Label();
+methodVisitor.visitLabel(label0);
+methodVisitor.visitLineNumber(119, label0);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "segmentIterator", "Lcom/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind;");
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "com/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind", "isDone", "()Z", false);
+Label label1 = new Label();
+methodVisitor.visitJumpInsn(IFEQ, label1);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "remainingSegmentLength", "F");
+methodVisitor.visitInsn(F2D);
+methodVisitor.visitMethodInsn(INVOKESTATIC, "com/github/weisj/jsvg/rh/geometry/util/GeometryUtil", "approximatelyNegative", "(D)Z", false);
+methodVisitor.visitJumpInsn(IFEQ, label1);
+methodVisitor.visitInsn(ACONST_NULL);
+methodVisitor.visitInsn(ARETURN);
+methodVisitor.visitLabel(label1);
+methodVisitor.visitLineNumber(121, label1);
+methodVisitor.visitFrame(Opcodes.F_SAME, 0, null, 0, null);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitVarInsn(ALOAD, 1);
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "nextDeltaX", "(Lcom/github/weisj/jsvg/rh/renderer/MeasureContext;)F", false);
+methodVisitor.visitVarInsn(FSTORE, 3);
+Label label2 = new Label();
+methodVisitor.visitLabel(label2);
+methodVisitor.visitLineNumber(122, label2);
+methodVisitor.visitVarInsn(FLOAD, 3);
+methodVisitor.visitInsn(FCONST_0);
+methodVisitor.visitInsn(FCMPL);
+Label label3 = new Label();
+methodVisitor.visitJumpInsn(IFEQ, label3);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitVarInsn(FLOAD, 3);
+methodVisitor.visitMethodInsn(INVOKESPECIAL, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "advance", "(F)V", false);
+methodVisitor.visitLabel(label3);
+methodVisitor.visitLineNumber(125, label3);
+methodVisitor.visitFrame(Opcodes.F_APPEND,1, new Object[] {Opcodes.FLOAT}, 0, null);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "advancement", "Lcom/github/weisj/jsvg/rh/nodes/text/GlyphAdvancement;");
+methodVisitor.visitVarInsn(ALOAD, 2);
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "com/github/weisj/jsvg/rh/nodes/text/GlyphAdvancement", "glyphAdvancement", "(Lcom/github/weisj/jsvg/rh/nodes/text/Glyph;)F", false);
+methodVisitor.visitVarInsn(FSTORE, 4);
+Label label4 = new Label();
+methodVisitor.visitLabel(label4);
+methodVisitor.visitLineNumber(126, label4);
+methodVisitor.visitVarInsn(FLOAD, 4);
+methodVisitor.visitInsn(FCONST_2);
+methodVisitor.visitInsn(FDIV);
+methodVisitor.visitVarInsn(FSTORE, 5);
+Label label5 = new Label();
+methodVisitor.visitLabel(label5);
+methodVisitor.visitLineNumber(128, label5);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitVarInsn(FLOAD, 5);
+methodVisitor.visitMethodInsn(INVOKESPECIAL, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "advance", "(F)V", false);
+Label label6 = new Label();
+methodVisitor.visitLabel(label6);
+methodVisitor.visitLineNumber(129, label6);
+methodVisitor.visitVarInsn(FLOAD, 5);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "segmentLength", "F");
+methodVisitor.visitInsn(FDIV);
+methodVisitor.visitVarInsn(FSTORE, 6);
+Label label7 = new Label();
+methodVisitor.visitLabel(label7);
+methodVisitor.visitLineNumber(130, label7);
+methodVisitor.visitVarInsn(FLOAD, 6);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "currentSegment", "Lcom/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind$Segment;");
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind$Segment", "xEnd", "F");
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "currentSegment", "Lcom/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind$Segment;");
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind$Segment", "xStart", "F");
+methodVisitor.visitInsn(FSUB);
+methodVisitor.visitInsn(FMUL);
+methodVisitor.visitVarInsn(FSTORE, 7);
+Label label8 = new Label();
+methodVisitor.visitLabel(label8);
+methodVisitor.visitLineNumber(131, label8);
+methodVisitor.visitVarInsn(FLOAD, 6);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "currentSegment", "Lcom/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind$Segment;");
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind$Segment", "yEnd", "F");
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "currentSegment", "Lcom/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind$Segment;");
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind$Segment", "yStart", "F");
+methodVisitor.visitInsn(FSUB);
+methodVisitor.visitInsn(FMUL);
+methodVisitor.visitVarInsn(FSTORE, 8);
+Label label9 = new Label();
+methodVisitor.visitLabel(label9);
+methodVisitor.visitLineNumber(132, label9);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "x", "F");
+methodVisitor.visitVarInsn(FLOAD, 7);
+methodVisitor.visitInsn(FSUB);
+methodVisitor.visitVarInsn(FSTORE, 9);
+Label label10 = new Label();
+methodVisitor.visitLabel(label10);
+methodVisitor.visitLineNumber(133, label10);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "y", "F");
+methodVisitor.visitVarInsn(FLOAD, 8);
+methodVisitor.visitInsn(FSUB);
+methodVisitor.visitVarInsn(FSTORE, 10);
+Label label11 = new Label();
+methodVisitor.visitLabel(label11);
+methodVisitor.visitLineNumber(136, label11);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "retainedLengthAtStart", "F");
+methodVisitor.visitInsn(F2D);
+methodVisitor.visitMethodInsn(INVOKESTATIC, "com/github/weisj/jsvg/rh/geometry/util/GeometryUtil", "approximatelyNegative", "(D)Z", false);
+methodVisitor.visitFieldInsn(PUTFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "shouldRenderCurrentGlyph", "Z");
+Label label12 = new Label();
+methodVisitor.visitLabel(label12);
+methodVisitor.visitLineNumber(137, label12);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "segmentIterator", "Lcom/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind;");
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "com/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind", "isDone", "()Z", false);
+Label label13 = new Label();
+methodVisitor.visitJumpInsn(IFEQ, label13);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "remainingSegmentLength", "F");
+methodVisitor.visitInsn(F2D);
+methodVisitor.visitMethodInsn(INVOKESTATIC, "com/github/weisj/jsvg/rh/geometry/util/GeometryUtil", "approximatelyNegative", "(D)Z", false);
+methodVisitor.visitJumpInsn(IFEQ, label13);
+methodVisitor.visitInsn(ACONST_NULL);
+methodVisitor.visitInsn(ARETURN);
+methodVisitor.visitLabel(label13);
+methodVisitor.visitLineNumber(138, label13);
+methodVisitor.visitFrame(Opcodes.F_FULL, 11, new Object[] {"com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "com/github/weisj/jsvg/rh/renderer/MeasureContext", "com/github/weisj/jsvg/rh/nodes/text/Glyph", Opcodes.FLOAT, Opcodes.FLOAT, Opcodes.FLOAT, Opcodes.FLOAT, Opcodes.FLOAT, Opcodes.FLOAT, Opcodes.FLOAT, Opcodes.FLOAT}, 0, new Object[] {});
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitVarInsn(FLOAD, 5);
+methodVisitor.visitMethodInsn(INVOKESPECIAL, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "advance", "(F)V", false);
+Label label14 = new Label();
+methodVisitor.visitLabel(label14);
+methodVisitor.visitLineNumber(140, label14);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "transform", "Ljava/awt/geom/AffineTransform;");
+methodVisitor.visitVarInsn(FLOAD, 9);
+methodVisitor.visitInsn(F2D);
+methodVisitor.visitVarInsn(FLOAD, 10);
+methodVisitor.visitInsn(F2D);
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "java/awt/geom/AffineTransform", "setToTranslation", "(DD)V", false);
+Label label15 = new Label();
+methodVisitor.visitLabel(label15);
+methodVisitor.visitLineNumber(141, label15);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitVarInsn(FLOAD, 9);
+methodVisitor.visitVarInsn(FLOAD, 10);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "x", "F");
+methodVisitor.visitVarInsn(FLOAD, 7);
+methodVisitor.visitInsn(FADD);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "y", "F");
+methodVisitor.visitVarInsn(FLOAD, 8);
+methodVisitor.visitInsn(FADD);
+methodVisitor.visitMethodInsn(INVOKESPECIAL, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "calculateSegmentRotation", "(FFFF)F", false);
+methodVisitor.visitVarInsn(FSTORE, 11);
+Label label16 = new Label();
+methodVisitor.visitLabel(label16);
+methodVisitor.visitLineNumber(142, label16);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "transform", "Ljava/awt/geom/AffineTransform;");
+methodVisitor.visitVarInsn(FLOAD, 11);
+methodVisitor.visitInsn(F2D);
+methodVisitor.visitInsn(DCONST_0);
+methodVisitor.visitInsn(DCONST_0);
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "java/awt/geom/AffineTransform", "rotate", "(DDD)V", false);
+Label label17 = new Label();
+methodVisitor.visitLabel(label17);
+methodVisitor.visitLineNumber(144, label17);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitVarInsn(ALOAD, 1);
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "nextDeltaY", "(Lcom/github/weisj/jsvg/rh/renderer/MeasureContext;)F", false);
+methodVisitor.visitVarInsn(FSTORE, 12);
+Label label18 = new Label();
+methodVisitor.visitLabel(label18);
+methodVisitor.visitLineNumber(145, label18);
+methodVisitor.visitVarInsn(FLOAD, 12);
+methodVisitor.visitInsn(FCONST_0);
+methodVisitor.visitInsn(FCMPL);
+Label label19 = new Label();
+methodVisitor.visitJumpInsn(IFEQ, label19);
+Label label20 = new Label();
+methodVisitor.visitLabel(label20);
+methodVisitor.visitLineNumber(147, label20);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "y", "F");
+methodVisitor.visitVarInsn(FLOAD, 9);
+methodVisitor.visitInsn(FSUB);
+methodVisitor.visitInsn(FNEG);
+methodVisitor.visitVarInsn(FSTORE, 13);
+Label label21 = new Label();
+methodVisitor.visitLabel(label21);
+methodVisitor.visitLineNumber(148, label21);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "x", "F");
+methodVisitor.visitVarInsn(FLOAD, 10);
+methodVisitor.visitInsn(FSUB);
+methodVisitor.visitVarInsn(FSTORE, 14);
+Label label22 = new Label();
+methodVisitor.visitLabel(label22);
+methodVisitor.visitLineNumber(149, label22);
+methodVisitor.visitVarInsn(FLOAD, 12);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitVarInsn(FLOAD, 13);
+methodVisitor.visitVarInsn(FLOAD, 14);
+methodVisitor.visitMethodInsn(INVOKESPECIAL, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "norm", "(FF)F", false);
+methodVisitor.visitInsn(FDIV);
+methodVisitor.visitVarInsn(FSTORE, 15);
+Label label23 = new Label();
+methodVisitor.visitLabel(label23);
+methodVisitor.visitLineNumber(150, label23);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "transform", "Ljava/awt/geom/AffineTransform;");
+methodVisitor.visitVarInsn(FLOAD, 13);
+methodVisitor.visitVarInsn(FLOAD, 15);
+methodVisitor.visitInsn(FMUL);
+methodVisitor.visitInsn(F2D);
+methodVisitor.visitVarInsn(FLOAD, 14);
+methodVisitor.visitVarInsn(FLOAD, 15);
+methodVisitor.visitInsn(FMUL);
+methodVisitor.visitInsn(F2D);
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "java/awt/geom/AffineTransform", "translate", "(DD)V", false);
+methodVisitor.visitLabel(label19);
+methodVisitor.visitLineNumber(153, label19);
+methodVisitor.visitFrame(Opcodes.F_APPEND,2, new Object[] {Opcodes.FLOAT, Opcodes.FLOAT}, 0, null);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "advancement", "Lcom/github/weisj/jsvg/rh/nodes/text/GlyphAdvancement;");
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "transform", "Ljava/awt/geom/AffineTransform;");
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "com/github/weisj/jsvg/rh/nodes/text/GlyphAdvancement", "glyphTransform", "(Ljava/awt/geom/AffineTransform;)Ljava/awt/geom/AffineTransform;", false);
+methodVisitor.visitInsn(ARETURN);
+Label label24 = new Label();
+methodVisitor.visitLabel(label24);
+methodVisitor.visitLocalVariable("nx", "F", null, label21, label19, 13);
+methodVisitor.visitLocalVariable("ny", "F", null, label22, label19, 14);
+methodVisitor.visitLocalVariable("nn", "F", null, label23, label19, 15);
+methodVisitor.visitLocalVariable("this", "Lcom/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor;", null, label0, label24, 0);
+methodVisitor.visitLocalVariable("measure", "Lcom/github/weisj/jsvg/rh/renderer/MeasureContext;", null, label0, label24, 1);
+methodVisitor.visitLocalVariable("glyph", "Lcom/github/weisj/jsvg/rh/nodes/text/Glyph;", null, label0, label24, 2);
+methodVisitor.visitLocalVariable("deltaX", "F", null, label2, label24, 3);
+methodVisitor.visitLocalVariable("advanceDist", "F", null, label4, label24, 4);
+methodVisitor.visitLocalVariable("halfAdvance", "F", null, label5, label24, 5);
+methodVisitor.visitLocalVariable("walkedFraction", "F", null, label7, label24, 6);
+methodVisitor.visitLocalVariable("slopeX", "F", null, label8, label24, 7);
+methodVisitor.visitLocalVariable("slopeY", "F", null, label9, label24, 8);
+methodVisitor.visitLocalVariable("anchorX", "F", null, label10, label24, 9);
+methodVisitor.visitLocalVariable("anchorY", "F", null, label11, label24, 10);
+methodVisitor.visitLocalVariable("charRotation", "F", null, label16, label24, 11);
+methodVisitor.visitLocalVariable("deltaY", "F", null, label18, label24, 12);
+methodVisitor.visitMaxs(7, 16);
+methodVisitor.visitEnd();
+}
+}
+}
+private static final class Part2 implements Opcodes {
+final ClassWriter classWriter;
+Part2(ClassWriter classWriter){this.classWriter=classWriter;}
+void emit() throws Exception {
+FieldVisitor fieldVisitor;
+RecordComponentVisitor recordComponentVisitor;
+MethodVisitor methodVisitor;
+AnnotationVisitor annotationVisitor0;
+{
+methodVisitor = classWriter.visitMethod(0, "advanceSpacing", "(F)V", null, null);
+methodVisitor.visitCode();
+Label label0 = new Label();
+methodVisitor.visitLabel(label0);
+methodVisitor.visitLineNumber(158, label0);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "advancement", "Lcom/github/weisj/jsvg/rh/nodes/text/GlyphAdvancement;");
+methodVisitor.visitVarInsn(FLOAD, 1);
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "com/github/weisj/jsvg/rh/nodes/text/GlyphAdvancement", "spacingAdvancement", "(F)F", false);
+methodVisitor.visitMethodInsn(INVOKESPECIAL, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "advance", "(F)V", false);
+Label label1 = new Label();
+methodVisitor.visitLabel(label1);
+methodVisitor.visitLineNumber(159, label1);
+methodVisitor.visitInsn(RETURN);
+Label label2 = new Label();
+methodVisitor.visitLabel(label2);
+methodVisitor.visitLocalVariable("this", "Lcom/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor;", null, label0, label2, 0);
+methodVisitor.visitLocalVariable("letterSpacing", "F", null, label0, label2, 1);
+methodVisitor.visitMaxs(3, 2);
+methodVisitor.visitEnd();
+}
+{
+methodVisitor = classWriter.visitMethod(0, "shouldRenderCurrentGlyph", "()Z", null, null);
+methodVisitor.visitCode();
+Label label0 = new Label();
+methodVisitor.visitLabel(label0);
+methodVisitor.visitLineNumber(163, label0);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "shouldRenderCurrentGlyph", "Z");
+methodVisitor.visitInsn(IRETURN);
+Label label1 = new Label();
+methodVisitor.visitLabel(label1);
+methodVisitor.visitLocalVariable("this", "Lcom/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor;", null, label0, label1, 0);
+methodVisitor.visitMaxs(1, 1);
+methodVisitor.visitEnd();
+}
+{
+methodVisitor = classWriter.visitMethod(ACC_PRIVATE, "advance", "(F)V", null, null);
+methodVisitor.visitCode();
+Label label0 = new Label();
+methodVisitor.visitLabel(label0);
+methodVisitor.visitLineNumber(167, label0);
+methodVisitor.visitVarInsn(FLOAD, 1);
+methodVisitor.visitInsn(FCONST_0);
+methodVisitor.visitInsn(FCMPL);
+Label label1 = new Label();
+methodVisitor.visitJumpInsn(IFLT, label1);
+Label label2 = new Label();
+methodVisitor.visitLabel(label2);
+methodVisitor.visitLineNumber(168, label2);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitVarInsn(FLOAD, 1);
+methodVisitor.visitMethodInsn(INVOKESPECIAL, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "adjustForRetainedLength", "(F)F", false);
+methodVisitor.visitMethodInsn(INVOKESPECIAL, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "advanceIntoSegment", "(F)F", false);
+methodVisitor.visitMethodInsn(INVOKESPECIAL, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "advanceInsideSegment", "(F)V", false);
+Label label3 = new Label();
+methodVisitor.visitJumpInsn(GOTO, label3);
+methodVisitor.visitLabel(label1);
+methodVisitor.visitLineNumber(170, label1);
+methodVisitor.visitFrame(Opcodes.F_SAME, 0, null, 0, null);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitVarInsn(FLOAD, 1);
+methodVisitor.visitInsn(FNEG);
+methodVisitor.visitMethodInsn(INVOKESPECIAL, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "reverseIntoSegment", "(F)F", false);
+methodVisitor.visitInsn(FNEG);
+methodVisitor.visitMethodInsn(INVOKESPECIAL, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "advanceInsideSegment", "(F)V", false);
+methodVisitor.visitLabel(label3);
+methodVisitor.visitLineNumber(172, label3);
+methodVisitor.visitFrame(Opcodes.F_SAME, 0, null, 0, null);
+methodVisitor.visitInsn(RETURN);
+Label label4 = new Label();
+methodVisitor.visitLabel(label4);
+methodVisitor.visitLocalVariable("this", "Lcom/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor;", null, label0, label4, 0);
+methodVisitor.visitLocalVariable("distance", "F", null, label0, label4, 1);
+methodVisitor.visitMaxs(4, 2);
+methodVisitor.visitEnd();
+}
+{
+methodVisitor = classWriter.visitMethod(ACC_PRIVATE, "travelledSegmentLength", "()F", null, null);
+methodVisitor.visitCode();
+Label label0 = new Label();
+methodVisitor.visitLabel(label0);
+methodVisitor.visitLineNumber(175, label0);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "segmentLength", "F");
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "remainingSegmentLength", "F");
+methodVisitor.visitInsn(FSUB);
+methodVisitor.visitInsn(FRETURN);
+Label label1 = new Label();
+methodVisitor.visitLabel(label1);
+methodVisitor.visitLocalVariable("this", "Lcom/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor;", null, label0, label1, 0);
+methodVisitor.visitMaxs(2, 1);
+methodVisitor.visitEnd();
+}
+{
+methodVisitor = classWriter.visitMethod(ACC_PRIVATE, "adjustForRetainedLength", "(F)F", null, null);
+methodVisitor.visitCode();
+Label label0 = new Label();
+methodVisitor.visitLabel(label0);
+methodVisitor.visitLineNumber(179, label0);
+methodVisitor.visitVarInsn(FLOAD, 1);
+methodVisitor.visitInsn(FCONST_0);
+methodVisitor.visitInsn(FCMPL);
+Label label1 = new Label();
+methodVisitor.visitJumpInsn(IFLE, label1);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "retainedLengthAtStart", "F");
+methodVisitor.visitInsn(F2D);
+methodVisitor.visitMethodInsn(INVOKESTATIC, "com/github/weisj/jsvg/rh/geometry/util/GeometryUtil", "approximatelyPositive", "(D)Z", false);
+methodVisitor.visitJumpInsn(IFEQ, label1);
+Label label2 = new Label();
+methodVisitor.visitLabel(label2);
+methodVisitor.visitLineNumber(180, label2);
+methodVisitor.visitVarInsn(FLOAD, 1);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "retainedLengthAtStart", "F");
+methodVisitor.visitMethodInsn(INVOKESTATIC, "java/lang/Math", "min", "(FF)F", false);
+methodVisitor.visitVarInsn(FSTORE, 2);
+Label label3 = new Label();
+methodVisitor.visitLabel(label3);
+methodVisitor.visitLineNumber(181, label3);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitInsn(DUP);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "retainedLengthAtStart", "F");
+methodVisitor.visitVarInsn(FLOAD, 2);
+methodVisitor.visitInsn(FSUB);
+methodVisitor.visitFieldInsn(PUTFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "retainedLengthAtStart", "F");
+Label label4 = new Label();
+methodVisitor.visitLabel(label4);
+methodVisitor.visitLineNumber(182, label4);
+methodVisitor.visitVarInsn(FLOAD, 1);
+methodVisitor.visitVarInsn(FLOAD, 2);
+methodVisitor.visitInsn(FSUB);
+methodVisitor.visitInsn(FRETURN);
+methodVisitor.visitLabel(label1);
+methodVisitor.visitLineNumber(184, label1);
+methodVisitor.visitFrame(Opcodes.F_SAME, 0, null, 0, null);
+methodVisitor.visitVarInsn(FLOAD, 1);
+methodVisitor.visitInsn(FRETURN);
+Label label5 = new Label();
+methodVisitor.visitLabel(label5);
+methodVisitor.visitLocalVariable("delta", "F", null, label3, label1, 2);
+methodVisitor.visitLocalVariable("this", "Lcom/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor;", null, label0, label5, 0);
+methodVisitor.visitLocalVariable("distance", "F", null, label0, label5, 1);
+methodVisitor.visitMaxs(3, 3);
+methodVisitor.visitEnd();
+}
+{
+methodVisitor = classWriter.visitMethod(ACC_PRIVATE, "advanceIntoSegment", "(F)F", null, null);
+methodVisitor.visitCode();
+Label label0 = new Label();
+methodVisitor.visitLabel(label0);
+methodVisitor.visitLineNumber(189, label0);
+methodVisitor.visitVarInsn(FLOAD, 1);
+methodVisitor.visitInsn(F2D);
+methodVisitor.visitMethodInsn(INVOKESTATIC, "com/github/weisj/jsvg/rh/geometry/util/GeometryUtil", "approximatelyNegative", "(D)Z", false);
+Label label1 = new Label();
+methodVisitor.visitJumpInsn(IFEQ, label1);
+methodVisitor.visitInsn(FCONST_0);
+methodVisitor.visitInsn(FRETURN);
+methodVisitor.visitLabel(label1);
+methodVisitor.visitLineNumber(190, label1);
+methodVisitor.visitFrame(Opcodes.F_SAME, 0, null, 0, null);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "segmentIterator", "Lcom/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind;");
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "com/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind", "hasNext", "()Z", false);
+Label label2 = new Label();
+methodVisitor.visitJumpInsn(IFEQ, label2);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "remainingSegmentLength", "F");
+methodVisitor.visitVarInsn(FLOAD, 1);
+methodVisitor.visitInsn(FCMPG);
+methodVisitor.visitJumpInsn(IFGE, label2);
+Label label3 = new Label();
+methodVisitor.visitLabel(label3);
+methodVisitor.visitLineNumber(191, label3);
+methodVisitor.visitVarInsn(FLOAD, 1);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "remainingSegmentLength", "F");
+methodVisitor.visitInsn(FSUB);
+methodVisitor.visitVarInsn(FSTORE, 1);
+Label label4 = new Label();
+methodVisitor.visitLabel(label4);
+methodVisitor.visitLineNumber(192, label4);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "segmentIterator", "Lcom/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind;");
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "com/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind", "moveToNext", "()V", false);
+Label label5 = new Label();
+methodVisitor.visitLabel(label5);
+methodVisitor.visitLineNumber(193, label5);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "segmentIterator", "Lcom/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind;");
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "com/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind", "currentSegment", "()Lcom/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind$Segment;", false);
+methodVisitor.visitFieldInsn(PUTFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "currentSegment", "Lcom/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind$Segment;");
+Label label6 = new Label();
+methodVisitor.visitLabel(label6);
+methodVisitor.visitLineNumber(194, label6);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "currentSegment", "Lcom/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind$Segment;");
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind$Segment", "xStart", "F");
+methodVisitor.visitFieldInsn(PUTFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "x", "F");
+Label label7 = new Label();
+methodVisitor.visitLabel(label7);
+methodVisitor.visitLineNumber(195, label7);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "currentSegment", "Lcom/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind$Segment;");
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind$Segment", "yStart", "F");
+methodVisitor.visitFieldInsn(PUTFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "y", "F");
+Label label8 = new Label();
+methodVisitor.visitLabel(label8);
+methodVisitor.visitLineNumber(196, label8);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "currentSegment", "Lcom/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind$Segment;");
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "com/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind$Segment", "length", "()D", false);
+methodVisitor.visitInsn(D2F);
+methodVisitor.visitFieldInsn(PUTFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "segmentLength", "F");
+Label label9 = new Label();
+methodVisitor.visitLabel(label9);
+methodVisitor.visitLineNumber(197, label9);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "segmentLength", "F");
+methodVisitor.visitFieldInsn(PUTFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "remainingSegmentLength", "F");
+methodVisitor.visitJumpInsn(GOTO, label1);
+methodVisitor.visitLabel(label2);
+methodVisitor.visitLineNumber(199, label2);
+methodVisitor.visitFrame(Opcodes.F_SAME, 0, null, 0, null);
+methodVisitor.visitVarInsn(FLOAD, 1);
+methodVisitor.visitInsn(FRETURN);
+Label label10 = new Label();
+methodVisitor.visitLabel(label10);
+methodVisitor.visitLocalVariable("this", "Lcom/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor;", null, label0, label10, 0);
+methodVisitor.visitLocalVariable("distance", "F", null, label0, label10, 1);
+methodVisitor.visitMaxs(3, 2);
+methodVisitor.visitEnd();
+}
+{
+methodVisitor = classWriter.visitMethod(ACC_PRIVATE, "reverseIntoSegment", "(F)F", null, null);
+methodVisitor.visitCode();
+Label label0 = new Label();
+methodVisitor.visitLabel(label0);
+methodVisitor.visitLineNumber(203, label0);
+methodVisitor.visitVarInsn(FLOAD, 1);
+methodVisitor.visitInsn(F2D);
+methodVisitor.visitMethodInsn(INVOKESTATIC, "com/github/weisj/jsvg/rh/geometry/util/GeometryUtil", "approximatelyNegative", "(D)Z", false);
+Label label1 = new Label();
+methodVisitor.visitJumpInsn(IFEQ, label1);
+methodVisitor.visitInsn(FCONST_0);
+methodVisitor.visitInsn(FRETURN);
+methodVisitor.visitLabel(label1);
+methodVisitor.visitLineNumber(204, label1);
+methodVisitor.visitFrame(Opcodes.F_SAME, 0, null, 0, null);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "segmentIterator", "Lcom/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind;");
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "com/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind", "hasPrevious", "()Z", false);
+Label label2 = new Label();
+methodVisitor.visitJumpInsn(IFEQ, label2);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitMethodInsn(INVOKESPECIAL, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "travelledSegmentLength", "()F", false);
+methodVisitor.visitVarInsn(FLOAD, 1);
+methodVisitor.visitInsn(FCMPG);
+methodVisitor.visitJumpInsn(IFGE, label2);
+Label label3 = new Label();
+methodVisitor.visitLabel(label3);
+methodVisitor.visitLineNumber(205, label3);
+methodVisitor.visitVarInsn(FLOAD, 1);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitMethodInsn(INVOKESPECIAL, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "travelledSegmentLength", "()F", false);
+methodVisitor.visitInsn(FSUB);
+methodVisitor.visitVarInsn(FSTORE, 1);
+Label label4 = new Label();
+methodVisitor.visitLabel(label4);
+methodVisitor.visitLineNumber(206, label4);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "segmentIterator", "Lcom/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind;");
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "com/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind", "moveToPrevious", "()V", false);
+Label label5 = new Label();
+methodVisitor.visitLabel(label5);
+methodVisitor.visitLineNumber(207, label5);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "segmentIterator", "Lcom/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind;");
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "com/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind", "currentSegment", "()Lcom/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind$Segment;", false);
+methodVisitor.visitFieldInsn(PUTFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "currentSegment", "Lcom/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind$Segment;");
+Label label6 = new Label();
+methodVisitor.visitLabel(label6);
+methodVisitor.visitLineNumber(208, label6);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "currentSegment", "Lcom/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind$Segment;");
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind$Segment", "xEnd", "F");
+methodVisitor.visitFieldInsn(PUTFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "x", "F");
+Label label7 = new Label();
+methodVisitor.visitLabel(label7);
+methodVisitor.visitLineNumber(209, label7);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "currentSegment", "Lcom/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind$Segment;");
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind$Segment", "yEnd", "F");
+methodVisitor.visitFieldInsn(PUTFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "y", "F");
+Label label8 = new Label();
+methodVisitor.visitLabel(label8);
+methodVisitor.visitLineNumber(210, label8);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "currentSegment", "Lcom/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind$Segment;");
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "com/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind$Segment", "length", "()D", false);
+methodVisitor.visitInsn(D2F);
+methodVisitor.visitFieldInsn(PUTFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "segmentLength", "F");
+Label label9 = new Label();
+methodVisitor.visitLabel(label9);
+methodVisitor.visitLineNumber(211, label9);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitInsn(FCONST_0);
+methodVisitor.visitFieldInsn(PUTFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "remainingSegmentLength", "F");
+methodVisitor.visitJumpInsn(GOTO, label1);
+methodVisitor.visitLabel(label2);
+methodVisitor.visitLineNumber(213, label2);
+methodVisitor.visitFrame(Opcodes.F_SAME, 0, null, 0, null);
+methodVisitor.visitVarInsn(FLOAD, 1);
+methodVisitor.visitInsn(FRETURN);
+Label label10 = new Label();
+methodVisitor.visitLabel(label10);
+methodVisitor.visitLocalVariable("this", "Lcom/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor;", null, label0, label10, 0);
+methodVisitor.visitLocalVariable("distance", "F", null, label0, label10, 1);
+methodVisitor.visitMaxs(3, 2);
+methodVisitor.visitEnd();
+}
+}
+}
+private static final class Part3 implements Opcodes {
+final ClassWriter classWriter;
+Part3(ClassWriter classWriter){this.classWriter=classWriter;}
+void emit() throws Exception {
+FieldVisitor fieldVisitor;
+RecordComponentVisitor recordComponentVisitor;
+MethodVisitor methodVisitor;
+AnnotationVisitor annotationVisitor0;
+{
+methodVisitor = classWriter.visitMethod(ACC_PRIVATE, "advanceInsideSegment", "(F)V", null, null);
+methodVisitor.visitCode();
+Label label0 = new Label();
+methodVisitor.visitLabel(label0);
+methodVisitor.visitLineNumber(217, label0);
+methodVisitor.visitVarInsn(FLOAD, 1);
+methodVisitor.visitInsn(F2D);
+methodVisitor.visitMethodInsn(INVOKESTATIC, "com/github/weisj/jsvg/rh/geometry/util/GeometryUtil", "approximatelyZero", "(D)Z", false);
+Label label1 = new Label();
+methodVisitor.visitJumpInsn(IFEQ, label1);
+methodVisitor.visitInsn(RETURN);
+methodVisitor.visitLabel(label1);
+methodVisitor.visitLineNumber(218, label1);
+methodVisitor.visitFrame(Opcodes.F_SAME, 0, null, 0, null);
+methodVisitor.visitVarInsn(FLOAD, 1);
+methodVisitor.visitInsn(FCONST_0);
+methodVisitor.visitInsn(FCMPG);
+Label label2 = new Label();
+methodVisitor.visitJumpInsn(IFGE, label2);
+methodVisitor.visitVarInsn(FLOAD, 1);
+methodVisitor.visitInsn(FNEG);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitMethodInsn(INVOKESPECIAL, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "travelledSegmentLength", "()F", false);
+methodVisitor.visitInsn(FCMPL);
+methodVisitor.visitJumpInsn(IFLE, label2);
+Label label3 = new Label();
+methodVisitor.visitLabel(label3);
+methodVisitor.visitLineNumber(220, label3);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitInsn(DUP);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "retainedLengthAtStart", "F");
+methodVisitor.visitLdcInsn(new Float("-1.0"));
+methodVisitor.visitVarInsn(FLOAD, 1);
+methodVisitor.visitInsn(FMUL);
+methodVisitor.visitInsn(FADD);
+methodVisitor.visitFieldInsn(PUTFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "retainedLengthAtStart", "F");
+Label label4 = new Label();
+methodVisitor.visitLabel(label4);
+methodVisitor.visitLineNumber(221, label4);
+methodVisitor.visitInsn(RETURN);
+methodVisitor.visitLabel(label2);
+methodVisitor.visitLineNumber(223, label2);
+methodVisitor.visitFrame(Opcodes.F_SAME, 0, null, 0, null);
+methodVisitor.visitVarInsn(FLOAD, 1);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "segmentLength", "F");
+methodVisitor.visitInsn(FDIV);
+methodVisitor.visitVarInsn(FSTORE, 2);
+Label label5 = new Label();
+methodVisitor.visitLabel(label5);
+methodVisitor.visitLineNumber(224, label5);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitInsn(DUP);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "x", "F");
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "currentSegment", "Lcom/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind$Segment;");
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind$Segment", "xEnd", "F");
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "currentSegment", "Lcom/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind$Segment;");
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind$Segment", "xStart", "F");
+methodVisitor.visitInsn(FSUB);
+methodVisitor.visitVarInsn(FLOAD, 2);
+methodVisitor.visitInsn(FMUL);
+methodVisitor.visitInsn(FADD);
+methodVisitor.visitFieldInsn(PUTFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "x", "F");
+Label label6 = new Label();
+methodVisitor.visitLabel(label6);
+methodVisitor.visitLineNumber(225, label6);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitInsn(DUP);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "y", "F");
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "currentSegment", "Lcom/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind$Segment;");
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind$Segment", "yEnd", "F");
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "currentSegment", "Lcom/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind$Segment;");
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/geometry/util/SegmentIteratorWithLookBehind$Segment", "yStart", "F");
+methodVisitor.visitInsn(FSUB);
+methodVisitor.visitVarInsn(FLOAD, 2);
+methodVisitor.visitInsn(FMUL);
+methodVisitor.visitInsn(FADD);
+methodVisitor.visitFieldInsn(PUTFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "y", "F");
+Label label7 = new Label();
+methodVisitor.visitLabel(label7);
+methodVisitor.visitLineNumber(226, label7);
+methodVisitor.visitVarInsn(ALOAD, 0);
+methodVisitor.visitInsn(DUP);
+methodVisitor.visitFieldInsn(GETFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "remainingSegmentLength", "F");
+methodVisitor.visitVarInsn(FLOAD, 1);
+methodVisitor.visitInsn(FSUB);
+methodVisitor.visitFieldInsn(PUTFIELD, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "remainingSegmentLength", "F");
+Label label8 = new Label();
+methodVisitor.visitLabel(label8);
+methodVisitor.visitLineNumber(227, label8);
+methodVisitor.visitInsn(RETURN);
+Label label9 = new Label();
+methodVisitor.visitLabel(label9);
+methodVisitor.visitLocalVariable("this", "Lcom/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor;", null, label0, label9, 0);
+methodVisitor.visitLocalVariable("distance", "F", null, label0, label9, 1);
+methodVisitor.visitLocalVariable("fractionWalked", "F", null, label5, label9, 2);
+methodVisitor.visitMaxs(4, 3);
+methodVisitor.visitEnd();
+}
+{
+methodVisitor = classWriter.visitMethod(ACC_PRIVATE, "calculateSegmentRotation", "(FFFF)F", null, null);
+methodVisitor.visitCode();
+Label label0 = new Label();
+methodVisitor.visitLabel(label0);
+methodVisitor.visitLineNumber(230, label0);
+methodVisitor.visitVarInsn(FLOAD, 4);
+methodVisitor.visitVarInsn(FLOAD, 2);
+methodVisitor.visitInsn(FSUB);
+methodVisitor.visitInsn(F2D);
+methodVisitor.visitVarInsn(FLOAD, 3);
+methodVisitor.visitVarInsn(FLOAD, 1);
+methodVisitor.visitInsn(FSUB);
+methodVisitor.visitInsn(F2D);
+methodVisitor.visitMethodInsn(INVOKESTATIC, "java/lang/Math", "atan2", "(DD)D", false);
+methodVisitor.visitInsn(D2F);
+methodVisitor.visitInsn(FRETURN);
+Label label1 = new Label();
+methodVisitor.visitLabel(label1);
+methodVisitor.visitLocalVariable("this", "Lcom/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor;", null, label0, label1, 0);
+methodVisitor.visitLocalVariable("x1", "F", null, label0, label1, 1);
+methodVisitor.visitLocalVariable("y1", "F", null, label0, label1, 2);
+methodVisitor.visitLocalVariable("x2", "F", null, label0, label1, 3);
+methodVisitor.visitLocalVariable("y2", "F", null, label0, label1, 4);
+methodVisitor.visitMaxs(4, 5);
+methodVisitor.visitEnd();
+}
+{
+methodVisitor = classWriter.visitMethod(ACC_PRIVATE, "norm", "(FF)F", null, null);
+methodVisitor.visitCode();
+Label label0 = new Label();
+methodVisitor.visitLabel(label0);
+methodVisitor.visitLineNumber(234, label0);
+methodVisitor.visitVarInsn(FLOAD, 1);
+methodVisitor.visitVarInsn(FLOAD, 1);
+methodVisitor.visitInsn(FMUL);
+methodVisitor.visitVarInsn(FLOAD, 2);
+methodVisitor.visitVarInsn(FLOAD, 2);
+methodVisitor.visitInsn(FMUL);
+methodVisitor.visitInsn(FADD);
+methodVisitor.visitInsn(F2D);
+methodVisitor.visitMethodInsn(INVOKESTATIC, "java/lang/Math", "sqrt", "(D)D", false);
+methodVisitor.visitInsn(D2F);
+methodVisitor.visitInsn(FRETURN);
+Label label1 = new Label();
+methodVisitor.visitLabel(label1);
+methodVisitor.visitLocalVariable("this", "Lcom/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor;", null, label0, label1, 0);
+methodVisitor.visitLocalVariable("a", "F", null, label0, label1, 1);
+methodVisitor.visitLocalVariable("b", "F", null, label0, label1, 2);
+methodVisitor.visitMaxs(3, 3);
+methodVisitor.visitEnd();
+}
+{
+methodVisitor = classWriter.visitMethod(ACC_STATIC, "<clinit>", "()V", null, null);
+methodVisitor.visitCode();
+Label label0 = new Label();
+methodVisitor.visitLabel(label0);
+methodVisitor.visitLineNumber(35, label0);
+methodVisitor.visitLdcInsn(Type.getType("Lcom/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor;"));
+methodVisitor.visitMethodInsn(INVOKEVIRTUAL, "java/lang/Class", "desiredAssertionStatus", "()Z", false);
+Label label1 = new Label();
+methodVisitor.visitJumpInsn(IFNE, label1);
+methodVisitor.visitInsn(ICONST_1);
+Label label2 = new Label();
+methodVisitor.visitJumpInsn(GOTO, label2);
+methodVisitor.visitLabel(label1);
+methodVisitor.visitFrame(Opcodes.F_SAME, 0, null, 0, null);
+methodVisitor.visitInsn(ICONST_0);
+methodVisitor.visitLabel(label2);
+methodVisitor.visitFrame(Opcodes.F_SAME1, 0, null, 1, new Object[] {Opcodes.INTEGER});
+methodVisitor.visitFieldInsn(PUTSTATIC, "com/github/weisj/jsvg/rh/nodes/text/PathGlyphCursor", "$assertionsDisabled", "Z");
+methodVisitor.visitInsn(RETURN);
+methodVisitor.visitMaxs(1, 0);
+methodVisitor.visitEnd();
+}
+classWriter.visitEnd();
+}
+}
+}

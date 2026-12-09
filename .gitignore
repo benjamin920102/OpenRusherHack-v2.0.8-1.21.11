@@ -1,0 +1,16 @@
+/build/
+/dist/
+/optimized-output/
+/.gradle/
+/.idea/
+/.vscode/
+/.cache/
+/cache/
+/target/
+/out/
+*.class
+*.jar
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
